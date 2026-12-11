@@ -14,6 +14,7 @@ import { OfflineProvider } from "@/components/system/OfflineProvider";
 import { AudioProvider } from "@/components/audio/AudioProvider";
 import { BootLoader } from "@/components/system/BootLoader";
 import { UpdateBanner } from "@/components/system/UpdateBanner";
+import { InstallPopup } from "@/components/offline/InstallPopup";
 import type { TranslateKey } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
@@ -70,6 +71,7 @@ export function AppShell({ children }: { children: ReactNode }) {
               <BottomNav />
             </div>
           </div>
+          <InstallPopup />
           <UpdateBanner />
           <ToastHost />
           <RouteAnnouncer />

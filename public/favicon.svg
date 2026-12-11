@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#104232"/>
+      <stop offset="100%" stop-color="#061A13"/>
+    </radialGradient>
+    <linearGradient id="arch" x1="32" y1="10" x2="32" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18684E"/>
+      <stop offset="100%" stop-color="#0B3628"/>
+    </linearGradient>
+    <linearGradient id="kaaba" x1="20" y1="23" x2="44" y2="49" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13211C"/>
+      <stop offset="100%" stop-color="#08100D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="20" y1="28" x2="44" y2="33" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8D87E"/>
+      <stop offset="100%" stop-color="#D9A33A"/>
+    </linearGradient>
+  </defs>
+  <!-- Sanctuary tile with warm gold keyline for both light & dark browser tab bars -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#EBC46E" stroke-opacity="0.52" stroke-width="1.5"/>
+  <!-- Illuminated Mihrab Arch -->
+  <path d="M32 10.5C23.2 16.4 15 22.8 15 30.2V49.5C15 51.2 16.3 52.5 18 52.5H46C47.7 52.5 49 51.2 49 49.5V30.2C49 22.8 40.8 16.4 32 10.5Z" fill="url(#arch)" stroke="#F0C872" stroke-opacity="0.46" stroke-width="1.1"/>
+  <!-- 8-pointed Noor Star -->
+  <g fill="#F9DC8E">
+    <rect x="29.8" y="15.3" width="4.4" height="4.4" rx="0.7"/>
+    <rect x="29.8" y="15.3" width="4.4" height="4.4" rx="0.7" transform="rotate(45 32 17.5)"/>
+  </g>
+  <!-- Kaaba Cube -->
+  <rect x="20.5" y="23.5" width="23" height="24.5" rx="2" fill="url(#kaaba)" stroke="#ECC470" stroke-opacity="0.62" stroke-width="1.1"/>
+  <!-- Gold Kiswah Belt (Hizam) -->
+  <rect x="21" y="28.8" width="22" height="3.8" fill="url(#gold)"/>
+  <!-- Golden Door (Bab al-Kaaba) -->
+  <rect x="34.8" y="35.2" width="3.8" height="9.8" rx="0.8" fill="url(#gold)"/>
+  <!-- Marble Base Plinth -->
+  <rect x="21" y="46.4" width="22" height="1.1" fill="#ECD49E" fill-opacity="0.68"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img">
+<rect width="200" height="150" fill="#F8F2E1"/>
+<rect x="1" y="1" width="198" height="148" fill="none" stroke="#E6D9BF" stroke-width="2"/>
+
+<circle cx="100" cy="82" r="44" fill="none" stroke="#E6D9BF" stroke-width="2" stroke-dasharray="4 7"/>
+<g fill="#17251F" opacity="0.72">
+<circle cx="24" cy="94" r="4"/><circle cx="36" cy="108" r="4"/><circle cx="30" cy="74" r="3.4"/>
+<circle cx="50" cy="122" r="4"/><circle cx="66" cy="126" r="3.4"/><circle cx="52" cy="62" r="3.4"/>
+<circle cx="150" cy="94" r="4"/><circle cx="164" cy="108" r="4"/><circle cx="170" cy="74" r="3.4"/>
+<circle cx="150" cy="122" r="4"/><circle cx="134" cy="126" r="3.4"/><circle cx="148" cy="62" r="3.4"/>
+<circle cx="84" cy="30" r="3.4"/><circle cx="116" cy="30" r="3.4"/>
+</g>
+<circle cx="100" cy="82" r="34" fill="#D2EAD9" stroke="#0F5B46" stroke-width="2.4"/>
+<circle cx="100" cy="82" r="25" fill="none" stroke="#B5851F" stroke-width="1.8"/>
+<path d="M108 66 a17 17 0 1 0 0 32 a13 13 0 1 1 0 -32 z" fill="#B5851F"/>
+
+</svg>

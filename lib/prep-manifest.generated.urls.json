@@ -8,6 +8,7 @@
     "/learn/",
     "/places/",
     "/rules/",
+    "/dua/dua-niyyah/",
     "/dua/dua-talbiyah/",
     "/dua/dua-black-stone/",
     "/dua/dua-between-corners/",
@@ -255,7 +256,7 @@
     "/data/janazah.json"
   ],
   "counts": {
-    "duas": 179,
+    "duas": 180,
     "places": 10,
     "lessons": 12
   }

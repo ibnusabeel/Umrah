@@ -1,5 +1,5 @@
 {
-  "revision": "a2b5a10",
+  "revision": "0.1.0",
   "routes": [
     "/",
     "/guide/",
@@ -9,6 +9,7 @@
     "/learn/",
     "/places/",
     "/rules/",
+    "/dua/dua-niyyah/",
     "/dua/dua-talbiyah/",
     "/dua/dua-black-stone/",
     "/dua/dua-between-corners/",
@@ -273,7 +274,7 @@
     },
     {
       "url": "/data/duas.json",
-      "revision": "7e843a282c7dcc448b1710c7e1e59184"
+      "revision": "5412ffe5bc6fa981796883bf14fbab77"
     },
     {
       "url": "/data/janazah.json",
@@ -293,7 +294,7 @@
     },
     {
       "url": "/data/steps.json",
-      "revision": "7a0e96f5e9089ef60fe640d6122d0a50"
+      "revision": "85c9918ec35d82d86212b52398e62f87"
     },
     {
       "url": "/data/terms.json",

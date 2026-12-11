@@ -146,7 +146,7 @@ export const REQUIRED_DUA_IDS = [
 /** SPEC C-1 / DATA-MODEL §3.1 fixed plan — step → recite refs + badge. */
 export const STEP_PLAN: Record<StepId, { reciteRefs: readonly string[]; badge: Badge }> = {
   "step-1": { reciteRefs: ["dua-travel"], badge: "sunnah" },
-  "step-2": { reciteRefs: ["dua-talbiyah"], badge: "mandatory" },
+  "step-2": { reciteRefs: ["dua-niyyah", "dua-talbiyah"], badge: "mandatory" },
   "step-3": { reciteRefs: ["dua-talbiyah"], badge: "sunnah" },
   "step-4": { reciteRefs: ["dua-enter-masjid"], badge: "sunnah" },
   "step-5": { reciteRefs: ["dua-black-stone", "dua-between-corners", "dua-maqam"], badge: "mandatory" },
