@@ -1,0 +1,1240 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "lesson-ihram",
+      "titleTH": "อิห์รอมคืออะไร",
+      "titleEN": "What is Ihram?",
+      "summaryTH": "ทำความเข้าใจความหมายของอิห์รอม เนียต และข้อห้ามสำคัญก่อนเริ่มอุมเราะห์",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "อิห์รอมคือสภาวะที่ผู้แสวงบุญเข้าสู่ก่อนเริ่มอุมเราะห์ ประกอบด้วยการตั้งเจตนา (เนียต) ในใจและปฏิบัติตามข้อกำหนดที่เกี่ยวข้อง",
+        "การเนียตไม่จำเป็นต้องเอ่ยเป็นถ้อยคำ สิ่งสำคัญคือความตั้งใจที่จะทำอุมเราะห์เพื่ออัลลอฮ์",
+        "เมื่อครองอิห์รอมแล้ว มีข้อห้ามบางประการ เช่น การตัดผมหรือเล็บ การใช้น้ำหอม และการล่าสัตว์ โดยรายละเอียดอาจแตกต่างตามทัศนะของนักวิชาการ",
+        "หากมีกรณีเฉพาะ โปรดปรึกษาผู้ทรงความรู้ (อุละมาอ์) เนื้อหานี้เป็นคำแนะนำทั่วไป"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "การเนียตสำหรับอุมเราะห์โดยทั่วไปทำที่ใด",
+            "options": [
+              {
+                "textTH": "ในใจ",
+                "explanationTH": "ถูกต้อง การเนียตคือความตั้งใจในใจ ไม่จำเป็นต้องเอ่ยเป็นถ้อยคำ"
+              },
+              {
+                "textTH": "ต้องเอ่ยเสียงดังให้ผู้อื่นได้ยิน",
+                "explanationTH": "โดยทั่วไปไม่จำเป็นต้องเอ่ยเสียงดัง ความตั้งใจในใจเป็นหลัก"
+              },
+              {
+                "textTH": "ทำหลังฏอวาฟเสร็จ",
+                "explanationTH": "เนียตต้องมาก่อนเริ่มอุมเราะห์ ไม่ใช่หลังฏอวาฟ"
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "ข้อใดเป็นข้อห้ามขณะครองอิห์รอม",
+            "options": [
+              {
+                "textTH": "การใช้น้ำหอม",
+                "explanationTH": "ถูกต้อง โดยทั่วไปการใช้น้ำหอมเป็นข้อห้ามขณะครองอิห์รอม"
+              },
+              {
+                "textTH": "การดื่มน้ำ",
+                "explanationTH": "การดื่มน้ำไม่ใช่ข้อห้ามอิห์รอม"
+              },
+              {
+                "textTH": "การกล่าวตัลบิยะห์",
+                "explanationTH": "ตัลบิยะห์เป็นการปฏิบัติที่ส่งเสริมขณะครองอิห์รอม"
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "เมื่อมีกรณีเฉพาะเกี่ยวกับอิห์รอม ควรทำอย่างไร",
+            "options": [
+              {
+                "textTH": "ปรึกษาผู้ทรงความรู้ (อุละมาอ์)",
+                "explanationTH": "ถูกต้อง เนื้อหาในแอปเป็นคำแนะนำทั่วไป ไม่ใช่คำวินิจฉัยเฉพาะบุคคล"
+              },
+              {
+                "textTH": "เชื่อเนื้อหาในแอปแทนทุกกรณี",
+                "explanationTH": "แอปให้คำแนะนำทั่วไป ไม่ได้วินิจฉัยเฉพาะบุคคล"
+              },
+              {
+                "textTH": "ข้ามขั้นตอนอิห์รอมไปเลย",
+                "explanationTH": "อิห์รอมเป็นองค์ประกอบสำคัญของอุมเราะห์ ไม่ควรข้าม"
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-ihram.svg"
+    },
+    {
+      "id": "lesson-tawaf",
+      "titleTH": "ฏอวาฟอย่างเข้าใจ",
+      "titleEN": "Understanding Tawaf",
+      "summaryTH": "รู้จักการฏอวาฟ 7 รอบ จุดเริ่มต้น และวิธีนับรอบอย่างมั่นใจ",
+      "estimatedMinutes": 3,
+      "bodyTH": [
+        "ฏอวาฟคือการเดินเวียนรอบกะอบะฮ์ 7 รอบ โดยเริ่มและสิ้นสุดที่แนวหินดำ",
+        "ผู้แสวงบุญสามารถนับรอบด้วยตนเองได้ แอปนี้มีตัวนับที่ช่วยจำตัวเลขแม้ปิดแอปหรือใช้งานออฟไลน์",
+        "ระหว่างฏอวาฟ มีดุอาที่นิยมอ่านตามจุดต่าง ๆ เช่น ที่หินดำ ระหว่างมุมยะมานีกับหินดำ และเมื่อผ่านมะกอมอิบรอฮีม",
+        "หลังฏอวาฟ โดยทั่วไปนิยมละหมาด 2 ร็อกอะฮ์ใกล้มะกอมอิบรอฮีมหากทำได้",
+        "หากรู้สึกไม่แน่ใจเรื่องจำนวนรอบ ให้ใช้ตัวนับและหลีกเลี่ยงการรีบเร่ง เนื้อหานี้เป็นคำแนะนำทั่วไป"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "ฏอวาฟประกอบด้วยกี่รอบ",
+            "options": [
+              {
+                "textTH": "7 รอบ",
+                "explanationTH": "ถูกต้อง ฏอวาฟมี 7 รอบ"
+              },
+              {
+                "textTH": "5 รอบ",
+                "explanationTH": "จำนวนรอบของฏอวาฟคือ 7 รอบ"
+              },
+              {
+                "textTH": "3 รอบ",
+                "explanationTH": "จำนวนรอบของฏอวาฟคือ 7 รอบ"
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "ฏอวาฟเริ่มและสิ้นสุดที่ใด",
+            "options": [
+              {
+                "textTH": "ที่แนวหินดำ",
+                "explanationTH": "ถูกต้อง ฏอวาฟเริ่มและสิ้นสุดที่แนวหินดำ"
+              },
+              {
+                "textTH": "ที่เศาะฟา",
+                "explanationTH": "เศาะฟาเป็นจุดเริ่มของการสะแอ ไม่ใช่ฏอวาฟ"
+              },
+              {
+                "textTH": "ที่มัรวะฮ์",
+                "explanationTH": "มัรวะฮ์เป็นจุดสิ้นสุดของการสะแอ"
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "หากไม่แน่ใจว่าการนับรอบไปถึงไหน ควรทำอย่างไร",
+            "options": [
+              {
+                "textTH": "ใช้ตัวนับและนับอย่างมีสติ",
+                "explanationTH": "ถูกต้อง ตัวนับช่วยจำจำนวนและลดความกังวล"
+              },
+              {
+                "textTH": "เดาจำนวนแล้วเดินต่อทันที",
+                "explanationTH": "การเดาอาจทำให้จำนวนรอบคลาดเคลื่อน ควรใช้ตัวนับ"
+              },
+              {
+                "textTH": "เริ่มอุมเราะห์ใหม่ทั้งหมด",
+                "explanationTH": "ไม่จำเป็น ควรตรวจสอบจำนวนและปฏิบัติตามคำแนะนำของผู้ทรงความรู้หากกังวล"
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-tawaf.svg"
+    },
+    {
+      "id": "lesson-heart-before-feet",
+      "titleTH": "หัวใจก่อนเท้า",
+      "titleEN": "The heart before the feet",
+      "titleAR": "القلب قبل القدمين",
+      "summaryTH": "อุมเราะห์ไม่ได้เริ่มที่สนามบิน แต่เริ่มที่การกลับไปมองหัวใจของตัวเองอย่างซื่อตรง ก่อนที่เท้าจะก้าว",
+      "summaryEN": "Umrah does not begin at the airport. It begins with an honest look at your own heart, before the first step.",
+      "estimatedMinutes": 3,
+      "bodyTH": [
+        "ก่อนแพ็กกระเป๋า ลองหยุดถามตัวเองตรง ๆ ว่า \"ข้าพเจ้ามาที่นี่เพื่อใคร\" ถ้าคำตอบแรกที่ผุดขึ้นมาคือการได้ไป การได้เห็น หรือการได้ถ่ายรูป นั่นก็เป็นเรื่องธรรมชาติของมนุษย์ แต่คำตอบนั้นยังไม่ใช่จุดหมาย",
+        "การเดินทางทุกครั้งมีแรงผลักอยู่เบื้องหลัง บางคนมาเพราะถูกเรียกมานานแล้ว บางคนมาเพราะอยากรู้สึกว่าตัวเองดีขึ้น บางคนมาเพราะมีเรื่องที่ยังไม่กล้าพูดกับใครจริง ๆ ไม่มีแรงผลักใดที่ต้องละอาย ความจริงของมันเพียงต้องถูกมองเห็น",
+        "ความบริสุทธิ์ใจ (อิคลาศ) ไม่ได้หมายความว่าห้ามมีความรู้สึกอื่นอยู่เลย มันหมายถึงการที่เราเอาความรู้สึกอื่นไปวางไว้ข้างหลัง และให้สิ่งที่สำคัญที่สุดอยู่ตรงหน้า แม้จะไม่สมบูรณ์แบบในทุกวินาที",
+        "เมื่อไรที่รู้สึกว่ากำลังทำเพื่อให้คนอื่นเห็น ให้กลับมาถามตัวเองเบา ๆ ว่า \"ถ้าไม่มีใครรู้แม้แต่คนเดียว ข้าพเจ้ายังจะมาอีกไหม\" คำตอบนั้นไม่ต้องหรูหรา ขอแค่ซื่อตรง"
+      ],
+      "bodyEN": [
+        "Before you pack, stop and ask yourself plainly: who am I coming here for? If the first answer is to go, to see, to take photographs, that is simply human. But that answer is not yet the destination.",
+        "Every journey has a force behind it. Some come because they have been called for years. Some come because they want to feel better about themselves. Some come carrying something they have never dared say out loud. None of these needs shame; they only need to be seen honestly.",
+        "Sincerity (ikhlas) does not mean feeling nothing else. It means putting everything else behind you and keeping what matters most in front of you, even if not perfectly in every second.",
+        "Whenever you notice you are performing for an audience, ask yourself gently: if nobody knew, would I still come? The answer does not need to be beautiful. It only needs to be true."
+      ],
+      "reflectionTH": [
+        "ถ้าต้องพูดจุดหมายของทริปนี้ในหนึ่งประโยค โดยไม่ใช้คำว่าภาพถ่ายหรือของฝาก จะพูดว่าอะไร",
+        "มีส่วนไหนของชีวิตที่ข้าพเจ้ายังไม่ได้พูดความจริงกับตัวเอง และอยากทำความสะอาดก่อนพบพระองค์ไหม"
+      ],
+      "reflectionEN": [
+        "If you had to describe the purpose of this trip in one sentence without mentioning photographs or souvenirs, what would you say?",
+        "What part of your life have you not yet been honest about with yourself, that you would like to clean before standing before Allah?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "ตามบทเรียนนี้ เจตนาของหัวใจควรได้รับการสำรวจเมื่อใด",
+            "questionEN": "According to this lesson, when should the heart's intention be examined?",
+            "options": [
+              {
+                "textTH": "ก่อนการก้าวไปยังสถานที่ศักดิ์สิทธิ์",
+                "textEN": "Before stepping toward the sacred place",
+                "explanationTH": "ถูกต้อง การขัดเกลาครั้งแรกคือการมองเจตนาของตัวเองก่อน",
+                "explanationEN": "Correct — refinement starts with seeing your own intention first."
+              },
+              {
+                "textTH": "หลังซื้อชุดอิห์รอมแล้วเท่านั้น",
+                "textEN": "Only after buying the ihram garment",
+                "explanationTH": "บทเรียนชี้ว่าสิ่งภายนอกไม่ใช่จุดเริ่มของความบริสุทธิ์ใจ",
+                "explanationEN": "The lesson stresses that externals are not the start of sincerity."
+              },
+              {
+                "textTH": "ไม่จำเป็นต้องสำรวจเลย",
+                "textEN": "It does not need examining at all",
+                "explanationTH": "บทเรียนเน้นการทบทวนเจตนาหลายช่วงตลอดการเดินทาง",
+                "explanationEN": "The lesson stresses revisiting intention throughout the journey."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "ความบริสุทธิ์ใจ (อิคลาศ) ในบทเรียนนี้อธิบายว่าอย่างไร",
+            "questionEN": "How does the lesson describe sincerity (ikhlas)?",
+            "options": [
+              {
+                "textTH": "การวางสิ่งอื่นไว้ข้างหลังและให้สิ่งที่สำคัญที่สุดอยู่ตรงหน้า",
+                "textEN": "Placing everything else behind and keeping what matters most in front",
+                "explanationTH": "ถูกต้อง ไม่ใช่การไม่มีความรู้สึกอื่น แต่คือการลำดับความสำคัญของหัวใจ",
+                "explanationEN": "Correct — it is about ordering the heart, not the absence of other feelings."
+              },
+              {
+                "textTH": "การไม่รู้สึกอะไรเลยในทุกช่วง",
+                "textEN": "Feeling nothing at all at any point",
+                "explanationTH": "มนุษย์มีความรู้สึกเป็นธรรมชาติ อิคลาศคือเรื่องของความสำคัญ",
+                "explanationEN": "Humans naturally feel; ikhlas is about what comes first."
+              },
+              {
+                "textTH": "การเล่าเจตนาให้คนอื่นฟังบ่อย ๆ",
+                "textEN": "Announcing your intention often to others",
+                "explanationTH": "การประกาศไม่ได้ทำให้ใจบริสุทธิ์ขึ้น",
+                "explanationEN": "Announcement does not make the heart purer."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "เมื่อรู้ว่าเจตนากำลังเพื่อให้คนอื่นเห็น ควรทำอย่างไรตามบทเรียน",
+            "questionEN": "When you notice your intention is for others to see, what does the lesson suggest?",
+            "options": [
+              {
+                "textTH": "กลับมาถามตัวเองเบา ๆ อย่างซื่อตรง",
+                "textEN": "Gently return to an honest question with yourself",
+                "explanationTH": "ถูกต้อง เป็นการทบทวนอย่างอ่อนโยน ไม่ใช่การตำหนิตัวเอง",
+                "explanationEN": "Correct — a gentle return rather than self-punishment."
+              },
+              {
+                "textTH": "ยกเลิกการเดินทางทั้งหมด",
+                "textEN": "Cancel the whole journey",
+                "explanationTH": "บทเรียนไม่ได้บอกให้เลิก แต่บอกให้เอาสิ่งสำคัญกลับมาอยู่ตรงหน้า",
+                "explanationEN": "The lesson does not say to quit; it says to restore priority."
+              },
+              {
+                "textTH": "ทำต่อโดยไม่ต้องใส่ใจเจตนา",
+                "textEN": "Continue and ignore the intention",
+                "explanationTH": "เจตนาเป็นหัวใจของการงาน การดูแลมันควรเกิดขึ้นต่อเนื่อง",
+                "explanationEN": "Intention is central; it needs continuing care."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-heart-before-feet.svg"
+    },
+    {
+      "id": "lesson-niyyah-witness",
+      "titleTH": "เนียต คือการมีพยานภายใน",
+      "titleEN": "Niyyah: the witness within",
+      "titleAR": "النية: الشاهد في الداخل",
+      "summaryTH": "เจตนาไม่ใช่ถ้อยคำที่ต้องใหญ่โต มันคือพยานเงียบ ๆ ในใจที่รู้ว่าทำทำไม แม้ไม่มีใครเห็น",
+      "summaryEN": "Intention is not a grand statement. It is the quiet witness inside that knows why, even when no one sees.",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "เนียตไม่ใช่ลัทธิพิธีของคำ มันคือการที่ใจรู้ว่ากำลังทำอะไรและเพื่อใคร การเนียตจึงไม่ต้องเสียงดัง และบางครั้งไม่ต้องใช้คำเลย",
+        "มีบางอย่างที่ลึกกว่าคำพูด นั่นคือการมีพยานภายในผู้หนึ่งที่เราปกติมักหลอกไม่ได้นาน เพราะมันเห็นทั้งเหตุผลที่เราเอ่ยออกมา และเหตุผลที่เราเก็บไว้",
+        "การขัดเกลาเจตนาไม่ได้ทำครั้งเดียวจบ มันคือการกลับมาถามตัวเองซ้ำ ๆ ตลอดการเดินทาง ทั้งตอนที่เหนื่อย ตอนที่ผิดหวัง และตอนที่ภูมิใจ",
+        "เมื่อเนียตได้รับการดูแลอย่างสม่ำเสมอ การงานเล็ก ๆ ก็มีน้ำหนัก และการเดินทางที่ยาวนานก็ไม่กลายเป็นเพียงความทรงจำที่ถูกถ่ายรูปไว้"
+      ],
+      "bodyEN": [
+        "Niyyah is not a ritual of words. It is the heart knowing what it is doing and for whom, which is why it needs neither volume nor, sometimes, any words at all.",
+        "There is something deeper than speech: an inner witness we usually cannot fool for long, because it sees both the reason we say aloud and the reason we keep back.",
+        "Refining intention is not done once. It is a repeated return, all along the journey: when you are tired, when you are disappointed, and when you are proud.",
+        "When intention is cared for consistently, small acts gain weight, and a long journey does not shrink into just a set of photographs."
+      ],
+      "reflectionTH": [
+        "มีการกระทำใดในชีวิตที่ข้าพเจ้าเคยตั้งใจดี แต่เมื่อเวลาผ่านไปได้แปรเปลี่ยนเป็นอย่างอื่นไหม",
+        "วันนี้ ถ้าจะตั้งเจตนาใหม่ก่อนก้าว จะตั้งใจอย่างไรให้ซื่อตรงกับหัวใจจริง ๆ"
+      ],
+      "reflectionEN": [
+        "What act once began with a good intention but quietly changed into something else over time?",
+        "If you were to renew your niyyah today before the first step, how would you set your heart to keep it honest?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "บทเรียนนี้อธิบายเนียตว่าคืออะไร",
+            "questionEN": "How does this lesson describe niyyah?",
+            "options": [
+              {
+                "textTH": "การที่ใจรู้ว่ากำลังทำอะไรและเพื่อใคร",
+                "textEN": "The heart knowing what it is doing and for whom",
+                "explanationTH": "ถูกต้อง เนียตคือความรู้สึกตัวในใจ ไม่ใช่แค่ถ้อยคำ",
+                "explanationEN": "Correct — niyyah is the heart's awareness, not merely words."
+              },
+              {
+                "textTH": "การเอ่ยถ้อยคำให้ผู้คนรอบข้างได้ยิน",
+                "textEN": "Saying the words so people around can hear",
+                "explanationTH": "การออกเสียงไม่ใช่เงื่อนไขของเนียต",
+                "explanationEN": "Speaking aloud is not the condition for niyyah."
+              },
+              {
+                "textTH": "การเขียนบันทึกไว้ก่อนเดินทาง",
+                "textEN": "Writing it in a journal before travelling",
+                "explanationTH": "บันทึกช่วยทบทวนได้ แต่ไม่ใช่ตัวเนียต",
+                "explanationEN": "A journal can help reflection but is not itself the niyyah."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "การขัดเกลาเจตนาเป็นการงานแบบใด",
+            "questionEN": "What kind of work is refining intention?",
+            "options": [
+              {
+                "textTH": "ทำต่อเนื่อง ทุกครั้งที่จิตใจเปลี่ยน",
+                "textEN": "Ongoing, each time the heart shifts",
+                "explanationTH": "ถูกต้อง โดยเฉพาะเมื่อเหนื่อย ผิดหวัง หรือภูมิใจ",
+                "explanationEN": "Correct — especially when tired, disappointed or proud."
+              },
+              {
+                "textTH": "ทำเพียงครั้งเดียวตลอดทริป",
+                "textEN": "Done once for the whole trip",
+                "explanationTH": "บทเรียนย้ำว่าเป็นการกลับมาถามซ้ำ ๆ ต่อเนื่อง",
+                "explanationEN": "The lesson stresses a repeated return."
+              },
+              {
+                "textTH": "ทำเฉพาะตอนอยู่ต่อหน้าคนอื่น",
+                "textEN": "Only when others are watching",
+                "explanationTH": "นั่นกลับเป็นสิ่งที่เนียตตั้งใจจะชำระให้บริสุทธิ์",
+                "explanationEN": "That is precisely what niyyah purifies."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "พยานภายในที่บทเรียนกล่าวถึงคืออะไร",
+            "questionEN": "What is the inner witness this lesson speaks of?",
+            "options": [
+              {
+                "textTH": "สิ่งที่รู้ทั้งเหตุผลที่เราพูด และเหตุผลที่เราเก็บไว้",
+                "textEN": "Something that knows both the reason spoken and the reason held back",
+                "explanationTH": "ถูกต้อง เป็นเหตุผลว่าทำไมเราหลอกตัวเองได้ยาก",
+                "explanationEN": "Correct — which is why self-deception is hard to sustain."
+              },
+              {
+                "textTH": "เพื่อนร่วมทริปที่คอยจับตาดูเรา",
+                "textEN": "A travel companion who watches us",
+                "explanationTH": "พยานในที่นี้อยู่ภายในตัวเราเอง",
+                "explanationEN": "The witness here is within."
+              },
+              {
+                "textTH": "กล้องถ่ายรูปที่บันทึกทุกช่วงเวลา",
+                "textEN": "A camera recording each moment",
+                "explanationTH": "บทเรียนพูดถึงหัวใจ ไม่ใช่ภาพภายนอก",
+                "explanationEN": "The lesson speaks of the heart, not external images."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-niyyah-witness.svg"
+    },
+    {
+      "id": "lesson-stop-not-end",
+      "titleTH": "การหยุด ที่ไม่ใช่การสิ้นสุด",
+      "titleEN": "A pause, not an ending",
+      "titleAR": "توقّف، لا نهاية",
+      "summaryTH": "การครองอิห์รอมคือการวางบางสิ่งลงชั่วคราว เพื่อจะได้ยินสิ่งที่ต้องการให้เราได้ยิน",
+      "summaryEN": "Ihram is laying some things down for a while, so that what needs to be heard can be heard.",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "การลงจากชีวิตปกติชั่วคราวให้ความรู้สึกสองอย่างพร้อมกัน คือความปลอดภัยของการมีขอบเขตชัดเจน และความกระวนกระวายของการไม่มีสิ่งคุ้นเคยค้ำจุน",
+        "การงดของบางอย่างไม่ได้ทำเพราะมันเป็นของชั่วร้าย สิ่งส่วนใหญ่ที่เราหยุดนั้นดีในชีวิตปกติ มันเป็นที่ที่ช่วยเรามาก่อน การหยุดจึงไม่ใช่การปฏิเสธมัน แต่คือการให้มันพัก",
+        "เมื่อเราเลิกใช้สิ่งที่เคยพึ่งพา หัวใจจะเริ่มยืดห่วงกับสิ่งที่ยืนยาวกว่ามาก ห่วงนี้จะค่อย ๆ หยั่งรากทีละน้อย",
+        "ถ้ารู้สึกว่าข้อห้ามนี้หนักเกินไป ให้ลองเปลี่ยนคำถาม จาก \"อะไรที่ฉันเสียไป\" เป็น \"อะไรที่ฉันได้ยินมากขึ้นเพราะมัน\" คำตอบมักมาเงียบ ๆ กว่าจะรู้ตัว"
+      ],
+      "bodyEN": [
+        "Stepping out of ordinary life for a while brings two feelings at once: the safety of a clear boundary, and the agitation of losing what felt familiar.",
+        "What we set aside during ihram is not being called evil. Most of it was good in normal life, and it long carried us. The pause does not reject those things; it lets them rest.",
+        "When we loosen our grip on what we have leaned on, the heart begins to attach itself to what lasts far longer, and that attachment takes root slowly.",
+        "If a restriction feels too heavy, try turning the question around: from what am I losing, to what am I hearing because of it. The answer often arrives quietly, before you notice it."
+      ],
+      "reflectionTH": [
+        "ข้าพเจ้าเคยมีช่วงเวลาที่ต้องวางบางสิ่งลง และพบว่าการวางนั้นเปิดที่ว่างให้อะไรในใจหรือไม่",
+        "ถ้าต้องบอกความรู้สึกในวันแรกของการครองอิห์รอมด้วยคำเดียว จะเลือกคำว่าอะไร และเพราะอะไร"
+      ],
+      "reflectionEN": [
+        "Have you ever had to lay something down, and found it made room for something inside you?",
+        "If you had to describe your first day in ihram in a single word, which would you choose, and why?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "ตามบทเรียน การงดของบางอย่างในอิห์รอมเหมาะกับข้อใด",
+            "questionEN": "According to the lesson, what best describes the restrictions of ihram?",
+            "options": [
+              {
+                "textTH": "การให้ของดีในชีวิตปกติได้พัก ไม่ใช่การปฏิเสธมันทั้งหมด",
+                "textEN": "Letting good things in ordinary life rest, not rejecting them outright",
+                "explanationTH": "ถูกต้อง การงดหลายอย่างไม่ได้หมายความว่าสิ่งนั้นชั่วร้าย",
+                "explanationEN": "Correct — setting something aside does not make it evil."
+              },
+              {
+                "textTH": "การบอกว่าทุกอย่างที่งดชั่วคราวเป็นของต้องห้ามตลอดชีวิต",
+                "textEN": "Declaring every restricted thing forbidden for life",
+                "explanationTH": "ข้อกำหนดนี้มีช่วงเวลาเฉพาะและมีรายละเอียดทางวิชาการ",
+                "explanationEN": "These apply during ihram, with scholarly detail."
+              },
+              {
+                "textTH": "การทดสอบที่ต้องทนโดยไม่ต้องเข้าใจ",
+                "textEN": "A test to endure without understanding",
+                "explanationTH": "บทเรียนเชิญให้เข้าใจเหตุผลของการหยุด",
+                "explanationEN": "The lesson invites understanding the reason for the pause."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "เมื่อรู้สึกว่าข้อห้ามหนัก บทเรียนแนะนำให้เปลี่ยนคำถามเป็นอะไร",
+            "questionEN": "When restrictions feel heavy, what alternative question does the lesson suggest?",
+            "options": [
+              {
+                "textTH": "อะไรที่ฉันได้ยินมากขึ้นเพราะการหยุดนั้น",
+                "textEN": "What am I hearing more clearly because of this pause?",
+                "explanationTH": "ถูกต้อง เป็นคำถามที่พาความรู้สึกตัวกลับมา",
+                "explanationEN": "Correct — it brings awareness back."
+              },
+              {
+                "textTH": "ทำทุกอย่างให้เร็วขึ้นได้อย่างไร",
+                "textEN": "How can everything be done faster?",
+                "explanationTH": "ความเร็วไม่ใช่ทิศทางของบทเรียนนี้",
+                "explanationEN": "Speed is not the direction of this lesson."
+              },
+              {
+                "textTH": "ใครจะเข้าใจฉันได้จริง ๆ",
+                "textEN": "Who will really understand me?",
+                "explanationTH": "ประเด็นนี้ไม่ได้อยู่ในเรื่องของอิห์รอม",
+                "explanationEN": "That is not what ihram is addressing."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "เมื่อเลิกพึ่งพาสิ่งคุ้นเคย หัวใจควรเกิดอะไรขึ้นตามบทเรียน",
+            "questionEN": "When we loosen our grip on the familiar, what grows in the heart?",
+            "options": [
+              {
+                "textTH": "ความผูกพันที่ยืดไปยังสิ่งที่ยืนยาวกว่า",
+                "textEN": "An attachment reaching toward what lasts longer",
+                "explanationTH": "ถูกต้อง แม้จะค่อย ๆ หยั่งรากทีละน้อย",
+                "explanationEN": "Correct — though it takes root slowly."
+              },
+              {
+                "textTH": "ความกลัวที่ต้องรีบหนีไป",
+                "textEN": "A fear requiring immediate escape",
+                "explanationTH": "ความกลัวอาจมีได้ชั่วคราว แต่ไม่ใช่ทิศทางที่บทเรียนชี้",
+                "explanationEN": "Fear may be temporary, but it is not the direction the lesson points to."
+              },
+              {
+                "textTH": "ความภูมิใจที่อยู่เหนือคนอื่น",
+                "textEN": "Pride above others",
+                "explanationTH": "ไม่ใช่เป้าหมายของการหยุดชั่วคราว",
+                "explanationEN": "That is not the aim of the pause."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-stop-not-end.svg"
+    },
+    {
+      "id": "lesson-clothes-of-simplicity",
+      "titleTH": "ผ้าขาวสองผืนกับความเท่ากัน",
+      "titleEN": "Two white cloths and the great equalizer",
+      "titleAR": "ثوبان أبيضان وأعظم مساواة",
+      "summaryTH": "เมื่อสวมผ้าสองผืนที่ไม่มีตรา ไม่มียี่ห้อ ผู้คนรอบตัวก็กลายเป็นมนุษย์ที่เท่ากันอย่างเงียบ ๆ",
+      "summaryEN": "In two unmarked cloths, everyone around you quietly becomes simply human, and equals.",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "มีไม่กี่ครั้งในชีวิตที่เรายอมทิ้งเครื่องหมายของสถานะทั้งหมดพร้อมกัน ผ้าขาวสองผืนทำเช่นนั้นได้ ไม่มีตราบัตร ไม่มียี่ห้อ ไม่มีสีที่บอกว่าคนนี้รวยกว่าคนนั้น",
+        "เมื่อเครื่องหมายภายนอกถูกถอดออก ความแตกต่างที่แท้จริงของมนุษย์กลับชัดขึ้น นั่นคือคุณภาพของหัวใจ ไม่ใช่ตำแหน่งของกระเป๋าเงิน",
+        "ความเท่ากันนี้ไม่ใช่การบังคับให้ทุกคนเหมือนกัน แต่คือการยอมรับว่าทุกคนมีภาระของความดีและความเหนื่อยทางใจต่างกัน",
+        "เมื่อเดินผ่านคนแปลกหน้านับพันในชุดแบบเดียวกัน จะจำไม่ได้ว่าใครเป็นใคร นี่คือสิ่งที่สอนว่าความลึกไม่ได้อยู่ที่การจดจำ แต่อยู่ที่การยอมรับ"
+      ],
+      "bodyEN": [
+        "There are few times in life when we give up every marker of status at once. Two white cloths manage it: no badge, no label, no colour announcing who is richer.",
+        "When external markers come off, what actually separates people becomes clearer, which is the quality of the heart rather than the weight of a wallet.",
+        "This equality does not force everyone to be identical. It asks us to admit that every person carries a different load of good and of hidden tiredness.",
+        "When the movement passes thousands of strangers dressed the same, you cannot tell who is who. That is the teaching: depth is not found in remembering, but in accepting."
+      ],
+      "reflectionTH": [
+        "มีอะไรในชีวิตที่ข้าพเจ้าเคยใช้เพื่อบอกว่าตัวเองเป็นใคร และยินดีวางมันลงชั่วคราวไหม",
+        "เมื่อทุกคนดูคล้ายกัน ข้าพเจ้าจะเลือกปฏิบัติต่อคนข้างกายด้วยอะไร"
+      ],
+      "reflectionEN": [
+        "What have you used to signal who you are, and would you be willing to set it aside for a while?",
+        "When everyone looks alike, by what measure will you treat the person next to you?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "ตามบทเรียน ผ้าขาวสองผืนช่วยเรื่องใดมากที่สุด",
+            "questionEN": "According to the lesson, what most does the two-piece ihram garment do?",
+            "options": [
+              {
+                "textTH": "ถอดเครื่องหมายแสดงสถานะออกชั่วคราว",
+                "textEN": "It removes status markers for a while",
+                "explanationTH": "ถูกต้อง เมื่อเครื่องหมายภายนอกหายไป ความเท่ากันจึงเปิดเผย",
+                "explanationEN": "Correct — when external markers go, equality becomes visible."
+              },
+              {
+                "textTH": "ทำให้ทุกคนมีรสนิยมเหมือนกัน",
+                "textEN": "It makes everyone share the same taste",
+                "explanationTH": "บทเรียนพูดถึงการยอมรับ ไม่ใช่การบังคับให้เหมือนกัน",
+                "explanationEN": "The lesson is about acceptance, not uniformity."
+              },
+              {
+                "textTH": "ทำให้เห็นว่าใครมีความรู้มากที่สุด",
+                "textEN": "It reveals who is most knowledgeable",
+                "explanationTH": "การแต่งกายไม่ได้บอกคุณภาพของหัวใจ",
+                "explanationEN": "Clothing does not measure the heart."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "ความเท่ากันในบทเรียนนี้หมายถึงอะไร",
+            "questionEN": "What does equality mean in this lesson?",
+            "options": [
+              {
+                "textTH": "การยอมรับว่าทุกคนมีภาระของความดีและความเหนื่อยต่างกัน",
+                "textEN": "Accepting that each person carries a different load of good and hidden tiredness",
+                "explanationTH": "ถูกต้อง ความเท่ากันคือการยอมรับมนุษย์ ไม่ใช่การทำทุกคนเหมือนกัน",
+                "explanationEN": "Correct — equality is acceptance of persons, not making them identical."
+              },
+              {
+                "textTH": "การให้ทุกคนพูดคำเดียวกัน",
+                "textEN": "Having everyone speak the same words",
+                "explanationTH": "ไม่ใช่ประเด็นของบทเรียนนี้",
+                "explanationEN": "That is not the point of this lesson."
+              },
+              {
+                "textTH": "การให้ทุกคนได้ของฝากเท่ากัน",
+                "textEN": "Giving everyone equal souvenirs",
+                "explanationTH": "เรื่องวัตถุไม่ได้เกี่ยวกับความเท่ากันนี้",
+                "explanationEN": "Material things are not this equality."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "บทเรียนบอกว่าความลึกอยู่ที่สิ่งใด",
+            "questionEN": "Where does the lesson place depth?",
+            "options": [
+              {
+                "textTH": "การยอมรับ ไม่ใช่การจดจำ",
+                "textEN": "Acceptance, not remembering",
+                "explanationTH": "ถูกต้อง ไม่ใช่การจำหน้าคน แต่เป็นการยอมรับ",
+                "explanationEN": "Correct — not recalling faces, but accepting."
+              },
+              {
+                "textTH": "การจำหน้าและชื่อของทุกคนได้",
+                "textEN": "Remembering every face and name",
+                "explanationTH": "บทเรียนกล่าวถึงเกือบตรงกันข้าม",
+                "explanationEN": "The lesson says almost the opposite."
+              },
+              {
+                "textTH": "การมีของดีกว่าคนอื่น",
+                "textEN": "Having better things than others",
+                "explanationTH": "บทเรียนชี้ว่าของภายนอกไม่ได้บอกความลึกของหัวใจ",
+                "explanationEN": "The lesson stresses that externals do not reveal the heart's depth."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-clothes-of-simplicity.svg"
+    },
+    {
+      "id": "lesson-haram-gentleness",
+      "titleTH": "ความอ่อนโยนต่อผู้ที่มองไม่เห็น",
+      "titleEN": "Gentleness toward those we cannot see",
+      "titleAR": "الرفق بمن لا نراه",
+      "summaryTH": "เบื้องหลังกิจกรรมอุมเราะห์คือคนนับร้อยที่ไม่รู้จักชื่อเรา บทเรียนนี้คือการฝึกอ่อนโยนกับคนที่มองไม่เห็น",
+      "summaryEN": "Behind the rites stand hundreds of people who will never know your name, and this is training in gentleness toward them.",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "คนเราเรียนรู้ที่จะอ่อนโยนต่อคนที่เห็นได้ง่ายกว่ามาก แต่เศาะฟา มัรวะฮ์ และการเบียดกันในฝูงชนสอนสิ่งที่ตรงกันข้าม นั่นคือการอ่อนโยนต่อคนที่เราไม่ได้เห็น หรือเห็นเพียงแวบเดียว",
+        "ทุกครั้งที่ถูกเบียดหรือเบียดซ้ำ นั่นคือการฝึกว่าความกลัวของอีกคนก็ไม่ต่างจากของเรา ไม่มีใครออกแบบฝูงชนนั้นได้ แต่เราออกแบบได้ว่าจะตอบสนองอย่างไร",
+        "การอ่อนโยนไม่ได้แปลว่าต้องอดทนทุกกรณี บางครั้งการขอทางเบา ๆ และการถอยเล็ก ๆ ก็คือการเรียนรู้ความเคารพโดยไม่ต้องใช้คำ",
+        "การกำหนดพื้นที่ของตัวเองให้ชัดอาจมาจากความรัก ไม่ใช่จากความต้องการชนะ"
+      ],
+      "bodyEN": [
+        "We learn gentleness more easily with people we can see. Safa, Marwa and the crowding teach the harder lesson: gentleness toward those we never really see.",
+        "Every push and every moment of being pushed is practice in remembering that the other person's fear is no different from yours. No one designed the crowd, but you choose how to respond to it.",
+        "Gentleness does not mean enduring everything. Sometimes asking for space calmly, or stepping back a little, is how respect is learned without a word.",
+        "Setting your own boundaries clearly can come from care rather than from wanting to win."
+      ],
+      "reflectionTH": [
+        "มีครั้งหนึ่งที่ข้าพเจ้าตอบสนองอย่างรวดเร็วต่อสิ่งที่ไม่ได้ตั้งใจ และต่อมารู้ตัวว่าควรทำต่างออกไปไหม",
+        "การอ่อนโยนต่อคนที่มองไม่เห็น ควรเริ่มฝึกจากที่ใด"
+      ],
+      "reflectionEN": [
+        "Recall a moment you reacted quickly to something accidental and later wished you had acted differently.",
+        "Where must gentleness toward unseen people be practised first?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "บทเรียนนี้บอกว่าการอ่อนโยนต้องฝึกกับใครเป็นพิเศษ",
+            "questionEN": "With whom does this lesson say gentleness especially must be practised?",
+            "options": [
+              {
+                "textTH": "คนที่เราไม่ได้เห็นหรือเห็นเพียงแวบเดียว",
+                "textEN": "Those we never see or glimpse only briefly",
+                "explanationTH": "ถูกต้อง นี่คือบทเรียนของเศาะฟา มัรวะฮ์ และฝูงชน",
+                "explanationEN": "Correct — the lesson of Safa, Marwa and the crowd."
+              },
+              {
+                "textTH": "เฉพาะคนที่สนิทกับเราที่สุด",
+                "textEN": "Only those closest to us",
+                "explanationTH": "คนสนิทสอนได้ แต่บทเรียนนี้ชี้ไปที่คนแปลกหน้าที่มองไม่เห็น",
+                "explanationEN": "Close people teach us much, but this lesson points to unseen strangers."
+              },
+              {
+                "textTH": "คนที่เราจะพบตอนกลับบ้าน",
+                "textEN": "People we meet after returning home",
+                "explanationTH": "การฝึกนี้เริ่มในฝูงชนตรงหน้า",
+                "explanationEN": "The practice starts in the crowd in front of you."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "ตามบทเรียน การขอทางเบา ๆ และการถอยเล็ก ๆ เป็นอะไร",
+            "questionEN": "According to the lesson, what are asking for space calmly and stepping back a little?",
+            "options": [
+              {
+                "textTH": "การเรียนรู้ความเคารพโดยไม่ต้องพูด",
+                "textEN": "Learning respect without needing to speak",
+                "explanationTH": "ถูกต้อง และการอ่อนโยนไม่ได้หมายถึงการอดทนทุกกรณี",
+                "explanationEN": "Correct — and gentleness does not mean endless endurance."
+              },
+              {
+                "textTH": "การยอมแพ้ที่ไร้ค่า",
+                "textEN": "A worthless surrender",
+                "explanationTH": "บทเรียนมองการถอยว่าเป็นการเคารพ ไม่ใช่ความพ่ายแพ้",
+                "explanationEN": "The lesson frames stepping back as respect, not defeat."
+              },
+              {
+                "textTH": "สัญญาณว่าเราไม่ต้องการอยู่ตรงนั้น",
+                "textEN": "A sign that we do not want to be there",
+                "explanationTH": "บทเรียนพูดถึงความสัมพันธ์ระหว่างคน ไม่ใช่การจากไป",
+                "explanationEN": "The lesson is about relating to people, not leaving."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "เมื่อทุกคนมีฝูงชนอยู่รอบตัว เราออกแบบอะไรได้",
+            "questionEN": "When everyone is surrounded by a crowd, what can we control?",
+            "options": [
+              {
+                "textTH": "การตอบสนองของเราเอง",
+                "textEN": "Our own response",
+                "explanationTH": "ถูกต้อง ฝูงชนไม่ได้ขึ้นกับเรา แต่การตอบสนองของเราสามารถเลือกได้",
+                "explanationEN": "Correct — the crowd is not ours, but our response can be chosen."
+              },
+              {
+                "textTH": "พฤติกรรมของทุกคนรอบตัว",
+                "textEN": "Everyone else's behaviour",
+                "explanationTH": "บทเรียนเน้นการงานบนการตอบสนองของเราเอง",
+                "explanationEN": "The lesson focuses on our own response."
+              },
+              {
+                "textTH": "จำนวนคนที่อยู่รอบเรา",
+                "textEN": "How many people surround us",
+                "explanationTH": "จำนวนคนไม่ใช่สิ่งที่เรากำหนดได้ในฝูงชน",
+                "explanationEN": "We cannot determine the crowd's size."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-haram-gentleness.svg"
+    },
+    {
+      "id": "lesson-forgiveness-not-permission",
+      "titleTH": "การขออภัย ที่ไม่ใช่การให้อนุญาตตัวเอง",
+      "titleEN": "Asking forgiveness without granting yourself permission",
+      "titleAR": "الاستغفار: صدق قبل التبرير",
+      "summaryTH": "อิสติฆฟารไม่ใช่การบอกตัวเองว่าไม่เป็นไร แต่คือการยอมรับอย่างซื่อตรงว่านี่ไม่ใช่สิ่งที่หวังไว้",
+      "summaryEN": "Istighfar is not telling yourself it is fine. It is the honest admission that this is not what you had hoped.",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "มีความต่างระหว่างการขออภัยกับการให้อภัยตัวเองที่ง่ายเกินไป แบบแรกเริ่มจากความจริง แบบหลังมักเริ่มจากความกลัวการเผชิญหน้ากับตัวเอง",
+        "อิสติฆฟารไม่ต้องใช้คำยากลำบาก แต่ต้องซื่อตรง ยอมรับว่ามีบางครั้งที่ร่างกายอยู่ในที่ประเสริฐ แต่ใจยังไม่ไปถึงนั้น",
+        "หนึ่งในคุณค่าลึกคือการยอมรับว่าเราเคยทำผิดโดยไม่พูดแก้ตัว การพูดแก้ตัวทำให้ใจตึง การยอมรับทำให้ใจอ่อนลงบางอย่าง",
+        "การขออภัยจากพระเจ้ากับการขอการให้อภัยจากมนุษย์บางครั้งเป็นคนละเรื่องกัน การทำดีต่อคนที่เราเคยทำร้ายไว้ไม่ควรถูกเลื่อนไปทำทีหลัง"
+      ],
+      "bodyEN": [
+        "There is a difference between seeking forgiveness and forgiving oneself too easily. The first begins with truth; the second often begins with the fear of facing oneself.",
+        "Istighfar need not use grand words, but it must be honest: admitting that sometimes the body stood in a noble place while the heart had not yet arrived.",
+        "One of its deep values is admitting a wrong without arguing your case. Excuses tighten the heart; acknowledgment softens something inside it.",
+        "Seeking Allah's forgiveness and seeking another person's forgiveness are sometimes different matters. Making amends with people you have harmed should not be postponed."
+      ],
+      "reflectionTH": [
+        "มีเรื่องที่ข้าพเจ้าเคยให้อภัยตัวเองเร็วเกินไปไหม และจะเริ่มใหม่อย่างซื่อตรงได้อย่างไร",
+        "มีใครที่ข้าพเจ้ายังควรขอการให้อภัย และจะทำได้เมื่อไร"
+      ],
+      "reflectionEN": [
+        "Is there something you forgave yourself for too quickly? How might you begin again honestly?",
+        "Is there someone from whom you should still seek forgiveness, and when could you do it?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "บทเรียนแยกการขออภัยกับการให้อภัยตัวเองที่ง่ายเกินไปด้วยอะไร",
+            "questionEN": "What does the lesson use to separate seeking forgiveness from forgiving yourself too easily?",
+            "options": [
+              {
+                "textTH": "การเริ่มต้นจากความจริง ไม่ใช่ความกลัว",
+                "textEN": "Beginning with truth rather than fear",
+                "explanationTH": "ถูกต้อง อิสติฆฟารที่แท้เริ่มจากความจริง",
+                "explanationEN": "Correct — real istighfar begins with truth."
+              },
+              {
+                "textTH": "การเริ่มจากความกลัวการลงโทษ",
+                "textEN": "Beginning with fear of punishment",
+                "explanationTH": "ความกลัวอาจมีได้ แต่บทเรียนชี้ให้เริ่มที่ความจริงของหัวใจ",
+                "explanationEN": "Fear may be present, but the lesson points to truth in the heart."
+              },
+              {
+                "textTH": "การเริ่มจากการให้คนอื่นยอมรับเรา",
+                "textEN": "Beginning by asking others to accept us",
+                "explanationTH": "การโน้มน้าวคนอื่นไม่ใช่การขออภัยต่อพระเจ้า",
+                "explanationEN": "Persuading others is not istighfar."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "เมื่อทำผิด การแก้ตัวมีผลต่อหัวใจอย่างไรตามบทเรียน",
+            "questionEN": "According to the lesson, what does arguing your case do to the heart?",
+            "options": [
+              {
+                "textTH": "ทำให้ใจตึง ในขณะที่การยอมรับทำให้ใจอ่อนลง",
+                "textEN": "It tightens the heart, while acknowledgment softens it",
+                "explanationTH": "ถูกต้อง ความซื่อตรงคือกุญแจของความอ่อนนุ่มในหัวใจ",
+                "explanationEN": "Correct — honesty is the key to a softer heart."
+              },
+              {
+                "textTH": "ทำให้ใจเบาขึ้นทุกครั้ง",
+                "textEN": "It always lightens the heart",
+                "explanationTH": "บทเรียนบอกตรงข้าม ความแก้ตัวทำให้ใจตึง",
+                "explanationEN": "The lesson says the opposite: excuses tighten the heart."
+              },
+              {
+                "textTH": "ไม่มีผลใด ๆ ต่อหัวใจ",
+                "textEN": "It has no effect on the heart",
+                "explanationTH": "บทเรียนบอกชัดว่ามีผลต่อความอ่อนนุ่มของหัวใจ",
+                "explanationEN": "The lesson is clear that it affects the heart's softness."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "บทเรียนกล่าวถึงการขอการให้อภัยจากมนุษย์อย่างไร",
+            "questionEN": "How does the lesson treat seeking another person's forgiveness?",
+            "options": [
+              {
+                "textTH": "ไม่ควรถูกเลื่อนไปทำทีหลัง",
+                "textEN": "It should not be postponed",
+                "explanationTH": "ถูกต้อง การทำดีต่อคนที่เราเคยทำร้ายควรทำเมื่อทำได้",
+                "explanationEN": "Correct — amends should be made when possible."
+              },
+              {
+                "textTH": "ไม่จำเป็นเลยหากขอต่อพระเจ้าแล้ว",
+                "textEN": "It is unnecessary once you ask Allah",
+                "explanationTH": "บทเรียนแยกสองเรื่องนี้ออกจากกันชัดเจน",
+                "explanationEN": "The lesson clearly distinguishes the two."
+              },
+              {
+                "textTH": "ควรทำเฉพาะเมื่ออีกฝ่ายขอ",
+                "textEN": "It should be done only when the other party asks",
+                "explanationTH": "บทเรียนไม่ได้ผูกกับเงื่อนไขนั้น",
+                "explanationEN": "The lesson attaches no such condition."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-forgiveness-not-permission.svg"
+    },
+    {
+      "id": "lesson-return-dua-heart",
+      "titleTH": "เมื่อทุกคำเป็นของหัวใจ",
+      "titleEN": "When every word is a matter of the heart",
+      "titleAR": "حين تكون كل كلمة من القلب",
+      "summaryTH": "ดุอาจะเป็นของจริงได้เมื่อหัวใจได้ยินมัน ไม่ใช่เพียงเมื่อปากของเราขยับจนจบประโยค",
+      "summaryEN": "A du'a becomes real when the heart hears it, not merely when the mouth finishes the sentence.",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "มีคำวิงวอนที่เราเคยท่องจำตั้งแต่อายุยังน้อย แต่เมื่อเอ่ยในสถานที่ศักดิ์สิทธิ์ ความหมายของมันทำเหมือนกลับมาใหม่ทั้งหมด นั่นคือคุณค่าของการได้ยินอย่างรู้ตัว",
+        "ดุอาไม่ใช่การร่ายอะไรก็ได้ที่อยู่ในหัว การรู้ความหมายของคำที่ตัวเองกล่าวเป็นการฝึกความตรงไปตรงมากับหัวใจ การไม่รู้ความหมายไม่ใช่ความผิด แต่การค่อย ๆ เรียนรู้เพิ่มคือการให้สิ่งที่ลึกกว่า",
+        "มีคำถามว่าเมื่อคนกล่าวคำที่จำมา หัวใจได้ไปด้วยจริงหรือไม่ คงไม่มีคำตอบตายตัว แต่การภาวนาเริ่มได้ทุกครั้งที่เราเลือกกลับมาอยู่กับคำนั้นอีกครั้ง",
+        "การภาวนาไม่จำเป็นต้องยาว ไม่จำเป็นต้องเล่นคำไพเราะ สิ่งที่สำคัญคือการกลับมาของหัวใจที่จริงใจ"
+      ],
+      "bodyEN": [
+        "There are du'as we have known since childhood. Spoken in a sacred place, their meaning seems to arrive anew, and that is the value of listening with awareness.",
+        "Du'a is not reciting whatever is in your head. Knowing the meaning of what you say is practice in honesty with the heart. Not knowing is not a sin; learning slowly gives something deeper.",
+        "Some ask whether the heart goes along when someone repeats memorised words. There is no fixed answer, but prayer can begin each time you choose to return to the words.",
+        "A du'a need not be long or eloquent. What matters is the honest return of the heart."
+      ],
+      "reflectionTH": [
+        "มีดุอาคำใดที่ข้าพเจ้ารู้สึกว่าควรเข้าใจความหมายให้ลึกกว่านี้",
+        "ถ้าจะภาวนาด้วยคำพูดของตัวเองสั้น ๆ ไม่กี่คำ วันนี้จะภาวนาว่าอะไร"
+      ],
+      "reflectionEN": [
+        "Is there a du'a whose meaning you would like to understand more deeply?",
+        "If you prayed only a few words of your own, what would you say today?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "ตามบทเรียน การภาวนาเป็นของจริงเมื่อไร",
+            "questionEN": "According to the lesson, when does a du'a become real?",
+            "options": [
+              {
+                "textTH": "เมื่อหัวใจได้ยินคำนั้น",
+                "textEN": "When the heart hears the words",
+                "explanationTH": "ถูกต้อง ไม่ใช่เพียงเมื่อปากขยับจนจบประโยค",
+                "explanationEN": "Correct — not merely when the mouth finishes the sentence."
+              },
+              {
+                "textTH": "เมื่อกล่าวด้วยเสียงที่ดังพอ",
+                "textEN": "When spoken loudly enough",
+                "explanationTH": "บทเรียนไม่ได้เน้นเสียง แต่เน้นการได้ยินของหัวใจ",
+                "explanationEN": "The lesson stresses the heart hearing, not volume."
+              },
+              {
+                "textTH": "เมื่อภาวนาได้ทุกภาษา",
+                "textEN": "When recited in every language",
+                "explanationTH": "ความรู้ภาษาช่วยได้ แต่ไม่ใช่เงื่อนไขของการภาวนา",
+                "explanationEN": "Language knowledge helps but is not the condition."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "บทเรียนมองเรื่องการไม่รู้ความหมายของดุอาว่าอย่างไร",
+            "questionEN": "How does the lesson treat not knowing a du'a's meaning?",
+            "options": [
+              {
+                "textTH": "ไม่ใช่ความผิด แต่การเรียนรู้เพิ่มเป็นสิ่งที่ดีกว่า",
+                "textEN": "Not a sin, but learning more is better",
+                "explanationTH": "ถูกต้อง การฝึกเรียนรู้คือการให้สิ่งที่ลึกกว่า",
+                "explanationEN": "Correct — learning gives something deeper."
+              },
+              {
+                "textTH": "เป็นการผิดที่ต้องชดใช้ทันที",
+                "textEN": "A wrong requiring immediate compensation",
+                "explanationTH": "บทเรียนไม่ได้กล่าวถึงข้อกำหนดเช่นนั้น",
+                "explanationEN": "The lesson states no such requirement."
+              },
+              {
+                "textTH": "ไม่สำคัญเลย",
+                "textEN": "Not important at all",
+                "explanationTH": "ความเข้าใจช่วยให้คำภาวนากลับมาอยู่กับหัวใจ",
+                "explanationEN": "Understanding helps the words return to the heart."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "บทเรียนนี้บอกว่าดุอาจะต้องยาวแค่ไหน",
+            "questionEN": "How long does the lesson say a du'a needs to be?",
+            "options": [
+              {
+                "textTH": "ไม่ต้องยาวหรือไพเราะ สิ่งสำคัญคือหัวใจที่จริงใจ",
+                "textEN": "It need not be long or eloquent; the honest heart matters",
+                "explanationTH": "ถูกต้อง ความสั้นไม่ลดคุณค่าของการภาวนา",
+                "explanationEN": "Correct — brevity does not reduce the value of du'a."
+              },
+              {
+                "textTH": "ต้องยาวอย่างน้อยหนึ่งหน้า",
+                "textEN": "At least one page long",
+                "explanationTH": "ไม่ใช่เงื่อนไขที่บทเรียนกล่าวถึง",
+                "explanationEN": "That is not a condition in the lesson."
+              },
+              {
+                "textTH": "ขึ้นกับจำนวนคนที่ภาวนาด้วยกัน",
+                "textEN": "It depends on how many people pray together",
+                "explanationTH": "บทเรียนไม่ได้ผูกคุณค่าของดุอากับจำนวนคน",
+                "explanationEN": "The lesson does not tie the value of du'a to numbers."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-return-dua-heart.svg"
+    },
+    {
+      "id": "lesson-crowd-silence",
+      "titleTH": "ความเงียบภายในฝูงชน",
+      "titleEN": "An inner quiet inside the crowd",
+      "titleAR": "السكينة في الزحام",
+      "summaryTH": "แม้ในฝูงชนที่หนาแน่น หัวใจยังมีพื้นที่ที่ไม่มีใครเข้าไปได้ บทเรียนนี้คือการกลับไปที่พื้นที่นั้น",
+      "summaryEN": "Even in the thickest crowd, the heart keeps a room no one else can enter. This lesson is about returning to it.",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "เมื่อยืนในฝูงชนที่ล้น ความเงียบภายในอาจเป็นสิ่งที่อยู่ไกลที่สุด แต่กลับเป็นการเคลื่อนไหวที่สำคัญที่สุด นั่นคือการกลั้นหายใจ และการยืนอย่างมีสติ",
+        "ภายในฝูงชน เกือบทุกอย่างอยู่นอกเหนือการควบคุมของเรา แต่ความสนใจของเราไม่เป็นเช่นนั้น การเลือกกลับมาอยู่กับสิ่งที่ตรงหน้าแม้เพียงสิบวินาที คือการฝึกที่ใช้ได้ตลอดชีวิต",
+        "เมื่อเกิดความทุกข์ใจ ความเงียบไม่จำเป็นต้องหมายถึงการไม่มีอะไรเกิดขึ้น มันอาจหมายถึงการยอมอยู่ในที่ที่มีคนจำนวนมาก โดยไม่จำเป็นต้องตอบสนองทุกอย่างที่เกิดขึ้น",
+        "การภาวนาอย่างมีสติไม่ใช่แค่การร่ายคำ แต่คือการที่หัวใจกับคำนั้นมาอยู่ที่เดียวกันในขณะหนึ่ง"
+      ],
+      "bodyEN": [
+        "Standing in an overflowing crowd, inner quiet can feel like the furthest thing. Yet it may be the most important movement of all: breathing, and standing with awareness.",
+        "In a crowd, almost everything lies outside your control. Your attention does not. Choosing to return to what is in front of you, even for ten seconds, is practice that lasts a lifetime.",
+        "When the mind is troubled, quiet does not have to mean nothing is happening. It can mean consenting to be in a crowded place without reacting to everything in it.",
+        "Mindful du'a is not just the running of words; it is the heart and the words arriving in the same place at the same moment."
+      ],
+      "reflectionTH": [
+        "ในฝูงชน ข้าพเจ้าเคยรู้สึกสงบหรือว้าวุ่นกว่าปกติ และเพราะอะไร",
+        "ถ้ามีสิบวินาทีที่ได้อยู่กับตัวเองในฝูงชน วันนี้จะใช้ช่วงนั้นทำอะไร"
+      ],
+      "reflectionEN": [
+        "In a crowd, do you feel more at peace or more disturbed than usual, and why?",
+        "If you had ten quiet seconds inside a crowd today, what would you do with them?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "ตามบทเรียน ในฝูงชนสิ่งใดยังอยู่ในมือของเรา",
+            "questionEN": "According to the lesson, what remains in our hands inside a crowd?",
+            "options": [
+              {
+                "textTH": "ความสนใจของเรา",
+                "textEN": "Our attention",
+                "explanationTH": "ถูกต้อง นี่คือแกนของบทเรียนนี้",
+                "explanationEN": "Correct — this is the core of the lesson."
+              },
+              {
+                "textTH": "จำนวนคนที่อยู่รอบตัว",
+                "textEN": "The number of people around us",
+                "explanationTH": "จำนวนคนในฝูงชนอยู่นอกเหนือการควบคุมของเรา",
+                "explanationEN": "Crowd size is outside our control."
+              },
+              {
+                "textTH": "จังหวะการเคลื่อนของฝูงชน",
+                "textEN": "The rhythm of the crowd's movement",
+                "explanationTH": "จังหวะนั้นไม่ได้มาจากตัวเรา แต่ความสนใจของเรายังเลือกได้",
+                "explanationEN": "That rhythm is not ours, but our attention still is."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "ความเงียบภายในฝูงชนตามบทเรียนนี้อาจหมายถึงอะไร",
+            "questionEN": "What might inner quiet inside a crowd mean here?",
+            "options": [
+              {
+                "textTH": "การยอมอยู่ในที่มีคนมากโดยไม่ต้องตอบสนองทุกอย่าง",
+                "textEN": "Consenting to be in a crowded place without reacting to everything",
+                "explanationTH": "ถูกต้อง ไม่ใช่การถอนตัว แต่คือการมีสติอยู่กับที่",
+                "explanationEN": "Correct — not withdrawing, but staying aware."
+              },
+              {
+                "textTH": "การหลบหนีออกจากทุกคน",
+                "textEN": "Escaping away from everyone",
+                "explanationTH": "บทเรียนชี้ที่การยืนอยู่ตรงนั้นอย่างมีสติ",
+                "explanationEN": "The lesson points to standing there with awareness."
+              },
+              {
+                "textTH": "การงดภาวนาไปเลย",
+                "textEN": "Giving up du'a altogether",
+                "explanationTH": "บทเรียนปิดท้ายด้วยการภาวนาอย่างมีสติ",
+                "explanationEN": "The lesson closes with mindful du'a."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "บทเรียนนี้บอกว่าช่วงสั้นแค่ไหนก็ฝึกได้",
+            "questionEN": "What brief span does the lesson say is enough to practise?",
+            "options": [
+              {
+                "textTH": "สิบวินาที",
+                "textEN": "Ten seconds",
+                "explanationTH": "ถูกต้อง แม้เพียงสิบวินาทีก็เป็นการฝึกที่ใช้ได้ตลอดชีวิต",
+                "explanationEN": "Correct — ten seconds is lifelong practice."
+              },
+              {
+                "textTH": "หนึ่งชั่วโมง",
+                "textEN": "One hour",
+                "explanationTH": "บทเรียนไม่ได้กำหนดระยะเวลายาวเช่นนั้น",
+                "explanationEN": "The lesson sets no long duration."
+              },
+              {
+                "textTH": "จนกว่าจะภาวนาจบทั้งบท",
+                "textEN": "Until the whole du'a is finished",
+                "explanationTH": "บทเรียนแยกการภาวนาออกจากความยาวของคำ",
+                "explanationEN": "The lesson separates du'a from length."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-crowd-silence.svg"
+    },
+    {
+      "id": "lesson-after-the-deeds",
+      "titleTH": "หลังการงาน ไม่ใช่ปลายทาง",
+      "titleEN": "After the rites: not the finish line",
+      "titleAR": "بعد المناسك: ليست الخط الأخير",
+      "summaryTH": "จบการงานอุมเราะห์ไม่ใช่การจบการเดินทาง แต่คือการเริ่มก้าวกลับเข้าชีวิตประจำวันด้วยหัวใจที่ต่างจากเดิม",
+      "summaryEN": "Finishing the rites is not the end of the journey; it is the first step back into ordinary life with a changed heart.",
+      "estimatedMinutes": 3,
+      "bodyTH": [
+        "ช่วงเวลาหนึ่งที่สวยงามที่สุดของอุมเราะห์ คือวันที่การงานจบลงและทุกอย่างเงียบลง หัวใจที่เคยถูกเหนี่ยวด้วยสิ่งที่กำลังทำ กลับต้องเรียนรู้ที่จะหยุด",
+        "สิ่งที่นำกลับบ้านได้มักไม่ใช่อารมณ์ของการเดินทาง แต่วินัยและความตั้งใจที่ผ่านการทดลองมาแล้ว หลายคนกลับไปเร็วเกินไป และปล่อยให้ความประทับใจจางลงโดยไม่ตั้งใจ",
+        "การรักษาคุณภาพที่ได้มาจากอุมเราะห์ไม่ใช่เรื่องของความสมบูรณ์แบบ แต่คือการกลับมาหาเมื่อหลุด และการไม่ต้องโบยตัวเองเมื่อไม่ถึง",
+        "มีคำกล่าวหนึ่งที่สอนว่าการงานที่ยิ่งใหญ่ไม่ได้อยู่ที่ความสวยงามของการเริ่ม แต่อยู่ที่ความจริงใจของการกลับมา การเดินทางที่แท้จริงจะเริ่มต้นตรงที่ความประทับใจอยากจบลง"
+      ],
+      "bodyEN": [
+        "One of the most beautiful moments of umrah is when the rites end and everything goes quiet. A heart that was held by what it was doing must now learn to stop.",
+        "What you carry home is usually not the emotion of the journey but tested discipline and commitment. Many return too quickly and let the impression fade without noticing.",
+        "Keeping what umrah gave you is not a matter of perfection. It is about coming back after you slip, and about not flogging yourself for falling short.",
+        "A saying holds that the weight of an act lies not in the beauty of its beginning but in the honesty of its return. The real journey begins where the impression would like to end."
+      ],
+      "reflectionTH": [
+        "เมื่อการงานจบลง ข้าพเจ้าอยากรักษาอะไรไว้ และอยากปล่อยอะไรไป",
+        "มีใครรอบตัวที่ควรได้รับความอบอุ่นจากสิ่งที่ข้าพเจ้าได้เรียนรู้ครั้งนี้"
+      ],
+      "reflectionEN": [
+        "When the rites end, what do you want to keep, and what do you want to let go?",
+        "Who around you should receive some of the warmth you learned here?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "สิ่งที่นำกลับบ้านได้ตามบทเรียนคืออะไร",
+            "questionEN": "What does the lesson say is what we carry home?",
+            "options": [
+              {
+                "textTH": "วินัยและความตั้งใจที่ผ่านการทดลองมาแล้ว",
+                "textEN": "Tested discipline and commitment",
+                "explanationTH": "ถูกต้อง ไม่ใช่เพียงอารมณ์ของการเดินทาง",
+                "explanationEN": "Correct — not merely the emotion of the journey."
+              },
+              {
+                "textTH": "อารมณ์เบิกบานที่คงอยู่ตลอดไป",
+                "textEN": "A euphoric feeling that never leaves",
+                "explanationTH": "อารมณ์เปลี่ยนได้ แต่คุณภาพที่ได้รับการทดลองยังคงอยู่ได้",
+                "explanationEN": "Emotion shifts, but tested qualities can remain."
+              },
+              {
+                "textTH": "ภาพถ่ายให้มากที่สุด",
+                "textEN": "As many photographs as possible",
+                "explanationTH": "บทเรียนชี้ถึงสิ่งที่อยู่ภายในเป็นหลัก",
+                "explanationEN": "The lesson points chiefly to what is inside."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "คำกล่าวในบทเรียนเน้นเรื่องใด",
+            "questionEN": "What does the saying in the lesson emphasise?",
+            "options": [
+              {
+                "textTH": "ความจริงใจของการกลับมา",
+                "textEN": "The honesty of returning",
+                "explanationTH": "ถูกต้อง ไม่ใช่เพียงความสวยงามของการเริ่มต้น",
+                "explanationEN": "Correct — not only the beauty of the beginning."
+              },
+              {
+                "textTH": "ความสวยงามของการเริ่มต้นเท่านั้น",
+                "textEN": "Only the beauty of beginnings",
+                "explanationTH": "บทเรียนชี้ว่าความจริงใจของการกลับมามีน้ำหนักกว่า",
+                "explanationEN": "The lesson says the honesty of returning weighs more."
+              },
+              {
+                "textTH": "การหลีกเลี่ยงความผิดพลาดโดยสิ้นเชิง",
+                "textEN": "Avoiding any mistake at all",
+                "explanationTH": "บทเรียนไม่ได้เรียกหาความสมบูรณ์แบบ",
+                "explanationEN": "The lesson does not demand perfection."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "เมื่อหลุดจากคุณภาพที่ได้มา บทเรียนแนะนำอย่างไร",
+            "questionEN": "When you slip from what you gained, what does the lesson suggest?",
+            "options": [
+              {
+                "textTH": "กลับมาโดยไม่ต้องโบยตัวเอง",
+                "textEN": "Return, without flogging yourself",
+                "explanationTH": "ถูกต้อง ความจริงใจของการกลับมามีค่ากว่าความสมบูรณ์แบบ",
+                "explanationEN": "Correct — returning honestly matters more than perfection."
+              },
+              {
+                "textTH": "ถือว่าการเดินทางครั้งนี้ไร้ค่า",
+                "textEN": "Conclude the journey was worthless",
+                "explanationTH": "บทเรียนสอนให้กลับมา ไม่ใช่ตัดทิ้งทั้งหมด",
+                "explanationEN": "The lesson teaches returning, not discarding."
+              },
+              {
+                "textTH": "ทำการงานใหม่ทั้งหมดทันที",
+                "textEN": "Redo all the rites immediately",
+                "explanationTH": "ไม่ใช่คำแนะนำของบทเรียนนี้",
+                "explanationEN": "That is not this lesson's advice."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-after-the-deeds.svg"
+    },
+    {
+      "id": "lesson-leave-a-mark",
+      "titleTH": "ฝากไว้เพียงรอยเท้า ไม่ใช่ร่องรอยของตัวตน",
+      "titleEN": "Leave only footprints, not marks of the self",
+      "titleAR": "آثار خطوات لا آثار نفس",
+      "summaryTH": "สถานที่ศักดิ์สิทธิ์ไม่ต้องการให้เราทิ้งอะไรไว้ นอกจากรอยเท้าที่จะถูกฝูงชนกลืนหายในไม่กี่นาที",
+      "summaryEN": "A sacred place asks us to leave nothing behind but footprints that the crowd swallows within minutes.",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "มีบางอย่างที่ลึกในคำว่า \"ไม่ต้องทิ้งอะไรไว้\" ของสถานที่ศักดิ์สิทธิ์ มีคนผ่านมาเป็นล้านก่อนเรา และจะผ่านไปอีกเป็นล้านหลังเรา ทุกคนต่างก็อยากมีบางอย่างที่ยืนยันว่า \"ฉันเคยมาที่นี่\"",
+        "ความจริงแล้วสิ่งที่ยืนยันการมาไม่ได้อยู่ที่การถูกจดจำ แต่อยู่ที่สิ่งที่เราเปลี่ยนไป การมีส่วนร่วมในสถานที่หนึ่ง ไม่ได้ทำให้เราเป็นเจ้าของสถานที่นั้น",
+        "การยอมเป็นคนหนึ่งในฝูงชนที่ไม่มีชื่อ อาจเป็นบทเรียนที่ยากที่สุดของการเดินทาง เป็นบทเรียนเดียวกันกับความถ่อมตัว",
+        "เมื่อกลับบ้าน สิ่งที่ยังอยู่ไม่ใช่ร่องรอยในสถานที่ แต่คือคุณภาพของสิ่งที่เราทิ้งไว้กับคนที่เราใช้ชีวิตด้วย"
+      ],
+      "bodyEN": [
+        "There is something deep in a sacred place's quiet instruction: leave nothing behind. Millions passed before us and millions will pass after, each wanting some proof that I was here.",
+        "In truth, the proof of having come is not in being remembered, but in what has changed in us. Taking part in a place does not make us its owner.",
+        "Consenting to be one unnamed person in a crowd may be the hardest lesson of the journey, and it is the same lesson as humility.",
+        "When you return home, what remains is not a trace in that place but the quality of what you left with the people you live among."
+      ],
+      "reflectionTH": [
+        "ข้าพเจ้าเคยต้องการให้คนอื่นรู้ว่าตัวเองได้ทำสิ่งใด และความต้องการนั้นบอกอะไรเกี่ยวกับหัวใจ",
+        "มีร่องรอยอะไรที่ข้าพเจ้าอยากทิ้งไว้กับคนใกล้ตัวมากกว่าที่จะทิ้งไว้กับสถานที่"
+      ],
+      "reflectionEN": [
+        "Have you wanted others to know what you have done? What does that wanting say about your heart?",
+        "What trace would you rather leave with the people close to you than with a place?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "ตามบทเรียน สิ่งที่ยืนยันการเดินทางที่แท้จริงคืออะไร",
+            "questionEN": "According to the lesson, what truly proves the journey?",
+            "options": [
+              {
+                "textTH": "การเปลี่ยนแปลงที่เกิดขึ้นในตัวเรา",
+                "textEN": "The change that happened in us",
+                "explanationTH": "ถูกต้อง ไม่ใช่การถูกจดจำหรือการทิ้งร่องรอยไว้",
+                "explanationEN": "Correct — not being remembered or leaving a mark."
+              },
+              {
+                "textTH": "การถูกจดจำโดยคนในรุ่นต่อ ๆ ไป",
+                "textEN": "Being remembered by later generations",
+                "explanationTH": "บทเรียนแยกการถูกจดจำออกจากคุณค่าของการเดินทาง",
+                "explanationEN": "The lesson separates being remembered from the journey's value."
+              },
+              {
+                "textTH": "จำนวนภาพถ่ายที่มากขึ้น",
+                "textEN": "A larger number of photographs",
+                "explanationTH": "บทเรียนชี้ว่าคุณค่าอยู่ที่การเปลี่ยนแปลงภายใน",
+                "explanationEN": "The lesson places value on inner change."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "การยอมเป็นคนหนึ่งในฝูงชนที่ไม่มีชื่อ สอนบทเรียนใด",
+            "questionEN": "Being one unnamed person in a crowd teaches which lesson?",
+            "options": [
+              {
+                "textTH": "ความถ่อมตัว",
+                "textEN": "Humility",
+                "explanationTH": "ถูกต้อง บทเรียนนี้เป็นบทเรียนเดียวกับความถ่อมตัว",
+                "explanationEN": "Correct — it is the same lesson as humility."
+              },
+              {
+                "textTH": "การหลีกเลี่ยงผู้คน",
+                "textEN": "Avoiding people",
+                "explanationTH": "บทเรียนไม่ได้ชี้ให้หลบหนี แต่ชี้ให้ยอม",
+                "explanationEN": "The lesson does not point to escaping but to accepting."
+              },
+              {
+                "textTH": "การแข่งขันเพื่อให้ถูกจำได้",
+                "textEN": "Competing to be remembered",
+                "explanationTH": "บทเรียนชี้ตรงกันข้ามกับความต้องการถูกจำ",
+                "explanationEN": "The lesson points away from wanting to be remembered."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "เมื่อกลับบ้านมา สิ่งที่ยังอยู่กับเราคืออะไร",
+            "questionEN": "After returning home, what remains with us?",
+            "options": [
+              {
+                "textTH": "คุณภาพของสิ่งที่เราทิ้งไว้กับคนที่เราใช้ชีวิตด้วย",
+                "textEN": "The quality of what we left with the people we live among",
+                "explanationTH": "ถูกต้อง บทเรียนชี้ว่าคุณภาพนั้นไปกับเรา",
+                "explanationEN": "Correct — the lesson says that quality travels with us."
+              },
+              {
+                "textTH": "ร่องรอยที่เราทิ้งไว้ในสถานที่",
+                "textEN": "The mark we left in the place",
+                "explanationTH": "บทเรียนบอกตรงข้าม ร่องรอยนั้นไม่ใช่สิ่งที่ยังอยู่",
+                "explanationEN": "The lesson says the opposite: that mark is not what remains."
+              },
+              {
+                "textTH": "จำนวนคนที่จำเราได้",
+                "textEN": "How many people remember us",
+                "explanationTH": "บทเรียนแยกการถูกจดจำออกจากคุณภาพที่แท้จริง",
+                "explanationEN": "The lesson separates being remembered from true quality."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-leave-a-mark.svg"
+    }
+  ]
+}

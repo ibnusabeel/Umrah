@@ -1,0 +1,9 @@
+/* localFont emits a different hashed family per weight, so resolve the real family
+   names at runtime instead of hard-coding them. styles/tokens.css holds the fallbacks. */
+:root {
+  --font-ui: var(--font-sarabun, "Sarabun"), system-ui, sans-serif;
+  /* Scheherazade New first (D-012). The fallbacks are deliberately all serif Naskh/Nastaliq cuts:
+     a sans-serif Arabic fallback that happens to carry the glyph would silently win the shaping
+     and the shipped face would never appear. */
+  --font-ar: var(--font-scheherazade, "Scheherazade New"), "Scheherazade", "Noto Naskh Arabic", "Amiri", serif;
+}

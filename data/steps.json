@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "step-1",
+      "stepNo": 1,
+      "titleTH": "เตรียมตัวก่อนเดินทาง",
+      "titleEN": "Prepare before travelling",
+      "summaryTH": "เตรียมความพร้อมเรื่องเอกสาร สุขภาพ และการเรียนรู้ขั้นตอนอุมเราะห์ก่อนออกเดินทาง โดยทั่วไปถือเป็นการเตรียมตัวที่เป็นสุนัต และควรศึกษาขั้นตอนให้เข้าใจก่อนเดินทาง",
+      "badge": "sunnah",
+      "reciteRefs": ["dua-travel"],
+      "audioRefs": ["dua-travel"],
+      "rulesLink": false
+    },
+    {
+      "id": "step-2",
+      "stepNo": 2,
+      "titleTH": "อิห์รอม + เนียต",
+      "titleEN": "Ihram and intention",
+      "summaryTH": "ครองอิห์รอมและตั้งเจตนา (เนียต) เพื่อทำอุมเราะห์ การเนียตอยู่ในใจและไม่จำเป็นต้องเอ่ยเป็นถ้อยคำ โดยทั่วไปการครองอิห์รอมและเนียตเป็นองค์ประกอบที่จำเป็นของอุมเราะห์",
+      "badge": "mandatory",
+      "reciteRefs": ["dua-talbiyah"],
+      "audioRefs": ["dua-talbiyah"],
+      "rulesLink": false
+    },
+    {
+      "id": "step-3",
+      "stepNo": 3,
+      "titleTH": "ตัลบิยะห์",
+      "titleEN": "Talbiyah",
+      "summaryTH": "กล่าวตัลบิยะห์ขณะเดินทางไปยังมักกะฮ์และต่อเนื่องจนถึงจุดเริ่มฏอวาฟ (หรือเมื่อเห็นกะอบะฮ์) แล้วจึงหยุด ถ้อยคำนี้แสดงการตอบรับคำเรียกของอัลลอฮ์ และโดยทั่วไปถือเป็นสุนัต",
+      "badge": "sunnah",
+      "reciteRefs": ["dua-talbiyah"],
+      "audioRefs": ["dua-talbiyah"],
+      "rulesLink": false
+    },
+    {
+      "id": "step-4",
+      "stepNo": 4,
+      "titleTH": "เข้ามัสยิด (Masjid al-Haram)",
+      "titleEN": "Entering Masjid al-Haram",
+      "summaryTH": "เข้าสู่มัสยิดอัลหะรอมด้วยเท้าขวาและกล่าวดุอาเข้าสุเหร่า เดินตรงไปยังจุดเริ่มฏอวาฟที่หินดำ โดยทั่วไปถือเป็นสุนัต",
+      "badge": "sunnah",
+      "reciteRefs": ["dua-enter-masjid"],
+      "audioRefs": ["dua-enter-masjid"],
+      "rulesLink": false
+    },
+    {
+      "id": "step-5",
+      "stepNo": 5,
+      "titleTH": "ฏอวาฟ 7 รอบ",
+      "titleEN": "Tawaf — 7 rounds",
+      "summaryTH": "เดินเวียนรอบกะอบะฮ์ 7 รอบ เริ่มและสิ้นสุดที่หินดำ กล่าวตักบีรเมื่อผ่านหินดำ และอ่านดุอาตามจุดต่าง ๆ ระหว่างฏอวาฟ โดยทั่วไปการฏอวาฟเป็นองค์ประกอบที่จำเป็นของอุมเราะห์",
+      "badge": "mandatory",
+      "reciteRefs": ["dua-black-stone", "dua-between-corners", "dua-maqam"],
+      "audioRefs": ["dua-black-stone", "dua-between-corners", "dua-maqam"],
+      "rulesLink": true
+    },
+    {
+      "id": "step-6",
+      "stepNo": 6,
+      "titleTH": "ละหมาด 2 ร็อกอะฮ์",
+      "titleEN": "Pray two rak'ah",
+      "summaryTH": "ละหมาด 2 ร็อกอะฮ์หลังฏอวาฟ โดยทั่วไปทำใกล้มะกอมอิบรอฮีมหากทำได้ โดยทั่วไปถือเป็นสุนัต และบางทัศนะถือเป็นวาญิบ لذاโปรดศึกษารายละเอียดเพิ่มเติม",
+      "badge": "sunnah",
+      "reciteRefs": ["dua-maqam"],
+      "audioRefs": ["dua-maqam"],
+      "rulesLink": false
+    },
+    {
+      "id": "step-7",
+      "stepNo": 7,
+      "titleTH": "สะแอ 7 เที่ยว",
+      "titleEN": "Sa'i — 7 trips",
+      "summaryTH": "เดินระหว่างเศาะฟาและมัรวะฮ์ 7 เที่ยว โดยเริ่มที่เศาะฟาและสิ้นสุดที่มัรวะฮ์ กล่าวดุอาเมื่อขึ้นเศาะฟาและระหว่างสะแอ โดยทั่วไปการสะแอเป็นองค์ประกอบที่จำเป็นของอุมเราะห์",
+      "badge": "mandatory",
+      "reciteRefs": ["dua-safa", "dua-sai"],
+      "audioRefs": ["dua-safa", "dua-sai"],
+      "rulesLink": false
+    },
+    {
+      "id": "step-8",
+      "stepNo": 8,
+      "titleTH": "ตัดผม / ตัดเล็บ (تحلل)",
+      "titleEN": "Trim hair or nails (ending ihram)",
+      "summaryTH": "ตัดผมหรือตัดเล็บเพื่อออกจากสภาพอิห์รอม (ตะหัลลุล) หลังทำครบทุกขั้นตอน แล้วกล่าวดุอาสรรเสริญและขอการตอบรับ โดยทั่วไปการตัดผมหรือเล็บเป็นองค์ประกอบที่จำเป็นในการสิ้นสุดอิห์รอม",
+      "badge": "mandatory",
+      "reciteRefs": ["dua-after-umrah"],
+      "audioRefs": ["dua-after-umrah"],
+      "rulesLink": false
+    }
+  ]
+}

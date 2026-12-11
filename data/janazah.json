@@ -1,0 +1,277 @@
+{
+  "schema": 1,
+  "introTH": "ญะนาซะห์คือละหมาดที่มุสลิมยืนส่งผู้ล่วงลับก่อนนำศพไปฝัง เป็นหน้าที่ของชุมชน (ฟัรฎูกิฟายะห์) — ถ้ามีผู้หนึ่งทำครบ หน้าที่นั้นก็พ้นจากคนอื่น สิ่งที่ต่างจากละหมาดทั่วไปคือไม่มีรุกูอ์ ไม่มีสุญูด ไม่มีตะชะฮ์ฮุด และไม่มีอะซานหรืออิกอมะห์ มีเพียงการยืน 4 ตักบีร และสลามครั้งเดียว หน้านี้รวมลำดับการละหมาดอย่างละเอียด พร้อมคำที่มัสยิดใช้ประกาศเรียกการละหมาดนี้ เพื่อให้ฟังประกาศแล้วรู้ว่าต้องเตรียมตัวอย่างไร",
+  "introEN": "Janazah is the prayer Muslims stand to farewell someone who has passed, before the body is buried. It is a community obligation (fard kifayah) — when some of the community perform it, the obligation is lifted from everyone else. It differs from other prayers: no bowing, no prostration, no tashahhud, and no call to prayer. Only standing, four takbirs, and a single closing salam. Below is the full sequence, with the words mosques actually use when announcing it — so a heard announcement tells you what to do next.",
+  "introAR": "صلاة الجنازة هي الصلاة التي يقفها المسلمون توديعًا لمن مات قبل دفنه، وهي فرض كفاية: إن أداها بعض المجتمع سقط عن الباقين. وتختلف عن غيرها من الصلوات: لا ركوع فيها ولا سجود ولا تشهد، ولا أذان ولا إقامة؛ إنما قيام وتكبيرات أربع وتسليمة واحدة. هذا الدليل يوضح الترتيب خطوة بخطوة، ويجمع الألفاظ التي تستعملها المساجد في الإعلان عنها.",
+  "steps": [
+    {
+      "id": "jnz-stand",
+      "order": 1,
+      "titleTH": "ก่อนตักบีรแรก: การยืนและแถว",
+      "titleEN": "Before the first takbir: standing and the rows",
+      "titleAR": "قبل التكبيرة الأولى: القيام والصفوف",
+      "bodyTH": [
+        "ให้ผู้ละหมาดหันหน้าไปทางกิบลัต และวางศพไว้ข้างหน้า ระหว่างผู้ละหมาดกับกิบลัต ถ้าศพอยู่ในมัฆฟิรอห์ (ที่วางศพ) ให้วางศพหันหน้าไปทางกิบลัตด้วย",
+        "ยืนเรียงเป็นแถวโดยมีอิมามอยู่หน้าสุด ผู้หญิงยืนแถวหลังหรือแถวแยก เด็กเล็กยืนรวมกับผู้ใหญ่ได้ ถ้ามีผู้ละหมาดเพียงคนเดียวก็ยืนคนเดียวได้ — ฟัรฎูกิฟายะห์พ้นด้วยการละหมาดของคนเดียว",
+        "ตั้งเจตนาในใจว่า «ข้าพเจ้าละหมาดญะนาซะห์ 4 ตักบีร เพื่ออัลลอฮ์» ไม่ต้องกล่าวให้คนอื่นได้ยิน และไม่ต้องมีมินบัรหรือเครื่องขยายเสียง"
+      ],
+      "bodyEN": [
+        "The people praying face the qiblah with the body placed in front of them, between them and the qiblah. If the body is in a bier, it too is turned toward the qiblah.",
+        "Stand in rows with the imam at the front. Women stand in a rear row or in a separate row; small children may stand with the adults. A single person praying alone fulfils the obligation — the community obligation is lifted even by one.",
+        "Form the intention in the heart — «I pray the janazah prayer, four takbirs, for Allah» — without saying it aloud. No minbar or microphone is needed."
+      ],
+      "bodyAR": [
+        "يستقبل المصلون القبلة والجنازة أمامهم بينهم وبين القبلة، وإن كانت على سرير أو حامل توجهت إليه أيضًا.",
+        "يقفون صفوفًا والإمام في المقدمة، والنساء في صف متأخر أو صف مستقل، ويجوز أن يقف الطفل مع الكبار. ومن صلّى منفردًا أجزأه ذلك، وتسقط الفريضة عن غيره.",
+        "ينوي في قلبه: «أصلّي صلاة الجنازة أربع تكبيرات لله» ولا يجهر بها، ولا حاجة إلى منبر أو مكبر صوت."
+      ],
+      "noteTH": "ถ้าเห็นศพอยู่ไกลจนแยกไม่ออกว่าทางไหน ให้ยืนให้แนวเดียวกับที่ทราบว่าศพอยู่ ถ้าไม่ทราบเลยให้ใช้ญะนาซะห์ฆอยบ์ (อธิบายไว้ท้ายหน้า)",
+      "noteEN": "If the body is too far away to place in front of you, stand in line with where you know it is; if you cannot know, use the absent-funeral prayer (ghaib) explained at the foot of this page.",
+      "noteAR": "إن كان الميت بعيدًا بحيث لا يمكن جعله أمامك فقف في محاذاته إن عرفت جهته، وإلا فصلِّ صلاة الغائب الموضحة في أسفل الصفحة.",
+      "figure": "rows"
+    },
+    {
+      "id": "jnz-takbir-1",
+      "order": 2,
+      "titleTH": "ตักบีรที่ 1 — เปิดการละหมาดและอ่านฟาติฮะห์",
+      "titleEN": "First takbir — opening the prayer and al-Fatihah",
+      "titleAR": "التكبيرة الأولى: افتتاح الصلاة والفاتحة",
+      "bodyTH": [
+        "ยกมือทั้งสองขึ้นระดับไหล่หรือใบหู กล่าว «อัลลอฮุอักบัร» แล้ววางมือขวาบนมือซ้ายบนอก — นี่คือตักบีรุลอิห์รอม เมื่อกล่าวแล้วถือว่าเข้าสู่การละหมาด",
+        "อ่านซูเราะห์อัลฟาติฮะห์ให้ครบ ตามมัซฮับชาฟิอีการอ่านฟาติฮะห์ในตักบีรแรกเป็นรุกน์ การอ่านซูเราะห์อื่นต่อท้ายไม่ใช่เงื่อนไข แต่ถ้าสะดวกจะอ่านซูเราะห์สั้น ๆ ก็ได้",
+        "ฟังเสียงอิมามให้ดี ไม่ต้องทวนคำตามอิมาม และไม่ต้องขยับริมฝีปากตาม — แต่ละคนอ่านของตนเอง"
+      ],
+      "bodyEN": [
+        "Raise both hands to shoulder or ear height, say «Allahu akbar», then place the right hand over the left on the chest. This is the opening takbir; once it is said, you are inside the prayer.",
+        "Recite Surah al-Fatihah in full — in the Shafi'i school reciting it at the first takbir is an essential. Adding another surah afterwards is not a condition, though a short one is fine.",
+        "Follow the imam's voice rather than moving your lips in time with it; each person recites for themselves."
+      ],
+      "bodyAR": [
+        "ترفع اليدان إلى المنكبين أو الأذنين ويقال: «الله أكبر»، ثم توضع اليد اليمنى على اليسرى على الصدر، وهي تكبيرة الإحرام، وبها يدخل في الصلاة.",
+        "تقرأ سورة الفاتحة كاملة، وقراءتها عند التكبيرة الأولى ركن عند الشافعية، ولا يشترط أن يتبعها سورة، ويجوز قراءة سورة قصيرة.",
+        "يتبع صوت الإمام دون أن يردد كلامه، فكل مصلٍّ يقرأ لنفسه."
+      ],
+      "arabic": "اللهُ أَكْبَر",
+      "arabicTH": "อัลลอฮ์ผู้ทรงยิ่งใหญ่ (อัลลอฮุอักบัร)",
+      "figure": "takbir"
+    },
+    {
+      "id": "jnz-takbir-2",
+      "order": 3,
+      "titleTH": "ตักบีรที่ 2 — เศาะละวาต",
+      "titleEN": "Second takbir — the salawat",
+      "titleAR": "التكبيرة الثانية: الصلاة على النبي",
+      "bodyTH": [
+        "กล่าว «อัลลอฮุอักบัร» ครั้งที่สอง โดยไม่ต้องยกมือตามมัซฮับชาฟิอี แล้วอ่านเศาะละวาตอิบรอฮีมียะห์ เหมือนเศาะละวาตในตะชะฮ์ฮุด เพื่อขอพรแด่ท่านนบี",
+        "เศาะละวาตที่สั้นที่สุด «อัลลอฮุมมะ ศ็อลลิ อะลา มุฮัมมัด» ถ้าจำแบบอิบรอฮีมียะห์ได้ครบให้อ่านครบ เพราะครอบคลุมกว่า",
+        "ไม่มีบทอ่านอื่นแทรกระหว่างตักบีร — หลังจากเศาะละวาตแล้วให้หยุดนิ่งเงียบ ๆ รอตักบีรถัดไป"
+      ],
+      "bodyEN": [
+        "Say «Allahu akbar» a second time — in the Shafi'i school the hands are not raised for the second, third or fourth takbir — then recite the Ibrahimiyyah salawat, the same one used in the tashahhud.",
+        "The shortest form is «Allahumma salli 'ala Muhammad». If you know the full Ibrahimiyyah, recite it whole — it is more complete.",
+        "Nothing else is recited between takbirs; after the salawat, wait quietly for the next one."
+      ],
+      "bodyAR": [
+        "يكبر التكبيرة الثانية من غير رفع اليدين عند الشافعية، ثم يصلي على النبي بالألفاظ الإبراهيمية كما في التشهد.",
+        "وأقصرها: «اللهم صل على محمد»، وإن حفظ الألفاظ الإبراهيمية كاملة قرأها؛ فهي أتم.",
+        "ولا يقرأ بين التكبيرات غيرها، بل يسكت بعد الصلاة على النبي منتظرًا التكبيرة التالية."
+      ],
+      "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ",
+      "arabicTH": "โอ้อัลลอฮ์ โปรดประทานพรแด่ท่านนบีมุฮัมมัด",
+      "figure": "folded"
+    },
+    {
+      "id": "jnz-takbir-3",
+      "order": 4,
+      "titleTH": "ตักบีรที่ 3 — ดุอาอ์ให้ผู้ล่วงลับ",
+      "titleEN": "Third takbir — the prayer for the deceased",
+      "titleAR": "التكبيرة الثالثة: الدعاء للميت",
+      "bodyTH": [
+        "กล่าวตักบีรที่สาม แล้วอ่านดุอาอ์ขออภัยโทษและความเมตตาแด่ผู้ตาย จุดที่ควรระวังที่สุดคือสรรพนาม: ผู้ตายเป็นชายใช้ «ฮู» ผู้ตายเป็นหญิงใช้ «ฮา»",
+        "ตัวอย่างสำหรับผู้ตายชาย: «อัลลอฮุมมัฆฟิรละฮู วะรหัมฮู วะอ์ฟุฮู วะอากริมฮู วะอัสกินฮุ อัลญันนะห์» — โอ้อัลลอฮ์ โปรดอภัยโทษแก่เขา เมตตาเขา ยกโทษให้เขา ให้เกียรติเขา และให้เขาอยู่ในสวรรค์",
+        "ถ้าผู้ตายยังเป็นเด็ก ให้เปลี่ยนถ้อยคำเป็นการขอให้เด็กนั้นเป็นที่พึ่งและเป็นรางวัลที่รอเราอยู่ในวันหน้า ถ้าไม่รู้จักผู้ตายดีนัก ขออภัยโทษแด่เขาและแด่มุสลิมทั้งหลายก็เพียงพอ"
+      ],
+      "bodyEN": [
+        "Say the third takbir, then ask forgiveness and mercy for the deceased. The most important detail is the pronoun: «hu» for a man, «ha» for a woman.",
+        "For a man, for example: «Allahumma ghfir lahu wa rhamhu wa 'fu 'anhu wa akrimhu wa askinhu al-jannah» — O Allah, forgive him, have mercy on him, pardon him, honour him, and let him dwell in Paradise.",
+        "If the deceased is a child, the wording shifts to asking that the child be a source of reward waiting for the parents. If you did not know the person well, asking forgiveness for them and for all Muslims is enough."
+      ],
+      "bodyAR": [
+        "يكبر التكبيرة الثالثة ثم يدعو للميت بالمغفرة والرحمة، وأدق ما ينبغي مراعاته ضمير المخاطب: «هو» للميت الذكر و«هي» للأنثى.",
+        "ومن الدعاء للرجل: «اللهم اغفر له وارحمه واعف عنه وأكرمه وأسكنه الجنة».",
+        "وإن كان الميت طفلًا فالدعاء أن يكون له سلفًا وذخرًا لأهله، ومن لم يعرف الميت معرفة قريبة كفاه أن يستغفر له ولجميع المسلمين."
+      ],
+      "arabic": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَاعْفُ عَنْهُ وَأَكْرِمْهُ وَأَسْكِنْهُ الْجَنَّةَ",
+      "arabicTH": "โอ้อัลลอฮ์ โปรดอภัยโทษแก่เขา เมตตาเขา ยกโทษให้เขา ให้เกียรติเขา และให้เขาอยู่ในสวรรค์",
+      "figure": "folded"
+    },
+    {
+      "id": "jnz-takbir-4",
+      "order": 5,
+      "titleTH": "ตักบีรที่ 4 — ดุอาอ์ปิดท้าย",
+      "titleEN": "Fourth takbir — the closing supplication",
+      "titleAR": "التكبيرة الرابعة: الدعاء الختامي",
+      "bodyTH": [
+        "กล่าวตักบีรที่สี่ แล้วอ่านดุอาอ์ปิด เช่น «อัลลอฮุมมะ ลา ตะห์ริมนา อัจญ์เราะฮู วะลา ตะฟตินนา บะอ์ดะฮู» — โอ้อัลลอฮ์ โปรดอย่าตัดรางวัลของเขาไปจากเรา และอย่าให้เราหลงทางหลังเขาได้จากไป",
+        "ความหมายของดุอาอ์นี้คือการยอมรับว่าผู้ตายเคยเป็นส่วนหนึ่งของชุมชน การจากไปของเขาไม่ควรทำให้เราลืมหน้าที่ของเราเอง",
+        "ถ้าอ่านภาษาอาหรับไม่คล่อง ขอพรสั้น ๆ ด้วยภาษาไทยหรือภาษาของตนเองได้ เช่น «โอ้อัลลอฮ์ โปรดเมตตาเขา และให้เราได้พบกันในสวรรค์» — เจตนาคือการขอพร ไม่ใช่บทบังคับ"
+      ],
+      "bodyEN": [
+        "Say the fourth takbir, then the closing supplication: «Allahumma la tahrimna ajrahu wa la taftinna ba'dahu» — O Allah, do not withhold from us our reward for him, and do not let us go astray after he has gone.",
+        "The meaning is an acknowledgement that the deceased was part of this community; their leaving must not make us forget our own duty.",
+        "If Arabic does not come easily, a short supplication in your own language is fine — the point is asking, not reciting a fixed formula."
+      ],
+      "bodyAR": [
+        "يكبر التكبيرة الرابعة ثم يدعو الدعاء الختامي: «اللهم لا تحرمنا أجره ولا تفتنا بعده».",
+        "ومعنى هذا الدعاء الإقرار بأن الميت كان جزءًا من الجماعة، وأن رحيله لا ينبغي أن ينسينا واجبنا نحن.",
+        "ومن لم تطلقه لسانه بالعربية فليدعُ بكلمات قصيرة بلغته، فالمقصود الدعاء لا الصيغة الملزمة."
+      ],
+      "arabic": "اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ وَلَا تَفْتِنَّا بَعْدَهُ",
+      "arabicTH": "โอ้อัลลอฮ์ โปรดอย่าตัดรางวัลของเขาไปจากเรา และอย่าให้เราหลงทางหลังการจากไปของเขา",
+      "figure": "folded"
+    },
+    {
+      "id": "jnz-salam",
+      "order": 6,
+      "titleTH": "สลามครั้งเดียว — จบการละหมาด",
+      "titleEN": "One salam — closing the prayer",
+      "titleAR": "تسليمة واحدة: ختام الصلاة",
+      "bodyTH": [
+        "หันใบหน้าไปทางขวา กล่าว «อัสสลามุอะลัยกุม วะเราะห์มะตุลลอฮ์» ครั้งเดียว ถือว่าการละหมาดญะนาซะห์เสร็จสมบูรณ์ตามมัซฮับชาฟิอี ส่วนมัซฮับฮะนะฟีสลามสองครั้ง",
+        "การละหมาดญะนาซะห์ไม่มีอะไรต่อจากสลาม — ไม่มีตัสบีห์หลังละหมาด ไม่มีซิกริงหมู่ และในมุมมองของฟิกฮ์ไม่ต้องยกมือดุอาอ์ให้ผู้ตายอีกครั้งในฐานะส่วนหนึ่งของละหมาด",
+        "หลังจากนั้นงานของเราคือดูแลคนที่ยังอยู่: ช่วยครอบครัวผู้ตาย แบ่งปันสิ่งที่ทำได้ และถ้าสะดวกก็ร่วมไปส่งศพถึงหลุมฝัง"
+      ],
+      "bodyEN": [
+        "Turn the face to the right and say «Assalamu 'alaykum wa rahmatullah» once; the janazah prayer is complete. This is the Shafi'i practice; the Hanafi school gives two salams.",
+        "Nothing follows the salam as part of this prayer — no dhikr circle, no raising of hands for a second supplication counted as part of the prayer.",
+        "What follows is care for the living: help the family, share what you can, and if you are able, walk with the body to the grave."
+      ],
+      "bodyAR": [
+        "يلتفت إلى اليمين ويقول: «السلام عليكم ورحمة الله» مرة واحدة، وبها تتم صلاة الجنازة عند الشافعية، وعند الحنفية تسليمتان.",
+        "ولا شيء بعد السلام يُعدّ من الصلاة: لا أذكار جماعية ولا رفع يدين بدعاء ثانٍ داخل الصلاة.",
+        "أما بعدها فواجب القريب: مواساة أهل الميت ومشاركتهم ما تقدر عليه، ومرافقة الجنازة إلى القبر إن تيسر."
+      ],
+      "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+      "arabicTH": "ขอความสันติและความเมตตาจากอัลลอฮ์จงมีแด่ท่าน",
+      "figure": "salam"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-mayyit-male",
+      "phraseTH": "มัยยิตชายคนเดียว: อัศเศาะลาตุ อะลัล มัยยิติ ยัรฮัมกุมุลลอฮ์",
+      "phraseEN": "Al-salatu ala al-mayyiti yarhamukum Allah",
+      "phraseAR": "الصلاة على الميت يرحمكم الله",
+      "literalTH": "ละหมาดต่อผู้เสียชีวิต (ชาย) ขออัลลอฮ์ทรงเมตตาท่านทั้งหลาย",
+      "literalEN": "Funeral prayer for one deceased man. May Allah have mercy on you all.",
+      "literalAR": "الصلاة على الميت يرحمكم الله",
+      "usageTH": "ไม่ค่อยได้ยินในประกาศ",
+      "usageEN": "Rarely heard in announcements.",
+      "usageAR": "نادرًا ما يُسمع في الإعلانات.",
+      "kind": "colloquial"
+    },
+    {
+      "id": "ann-mayyit-female",
+      "phraseTH": "มัยยิตหญิงคนเดียว: อัศเศาะลาตุ อะลัล มัยยิตะติ ยัรฮัมกุมุลลอฮ์",
+      "phraseEN": "Al-salatu ala al-mayyitati yarhamukum Allah",
+      "phraseAR": "الصلاة على الميتة يرحمكم الله",
+      "literalTH": "ละหมาดต่อผู้เสียชีวิต (หญิง) ขออัลลอฮ์ทรงเมตตาท่านทั้งหลาย",
+      "literalEN": "Funeral prayer for one deceased woman. May Allah have mercy on you all.",
+      "literalAR": "الصلاة على الميتة يرحمكم الله",
+      "usageTH": "ไม่ค่อยได้ยินในประกาศ",
+      "usageEN": "Rarely heard in announcements.",
+      "usageAR": "نادرًا ما يُسمع في الإعلانات.",
+      "kind": "colloquial"
+    },
+    {
+      "id": "ann-child-single",
+      "phraseTH": "มัยยิตเด็กคนเดียว: อัศเศาะลาตุ อะลัฏ ฏิฟลฺ ยัรฮัมกุมุลลอฮ์",
+      "phraseEN": "Al-salatu ala al-tifli yarhamukum Allah",
+      "phraseAR": "الصلاة على الطفل يرحمكم الله",
+      "literalTH": "ละหมาดต่อเด็กผู้เสียชีวิต ขออัลลอฮ์ทรงเมตตาท่านทั้งหลาย",
+      "literalEN": "Funeral prayer for one deceased child. May Allah have mercy on you all.",
+      "literalAR": "الصلاة على الطفل يرحمكم الله",
+      "usageTH": "ไม่ค่อยได้ยินในประกาศ",
+      "usageEN": "Rarely heard in announcements.",
+      "usageAR": "نادرًا ما يُسمع في الإعلانات.",
+      "kind": "colloquial"
+    },
+    {
+      "id": "ann-deceased-many",
+      "phraseTH": "มัยยิตหลายคน: อัศเศาะลาตุ อะลัล อัมวาต ยัรฮัมกุมุลลอฮ์",
+      "phraseEN": "Al-salatu ala al-amwati yarhamukum Allah",
+      "phraseAR": "الصلاة على الأموات يرحمكم الله",
+      "literalTH": "ละหมาดต่อผู้เสียชีวิตหลายท่าน ขออัลลอฮ์ทรงเมตตาท่านทั้งหลาย",
+      "literalEN": "Funeral prayer for several deceased people. May Allah have mercy on you all.",
+      "literalAR": "الصلاة على الأموات يرحمكم الله",
+      "usageTH": "ใช้เมื่อประกาศละหมาดให้ผู้เสียชีวิตหลายท่าน",
+      "usageEN": "Used when announcing funeral prayer for the stated group.",
+      "usageAR": "تُستخدم عند الإعلان عن الصلاة على الفئة المذكورة.",
+      "kind": "common"
+    },
+    {
+      "id": "ann-deceased-and-children-many",
+      "phraseTH": "มัยยิตหลายคน + เด็กหลายคน: อัศเศาะลาตุ อะลัล อัมวาต วัล อัฏฟาล ยัรฮัมกุมุลลอฮ์",
+      "phraseEN": "Al-salatu ala al-amwati wa al-atfali yarhamukum Allah",
+      "phraseAR": "الصلاة على الأموات والأطفال يرحمكم الله",
+      "literalTH": "ละหมาดต่อผู้เสียชีวิตหลายท่านและเด็กหลายคน ขออัลลอฮ์ทรงเมตตาท่านทั้งหลาย",
+      "literalEN": "Funeral prayer for several deceased people and children. May Allah have mercy on you all.",
+      "literalAR": "الصلاة على الأموات والأطفال يرحمكم الله",
+      "usageTH": "ใช้เมื่อประกาศละหมาดให้ผู้เสียชีวิตหลายท่าน รวมถึงเด็กหลายคน",
+      "usageEN": "Used when announcing funeral prayer for the stated group.",
+      "usageAR": "تُستخدم عند الإعلان عن الصلاة على الفئة المذكورة.",
+      "kind": "common"
+    },
+    {
+      "id": "ann-deceased-and-one-child",
+      "phraseTH": "มัยยิตหลายคน + เด็กหนึ่งคน: อัศเศาะลาตุ อะลัล อัมวาต วัฏฏิฟลิ ยัรฮัมกุมุลลอฮ์",
+      "phraseEN": "Al-salatu ala al-amwati wa al-tifli yarhamukum Allah",
+      "phraseAR": "الصلاة على الأموات والطفل يرحمكم الله",
+      "literalTH": "ละหมาดต่อผู้เสียชีวิตหลายท่านและเด็กหนึ่งคน ขออัลลอฮ์ทรงเมตตาท่านทั้งหลาย",
+      "literalEN": "Funeral prayer for several deceased people and one child. May Allah have mercy on you all.",
+      "literalAR": "الصلاة على الأموات والطفل يرحمكم الله",
+      "usageTH": "ใช้เมื่อประกาศละหมาดให้ผู้เสียชีวิตหลายท่านและเด็กหนึ่งคน",
+      "usageEN": "Used when announcing funeral prayer for the stated group.",
+      "usageAR": "تُستخدم عند الإعلان عن الصلاة على الفئة المذكورة.",
+      "kind": "common"
+    }
+  ],
+  "virtues": [
+    {
+      "id": "virtue-qirat",
+      "titleTH": "ผลบุญหนึ่งกีรอฏ — สองกีรอฏ",
+      "titleEN": "One qirat — or two",
+      "titleAR": "قيراط أو قيراطان",
+      "bodyTH": "ท่านนบี ﷺ กล่าวว่า ผู้ใดละหมาดญะนาซะห์ เขาจะได้ผลบุญหนึ่งกีรอฏ และผู้ใดอยู่ร่วมจนกระทั่งศพถูกฝัง เขาจะได้สองกีรอฏ มีผู้ถามว่า «กีรอฏคืออะไร?» ท่านตอบว่า «เสมือนภูเขาอุหุด» (บันทึกโดยเศาะฮีฮ์อัลบุคอรีและเศาะฮีฮ์มุสลิม) ผลบุญนี้เริ่มนับตั้งแต่เราร่วมละหมาดจริง ไม่ได้ขึ้นกับขนาดของงานหรือจำนวนคนที่มา",
+      "bodyEN": "The Prophet ﷺ said: whoever prays the funeral prayer receives one qirat of reward, and whoever stays until the body is buried receives two. He was asked what a qirat is and answered: «like Mount Uhud.» (Sahih al-Bukhari, Sahih Muslim) The reward starts with actually joining the prayer, not with the size of the gathering.",
+      "bodyAR": "قال النبي ﷺ: «من صلّى على جنازة فله قيراط، ومن تبعها حتى تُدفن فله قيراطان»، قيل: وما القيراط؟ قال: «مثل أحد». (رواه البخاري ومسلم) ويبدأ الأجر من مشاركتنا في الصلاة نفسها، لا من كثرة الحضور أو حجم العزاء."
+    },
+    {
+      "id": "virtue-forty",
+      "titleTH": "สี่สิบคนที่วิงวอนให้เขา",
+      "titleEN": "Forty people praying for him",
+      "titleAR": "أربعون رجلًا يشفعون له",
+      "bodyTH": "เมื่อมุสลิมคนหนึ่งเสียชีวิต แล้วมีผู้คนสี่สิบคนยืนละหมาดให้เขา โดยพวกเขาไม่ตั้งภาคีต่ออัลลอฮ์ อัลลอฮ์จะทรงให้พวกเขาเป็นผู้วิงวอนแทนเขา (เศาะฮีฮ์มุสลิม) ทุกคนที่อยู่ในแถวละหมาดจึงมีส่วนในการขอดุอาให้ผู้ล่วงลับ ไม่ใช่เพียงยืนเป็นพิธี แต่เป็นการขออภัยโทษแทนครอบครัวที่กำลังเศร้า",
+      "bodyEN": "When a Muslim dies and forty people stand in prayer over him, none of them associating anything with Allah, Allah makes them intercede for him (Sahih Muslim). Everyone in the row takes part in asking forgiveness for the deceased — not merely standing in a rite, but pleading on behalf of a grieving family.",
+      "bodyAR": "إذا مات المسلم فقام على جنازته أربعون رجلًا لا يشركون بالله شيئًا شفّعهم الله فيه (رواه مسلم). فكل من في الصف شريك في الدعاء للميت، لا مجرّد قائم في صف، بل سائل عن أهل الميت الذين أثقلهم الحزن."
+    },
+    {
+      "id": "virtue-right",
+      "titleTH": "การส่งผู้ล่วงลับคือสิทธิที่ต้องตอบ",
+      "titleEN": "Escorting the dead is a right we owe",
+      "titleAR": "اتّباع الجنازة حقّ واجب الإجابة",
+      "bodyTH": "การติดตามศพเป็นหนึ่งในสิทธิที่มุสลิมมีต่อกัน ท่านนบี ﷺ ตรัสถึงสิทธิห้าประการ ได้แก่ การตอบสลาม การเยี่ยมผู้ป่วย การติดตามศพ การตอบรับคำเชิญ และการตอบผู้อื่นเมื่อจาม (เศาะฮีฮ์อัลบุคอรีและเศาะฮีฮ์มุสลิม) การละหมาดญะนาซะห์จึงเป็นการตอบแทนสิทธิที่ผู้ตายมีต่อชุมชน ไม่ใช่การทำบุญแทนผู้ตายเท่านั้น",
+      "bodyEN": "Following the funeral is one of the rights Muslims owe one another. The Prophet ﷺ listed five: returning the greeting, visiting the sick, following the funeral, accepting an invitation, and answering the one who sneezes (Sahih al-Bukhari, Sahih Muslim). The funeral prayer is thus a duty the community owes the deceased, not only a favour done for the family.",
+      "bodyAR": "اتّباع الجنازة من حقوق المسلم على أخيه، وقد عدّ النبي ﷺ الحقوق خمسًا: ردّ السلام، وعيادة المريض، واتّباع الجنائز، وإجابة الدعوة، وتشميت العاطس (رواه البخاري ومسلم). فالصلاة على الميت ردّ لحقّه على جماعته، لا تفضّلًا منّا عليه."
+    },
+    {
+      "id": "virtue-standing",
+      "titleTH": "คุณค่าที่กลับมาถึงผู้ยืนละหมาด",
+      "titleEN": "What the standing worshipper carries home",
+      "titleAR": "ما يعود على المصلّي نفسه",
+      "bodyTH": "นอกจากผลบุญแล้ว การยืนละหมาดญะนาซะห์ยังเตือนใจผู้ที่ยังมีชีวิตว่าวันหนึ่งเราจะเป็นฝ่ายที่ถูกส่ง การได้ขอดุอาให้ผู้อื่นช่วยให้หัวใจอ่อนโยนลง และการไปร่วมงานศพคือการอยู่ข้างครอบครัวผู้ตายในวันที่พวกเขาต้องการกำลังใจมากที่สุด — การมีอยู่ของเราในแถวนั้นมีคุณค่าในตัวมันเอง",
+      "bodyEN": "Beyond the recorded reward, standing in the funeral prayer reminds the living that one day we are the ones being carried. Praying for someone else softens the heart, and attending puts us beside a grieving family on the day they need support most. Being in that row has a value of its own.",
+      "bodyAR": "زيادة على الأجر، تُذكّر صلاة الجنازة الحيَّ بأنّه يومًا سيكون المحمول. والدعاء لغيره يُلين القلب، والحضور يُقفنا إلى جانب أهل الميت في أشدّ يوم يحتاجون فيه إلى المواساة؛ فوجودنا في الصفّ له قيمته بنفسه."
+    }
+  ]
+}

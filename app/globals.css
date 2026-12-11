@@ -1,0 +1,160 @@
+@import "../styles/tokens.css";
+@import "../styles/font-faces.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    /* Thai must break at word boundaries; tone marks must never be split (DESIGN §Typography). */
+    line-break: normal;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    /* Only self-hosted weights may render: never fake a bold or an oblique (DESIGN rev10). */
+    font-synthesis: none;
+    /* v2: smooth the cream-on-warm-ink canvas; fonts-smoothing is a no-op without it on some
+       Windows builds and makes Sarabun look heavier than the design intends. */
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-bg font-ui text-body text-text;
+    min-height: 100dvh;
+    /* Wrap at word boundaries (Thai has none): never split a tone-mark cluster (DESIGN rev10). */
+    word-break: normal;
+    overflow-wrap: break-word;
+    hyphens: none;
+    text-wrap: pretty;
+  }
+
+  :where(h1, h2, h3) {
+    text-wrap: balance;
+  }
+
+  /* Focus ring: 3px --c-focus + 2px offset, never removed (DESIGN §Accessibility). */
+  :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 3px solid var(--c-focus);
+    outline-offset: 2px;
+  }
+
+  /* Counts and fractions are LTR Latin digits in every UI language (A-15). */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Arabic content: Nastaleeq, RTL, single weight (raised to 500 on dark for optical parity, A-16).
+     Cursive scripts must never receive tracking (it breaks joins) nor synthesis (it distorts). */
+  .arabic {
+    font-family: var(--font-ar);
+    font-weight: var(--font-ar-weight);
+    letter-spacing: normal;
+    word-spacing: normal;
+    font-kerning: normal;
+    font-synthesis: none;
+    direction: rtl;
+    text-align: right;
+    /* Nastaleeq overhangs its em box; let the line boxes breathe rather than clip. */
+    line-break: auto;
+    text-wrap: wrap;
+  }
+
+  /* Arabic UI chrome (headings, buttons, nav labels in the AR build): same family, tighter
+     leading than the recitation blocks, because chrome is set in short strings. */
+  html[lang="ar"] body {
+    font-weight: var(--fw-regular);
+  }
+
+  /* S-24 boot label (DESIGN rev4 note 1, B-001). All three app.loading strings are in the
+     exported HTML; public/theme-boot.js sets data-boot-lang before paint so exactly the stored
+     language is shown — no wrong-language flash, no hydration text mismatch. */
+  .boot-label > [data-boot-lang] {
+    display: none;
+  }
+  html:not([data-boot-lang]) .boot-label > [data-boot-lang="th"],
+  html[data-boot-lang="th"] .boot-label > [data-boot-lang="th"],
+  html[data-boot-lang="en"] .boot-label > [data-boot-lang="en"],
+  html[data-boot-lang="ar"] .boot-label > [data-boot-lang="ar"] {
+    display: inline;
+  }
+
+  /* Windows/Chrome render `selection` on cream as invisible; give it the primary tint. */
+  ::selection {
+    background: var(--c-primary-soft);
+    color: var(--c-text);
+  }
+}
+
+/* v3 Noor — the shared 3D room. The fallback is painted under the canvas at all times, so a
+   device without WebGL (or with reduced motion while three.js loads) still sees a lit panel
+   instead of a hole. */
+@layer utilities {
+  .scene-fallback {
+    background:
+      radial-gradient(ellipse 60% 55% at 50% 74%, var(--c-halo) 0%, transparent 68%),
+      radial-gradient(ellipse 90% 70% at 50% 118%, var(--c-night-2) 0%, transparent 72%),
+      linear-gradient(180deg, var(--c-night) 0%, var(--c-night-2) 100%);
+  }
+
+  .scene-canvas canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Text always sits on a solid edge, never straight on geometry: a night-to-transparent shelf
+     under the copy keeps contrast stable whether the scene is a lantern or an arcade. */
+  .scene-veil {
+    background: linear-gradient(to top, var(--c-brand-deep) 0%, var(--c-brand-deep) 12%, transparent 82%);
+  }
+
+  .scene-fade {
+    background: linear-gradient(to top, var(--c-brand) 0%, transparent 100%);
+  }
+
+  /* A dark well in the middle of a scene: the counter numeral sits inside it, the rings stay lit
+     around the edges. Flat radial colour, no blur. */
+  .scene-dim {
+    background: radial-gradient(circle at 50% 47%, var(--c-brand-deep) 0%, var(--c-brand-deep) 18%, transparent 66%);
+  }
+
+  /* The flat edge: a solid shelf that appears on hover, so a tile feels pressed out of the page
+     rather than lifted by a blur. */
+  .card-lift {
+    transition:
+      transform var(--dur-base) var(--ease-out),
+      box-shadow var(--dur-base) var(--ease-out);
+  }
+
+  .card-lift:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: var(--sh-raised);
+  }
+
+  .card-lift:active {
+    transform: translate(1px, 1px);
+    box-shadow: var(--sh-press);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-lift,
+  .card-lift:hover,
+  .card-lift:active {
+    transform: none;
+    transition: none;
+  }
+}
+
+/* CSP fallback for hosts that never configure headers (static export cannot emit them).
+   Kept as a meta tag in app/layout.tsx as well; hosts should also send it as a header (Ops RUNBOOK).
+   script-src 'self' holds because app/theme-boot.js is an external, self-hosted file (T-002). */
+
+/* B-017 — Next 14 ships a route announcer with role="alert" + aria-live="assertive", which
+   DESIGN §Accessibility forbids. In the App Router the node lives in an open shadow root, which
+   a document stylesheet cannot style; components/system/RouteAnnouncer.tsx strips the attributes
+   from the node itself and provides a polite replacement. This rule is the belt-and-braces
+   fallback for any non-shadow injection (e.g. the pages-router announcer). */
+#__next-route-announcer__ {
+  display: none !important;
+}

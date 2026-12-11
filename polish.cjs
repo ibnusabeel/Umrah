@@ -1,0 +1,11 @@
+﻿const fs=require('fs');
+let p='components/system/AppBar.tsx'; let s=fs.readFileSync(p,'utf8');
+s=s.replace('"z-10 flex min-h-sticky-bar items-center gap-3 bg-bg/90 px-gutter pt-[env(safe-area-inset-top)] pb-2 backdrop-blur-xl"','"z-10 flex min-h-sticky-bar items-center gap-3 bg-bg/85 px-gutter pt-[calc(env(safe-area-inset-top)+0.5rem)] pb-2 backdrop-blur-xl"');
+fs.writeFileSync(p,s,'utf8');
+p='app/(tabs)/page.tsx'; s=fs.readFileSync(p,'utf8');
+s=s.replace('<div className="flex shrink-0 items-center gap-2.5">','<div className="flex shrink-0 items-center gap-2.5 max-[355px]:hidden">');
+fs.writeFileSync(p,s,'utf8');
+p='components/settings/SettingsScreen.tsx'; s=fs.readFileSync(p,'utf8');
+s=s.replace('<AppBar titleKey="settings.title" className="px-0" />','<AppBar titleKey="settings.title" className="-mx-gutter px-gutter" />');
+s=s.replace('<span aria-hidden className="relative size-8">','<span aria-hidden className="relative grid size-8 place-items-center">');
+fs.writeFileSync(p,s,'utf8');

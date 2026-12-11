@@ -1,0 +1,136 @@
+/**
+ * Persisted-state migration policy — DATA-MODEL.md §7.2.
+ *
+ * The payload shape is OWNED BY ZUSTAND `persist` (it wraps state as `{ state, version }`), so the
+ * migration entry points are `persist`'s `migrate` and `merge` options; this module holds the pure
+ * functions they call. The @ducanh2912 README's generic `ub.*` chain is superseded by the actual
+ * zustand-v5 shape; see REVIEWS/dev-wave0.md.
+ *
+ * Policy (asymmetric by key):
+ *   progress → salvage-first: never silently drop a count. Read tawaf/sai/stepsDone field by field,
+ *              clamp 0..7, drop unknown step ids, keep known ones.
+ *   prefs    → sacrificial: any parse/migration error drops the key and re-derives defaults.
+ *   prep     → sacrificial per field: valid fields survive, corrupt ones fall back to defaults;
+ *              a stored "ready" is still never trusted for display until S-16 re-probes the cache.
+ */
+import { STEP_ID } from "@/lib/schema-primitives";
+import rawDuas from "@/data/duas.json";
+import { manualPages } from "@/lib/doa-book-manual";
+import { duas as mustajabLibraryDuas } from "@/lib/doa-mustajab-library";
+
+const clampCounter = (value: unknown): number => {
+  if (typeof value !== "number" || !Number.isFinite(value)) return 0;
+  return Math.max(0, Math.min(7, Math.trunc(value)));
+};
+
+const knownStepIds = new Set<string>(STEP_ID);
+
+export type PersistedProgress = { tawaf: number; sai: number; stepsDone: string[]; hydratedAt: number | null };
+
+/** Progress salvage — used by the progress store's `merge`. Never throws. */
+export function salvageProgress(persisted: unknown): Partial<PersistedProgress> {
+  if (!persisted || typeof persisted !== "object") return {};
+  const raw = persisted as Record<string, unknown>;
+  const saved = raw.stepsDone ?? raw.steps; // tolerate the legacy field name
+  const stepsDone = Array.isArray(saved)
+    ? saved
+        .map((s) => (typeof s === "string" ? Number.parseInt(s.replace("step-", ""), 10) : Number(s)))
+        .filter((n) => Number.isFinite(n) && knownStepIds.has(`step-${n}`) && n >= 1 && n <= 8)
+        .filter((n, i, all) => all.indexOf(n) === i)
+        .sort((a, b) => a - b)
+        .map((n) => "step-" + n)
+    : [];
+  return {
+    tawaf: clampCounter(raw.tawaf),
+    sai: clampCounter(raw.sai),
+    stepsDone,
+    hydratedAt: typeof raw.hydratedAt === "number" ? raw.hydratedAt : null,
+  };
+}
+
+/** Prefs are sacrificial: only accept values that are members of the enums, else defaults. */
+export function salvagePrefs(persisted: unknown): Partial<{ lang: "th" | "en" | "ar"; theme: "system" | "light" | "dark" }> {
+  if (!persisted || typeof persisted !== "object") return {};
+  const raw = persisted as Record<string, unknown>;
+  const out: Partial<{ lang: "th" | "en" | "ar"; theme: "system" | "light" | "dark" }> = {};
+  if (raw.lang === "th" || raw.lang === "en" || raw.lang === "ar") out.lang = raw.lang;
+  if (raw.theme === "system" || raw.theme === "light" || raw.theme === "dark") out.theme = raw.theme;
+  return out;
+}
+
+/** Prep is sacrificial per field: invalid pieces fall back, valid ones survive (DATA-MODEL §8.4). */
+export type PersistedPrep = {
+  status?: "none" | "partial" | "ready";
+  doneAt?: string | null;
+  missing?: { dua: number; places: number; lessons: number; routes: number; audio: number };
+};
+
+const prepCount = (value: unknown): number =>
+  typeof value === "number" && Number.isFinite(value) && value >= 0 ? Math.trunc(value) : 0;
+
+export function salvagePrep(persisted: unknown): PersistedPrep {
+  if (!persisted || typeof persisted !== "object") return {};
+  const raw = persisted as Record<string, unknown>;
+  const out: PersistedPrep = {};
+  if (raw.status === "none" || raw.status === "partial" || raw.status === "ready") out.status = raw.status;
+  // B-014: a doneAt that Date.parse cannot read would render Invalid Date in S-16. Accept only
+  // null (never finished) or a parseable string; anything else falls back to the default.
+  if (raw.doneAt === null) out.doneAt = null;
+  else if (typeof raw.doneAt === "string" && Number.isFinite(Date.parse(raw.doneAt))) out.doneAt = raw.doneAt;
+  if (raw.missing && typeof raw.missing === "object") {
+    const missing = raw.missing as Record<string, unknown>;
+    out.missing = {
+      dua: prepCount(missing.dua),
+      places: prepCount(missing.places),
+      lessons: prepCount(missing.lessons),
+      routes: prepCount(missing.routes),
+      audio: prepCount(missing.audio),
+    };
+  }
+  return out;
+}
+
+const knownDuaIds = new Set<string>([
+  ...rawDuas.items.map((item) => item.id),
+  ...mustajabLibraryDuas.map((item) => item.id),
+]);
+const knownMustajabPages = new Set<number>(manualPages.map((item) => item.page));
+
+export type PersistedBookmarks = {
+  duaIds: string[];
+  mustajabPages: number[];
+};
+
+/** Bookmarks salvage — preserves valid known du'a IDs and Mustajab page numbers, deduplicated. */
+export function salvageBookmarks(persisted: unknown): Partial<PersistedBookmarks> {
+  if (!persisted || typeof persisted !== "object") return {};
+  const raw = persisted as Record<string, unknown>;
+  const out: Partial<PersistedBookmarks> = {};
+
+  if (Array.isArray(raw.duaIds)) {
+    const seen = new Set<string>();
+    const duaIds: string[] = [];
+    for (const entry of raw.duaIds) {
+      if (typeof entry === "string" && knownDuaIds.has(entry) && !seen.has(entry)) {
+        seen.add(entry);
+        duaIds.push(entry);
+      }
+    }
+    out.duaIds = duaIds;
+  }
+
+  if (Array.isArray(raw.mustajabPages)) {
+    const seen = new Set<number>();
+    const pages: number[] = [];
+    for (const entry of raw.mustajabPages) {
+      const n = typeof entry === "number" ? entry : Number(entry);
+      if (Number.isInteger(n) && knownMustajabPages.has(n) && !seen.has(n)) {
+        seen.add(n);
+        pages.push(n);
+      }
+    }
+    out.mustajabPages = pages.sort((a, b) => a - b);
+  }
+
+  return out;
+}

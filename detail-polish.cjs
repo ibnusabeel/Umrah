@@ -1,0 +1,13 @@
+﻿const fs=require('fs');
+let p='components/dua/DuaDetailClient.tsx'; let s=fs.readFileSync(p,'utf8');
+s=s.replace('    <div className="flex flex-col gap-4 pt-2">\n      <AppBar title={<TermText text={title.value} />} back backLabel={backLabel} backHref={backHref} />','    <div className="flex flex-col gap-4 pt-2">\n      <AppBar title={title.value} back backLabel={backLabel} backHref={backHref} />');
+s=s.replace('<div className="rounded-lg bg-surface-tint p-4">','<div className="rounded-lg border border-line/70 bg-[linear-gradient(135deg,var(--c-mint-soft),var(--c-surface-tint))] p-5">');
+fs.writeFileSync(p,s,'utf8');
+p='components/learn/LessonReader.tsx'; s=fs.readFileSync(p,'utf8');
+s=s.replace('className="inline-flex min-h-primary w-full items-center justify-center rounded-md bg-primary px-4 text-label text-primary-foreground sm:w-auto"','className="inline-flex min-h-primary w-full items-center justify-center rounded-full bg-primary px-5 text-label text-primary-foreground sm:w-auto"');
+fs.writeFileSync(p,s,'utf8');
+p='components/system/ConfirmSheet.tsx'; s=fs.readFileSync(p,'utf8');
+s=s.replace('className="w-full max-w-sm rounded-t-xl bg-surface p-6 shadow-sheet sm:rounded-xl"','className="w-full max-w-sm rounded-t-xl border border-line bg-surface p-6 shadow-sheet sm:rounded-xl"');
+s=s.replace('className="min-h-primary rounded-md border border-border px-4 text-label text-text"','className="min-h-primary rounded-full border border-line px-4 text-label text-text"');
+s=s.replace('"min-h-primary rounded-md px-4 text-label",','"min-h-primary rounded-full px-4 text-label",');
+fs.writeFileSync(p,s,'utf8');

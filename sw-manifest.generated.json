@@ -1,0 +1,435 @@
+{
+  "revision": "a2b5a10",
+  "routes": [
+    "/",
+    "/guide/",
+    "/counter/",
+    "/dua/",
+    "/qa/",
+    "/learn/",
+    "/places/",
+    "/rules/",
+    "/dua/dua-talbiyah/",
+    "/dua/dua-black-stone/",
+    "/dua/dua-between-corners/",
+    "/dua/dua-maqam/",
+    "/dua/dua-safa/",
+    "/dua/dua-sai/",
+    "/dua/dua-zamzam/",
+    "/dua/dua-enter-masjid/",
+    "/dua/dua-travel/",
+    "/dua/dua-after-umrah/",
+    "/dua/dua-sayyid-al-istighfar/",
+    "/dua/dua-istighfar-short/",
+    "/dua/dua-rabbana-ghfir/",
+    "/dua/dua-tawbah-deep/",
+    "/dua/dua-ghafir-liwalidayya/",
+    "/dua/dua-thabbit-qalbi/",
+    "/dua/dua-anxiety-sorrow/",
+    "/dua/dua-hidayat-qalb/",
+    "/dua/dua-nur-qalb/",
+    "/dua/dua-love-allah/",
+    "/dua/dua-mustajab-laylatul-qadr/",
+    "/dua/dua-mustajab-safar/",
+    "/dua/dua-mustajab-after-adhan/",
+    "/dua/dua-mustajab-masjid/",
+    "/dua/dua-mustajab-zamzam/",
+    "/dua/dua-mustajab-tawaf/",
+    "/dua/dua-ramadan-iftar/",
+    "/dua/dua-heart-istikharah/",
+    "/dua/dua-mustajab-1/",
+    "/dua/dua-mustajab-2/",
+    "/dua/dua-mustajab-3/",
+    "/dua/dua-mustajab-4/",
+    "/dua/dua-mustajab-5/",
+    "/dua/dua-mustajab-6/",
+    "/dua/dua-mustajab-7/",
+    "/dua/dua-mustajab-8/",
+    "/dua/dua-mustajab-9/",
+    "/dua/dua-mustajab-10/",
+    "/dua/dua-mustajab-11/",
+    "/dua/dua-mustajab-12/",
+    "/dua/dua-mustajab-13/",
+    "/dua/dua-mustajab-14/",
+    "/dua/dua-mustajab-15/",
+    "/dua/dua-mustajab-16/",
+    "/dua/dua-mustajab-17/",
+    "/dua/dua-mustajab-18/",
+    "/dua/dua-mustajab-19/",
+    "/dua/dua-mustajab-20/",
+    "/dua/dua-mustajab-21/",
+    "/dua/dua-mustajab-22/",
+    "/dua/dua-mustajab-23/",
+    "/dua/dua-mustajab-24/",
+    "/dua/dua-mustajab-25/",
+    "/dua/dua-mustajab-26/",
+    "/dua/dua-mustajab-27/",
+    "/dua/dua-mustajab-28/",
+    "/dua/dua-mustajab-29/",
+    "/dua/dua-mustajab-30/",
+    "/dua/dua-mustajab-31/",
+    "/dua/dua-mustajab-32/",
+    "/dua/dua-mustajab-33/",
+    "/dua/dua-mustajab-34/",
+    "/dua/dua-mustajab-35/",
+    "/dua/dua-mustajab-36/",
+    "/dua/dua-mustajab-37/",
+    "/dua/dua-mustajab-38/",
+    "/dua/dua-mustajab-39/",
+    "/dua/dua-mustajab-40/",
+    "/dua/dua-mustajab-41/",
+    "/dua/dua-mustajab-42/",
+    "/dua/dua-mustajab-43/",
+    "/dua/dua-mustajab-44/",
+    "/dua/dua-mustajab-45/",
+    "/dua/dua-mustajab-46/",
+    "/dua/dua-mustajab-47/",
+    "/dua/dua-mustajab-48/",
+    "/dua/dua-mustajab-49/",
+    "/dua/dua-mustajab-50/",
+    "/dua/dua-mustajab-51/",
+    "/dua/dua-mustajab-52/",
+    "/dua/dua-mustajab-53/",
+    "/dua/dua-mustajab-54/",
+    "/dua/dua-mustajab-55/",
+    "/dua/dua-mustajab-56/",
+    "/dua/dua-mustajab-57/",
+    "/dua/dua-mustajab-58/",
+    "/dua/dua-mustajab-59/",
+    "/dua/dua-mustajab-60/",
+    "/dua/dua-mustajab-61/",
+    "/dua/dua-mustajab-62/",
+    "/dua/dua-mustajab-63/",
+    "/dua/dua-mustajab-64/",
+    "/dua/dua-mustajab-65/",
+    "/dua/dua-mustajab-66/",
+    "/dua/dua-mustajab-67/",
+    "/dua/dua-mustajab-68/",
+    "/dua/dua-mustajab-69/",
+    "/dua/dua-mustajab-70/",
+    "/dua/dua-mustajab-71/",
+    "/dua/dua-mustajab-72/",
+    "/dua/dua-mustajab-73/",
+    "/dua/dua-mustajab-74/",
+    "/dua/dua-mustajab-75/",
+    "/dua/dua-mustajab-76/",
+    "/dua/dua-mustajab-77/",
+    "/dua/dua-mustajab-78/",
+    "/dua/dua-mustajab-79/",
+    "/dua/dua-mustajab-80/",
+    "/dua/dua-mustajab-81/",
+    "/dua/dua-mustajab-82/",
+    "/dua/dua-mustajab-83/",
+    "/dua/dua-mustajab-84/",
+    "/dua/dua-mustajab-85/",
+    "/dua/dua-mustajab-86/",
+    "/dua/dua-mustajab-87/",
+    "/dua/dua-mustajab-88/",
+    "/dua/dua-mustajab-89/",
+    "/dua/dua-mustajab-90/",
+    "/dua/dua-mustajab-91/",
+    "/dua/dua-mustajab-92/",
+    "/dua/dua-mustajab-93/",
+    "/dua/dua-mustajab-94/",
+    "/dua/dua-mustajab-95/",
+    "/dua/dua-mustajab-96/",
+    "/dua/dua-mustajab-97/",
+    "/dua/dua-mustajab-98/",
+    "/dua/dua-mustajab-99/",
+    "/dua/dua-mustajab-100/",
+    "/dua/dua-mustajab-101/",
+    "/dua/dua-mustajab-102/",
+    "/dua/dua-mustajab-103/",
+    "/dua/dua-mustajab-104/",
+    "/dua/dua-mustajab-105/",
+    "/dua/dua-mustajab-106/",
+    "/dua/dua-mustajab-107/",
+    "/dua/dua-mustajab-108/",
+    "/dua/dua-mustajab-109/",
+    "/dua/dua-mustajab-110/",
+    "/dua/dua-mustajab-111/",
+    "/dua/dua-mustajab-112/",
+    "/dua/dua-mustajab-113/",
+    "/dua/dua-mustajab-114/",
+    "/dua/dua-mustajab-115/",
+    "/dua/dua-mustajab-116/",
+    "/dua/dua-mustajab-117/",
+    "/dua/dua-mustajab-118/",
+    "/dua/dua-mustajab-119/",
+    "/dua/dua-mustajab-120/",
+    "/dua/dua-mustajab-121/",
+    "/dua/dua-mustajab-122/",
+    "/dua/dua-mustajab-123/",
+    "/dua/dua-mustajab-124/",
+    "/dua/dua-mustajab-125/",
+    "/dua/dua-mustajab-126/",
+    "/dua/dua-mustajab-127/",
+    "/dua/dua-mustajab-128/",
+    "/dua/dua-mustajab-129/",
+    "/dua/dua-mustajab-130/",
+    "/dua/dua-mustajab-131/",
+    "/dua/dua-mustajab-132/",
+    "/dua/dua-mustajab-133/",
+    "/dua/dua-mustajab-134/",
+    "/dua/dua-mustajab-135/",
+    "/dua/dua-mustajab-136/",
+    "/dua/dua-mustajab-137/",
+    "/dua/dua-mustajab-138/",
+    "/dua/dua-mustajab-139/",
+    "/dua/dua-mustajab-140/",
+    "/dua/dua-mustajab-141/",
+    "/dua/dua-mustajab-142/",
+    "/dua/dua-mustajab-143/",
+    "/dua/dua-mustajab-144/",
+    "/dua/dua-mustajab-145/",
+    "/dua/dua-mustajab-146/",
+    "/dua/dua-mustajab-147/",
+    "/dua/dua-mustajab-148/",
+    "/dua/dua-mustajab-149/",
+    "/dua/dua-mustajab-150/",
+    "/dua/dua-mustajab-151/",
+    "/places/place-black-stone/",
+    "/places/place-maqam/",
+    "/places/place-safa/",
+    "/places/place-marwa/",
+    "/places/place-kaaba/",
+    "/places/place-rukn-yamani/",
+    "/places/place-zamzam/",
+    "/places/place-masjid-haram/",
+    "/places/place-rawdah/",
+    "/places/place-baqi/",
+    "/learn/lesson-ihram/",
+    "/learn/lesson-ihram/quiz/",
+    "/learn/lesson-ihram/result/",
+    "/learn/lesson-tawaf/",
+    "/learn/lesson-tawaf/quiz/",
+    "/learn/lesson-tawaf/result/",
+    "/learn/lesson-heart-before-feet/",
+    "/learn/lesson-heart-before-feet/quiz/",
+    "/learn/lesson-heart-before-feet/result/",
+    "/learn/lesson-niyyah-witness/",
+    "/learn/lesson-niyyah-witness/quiz/",
+    "/learn/lesson-niyyah-witness/result/",
+    "/learn/lesson-stop-not-end/",
+    "/learn/lesson-stop-not-end/quiz/",
+    "/learn/lesson-stop-not-end/result/",
+    "/learn/lesson-clothes-of-simplicity/",
+    "/learn/lesson-clothes-of-simplicity/quiz/",
+    "/learn/lesson-clothes-of-simplicity/result/",
+    "/learn/lesson-haram-gentleness/",
+    "/learn/lesson-haram-gentleness/quiz/",
+    "/learn/lesson-haram-gentleness/result/",
+    "/learn/lesson-forgiveness-not-permission/",
+    "/learn/lesson-forgiveness-not-permission/quiz/",
+    "/learn/lesson-forgiveness-not-permission/result/",
+    "/learn/lesson-return-dua-heart/",
+    "/learn/lesson-return-dua-heart/quiz/",
+    "/learn/lesson-return-dua-heart/result/",
+    "/learn/lesson-crowd-silence/",
+    "/learn/lesson-crowd-silence/quiz/",
+    "/learn/lesson-crowd-silence/result/",
+    "/learn/lesson-after-the-deeds/",
+    "/learn/lesson-after-the-deeds/quiz/",
+    "/learn/lesson-after-the-deeds/result/",
+    "/learn/lesson-leave-a-mark/",
+    "/learn/lesson-leave-a-mark/quiz/",
+    "/learn/lesson-leave-a-mark/result/",
+    "/more/",
+    "/settings/",
+    "/more/offline/",
+    "/more/offline/prepare/",
+    "/more/offline-firstrun/",
+    "/more/about/disclaimer/",
+    "/janazah/",
+    "/dua/mustajab/",
+    "/offline/"
+  ],
+  "data": [
+    "/data/steps.json",
+    "/data/duas.json",
+    "/data/places.json",
+    "/data/lessons.json",
+    "/data/qa.json",
+    "/data/conditions.json",
+    "/data/terms.json",
+    "/data/audio-manifest.json",
+    "/data/janazah.json"
+  ],
+  "extra": [
+    "/manifest.webmanifest"
+  ],
+  "public": [
+    {
+      "url": "/audio/CREDITS.md",
+      "revision": "fc01234e5de53192795d8d841c7439a8"
+    },
+    {
+      "url": "/data/audio-manifest.json",
+      "revision": "c82593765db6b6dc9ec64389484086ed"
+    },
+    {
+      "url": "/data/conditions.json",
+      "revision": "2842abbb8e2b2dd04c3e7cde0ef6c0ec"
+    },
+    {
+      "url": "/data/duas.json",
+      "revision": "7e843a282c7dcc448b1710c7e1e59184"
+    },
+    {
+      "url": "/data/janazah.json",
+      "revision": "19dd1b873bd4424e17b134b144f87f8f"
+    },
+    {
+      "url": "/data/lessons.json",
+      "revision": "e1d2c3a069d872940d2f673781dc377f"
+    },
+    {
+      "url": "/data/places.json",
+      "revision": "b48e7cc59095ea5618b1882b7eec9fe6"
+    },
+    {
+      "url": "/data/qa.json",
+      "revision": "82388b1d4b84160ec7cc8554b24728c2"
+    },
+    {
+      "url": "/data/steps.json",
+      "revision": "7a0e96f5e9089ef60fe640d6122d0a50"
+    },
+    {
+      "url": "/data/terms.json",
+      "revision": "f744ba2f6634c7357de02886381d8b2f"
+    },
+    {
+      "url": "/favicon.ico",
+      "revision": "c81bb40880ecf042853add2911981381"
+    },
+    {
+      "url": "/favicon.svg",
+      "revision": "6b0aaa4189c228ee49d08f84f19e7e44"
+    },
+    {
+      "url": "/fonts/LICENSE-Sarabun.txt",
+      "revision": "3d760c6a95fd5d161430c191ed8c6fac"
+    },
+    {
+      "url": "/fonts/LICENSE-ScheherazadeNew.txt",
+      "revision": "2a24501172980fd2f01dfb328610de8a"
+    },
+    {
+      "url": "/fonts/sarabun-latin-400-normal.woff2",
+      "revision": "651078015294f075970d47e7628d0618"
+    },
+    {
+      "url": "/fonts/sarabun-latin-600-normal.woff2",
+      "revision": "5563c6ca10fc55f3e3d17d706081be38"
+    },
+    {
+      "url": "/fonts/sarabun-latin-700-normal.woff2",
+      "revision": "ef146f9c480eb3eb933d935f3b00247c"
+    },
+    {
+      "url": "/fonts/sarabun-thai-400-normal.woff2",
+      "revision": "7d95714498a024618d183a88e668f9cf"
+    },
+    {
+      "url": "/fonts/sarabun-thai-600-normal.woff2",
+      "revision": "8e52188954eb5872e88dcdf30a089853"
+    },
+    {
+      "url": "/fonts/sarabun-thai-700-normal.woff2",
+      "revision": "1ace28bd66da7374ff2db95a572461af"
+    },
+    {
+      "url": "/fonts/scheherazade-new-arabic-400-normal.woff2",
+      "revision": "eeca66f7f89b4a718b04ce28dad07c3b"
+    },
+    {
+      "url": "/fonts/scheherazade-new-arabic-700-normal.woff2",
+      "revision": "5c97b3daee83ffa7c222c1a8e504c44f"
+    },
+    {
+      "url": "/icons/apple-touch-icon-180.png",
+      "revision": "40983f2d617d82d789426aa0637a3cd4"
+    },
+    {
+      "url": "/icons/favicon-16.png",
+      "revision": "708bbc77fab74d59521284a05efe22eb"
+    },
+    {
+      "url": "/icons/favicon-32.png",
+      "revision": "21ae88b4fe494151f93cd8bb1df4249d"
+    },
+    {
+      "url": "/icons/icon-192.png",
+      "revision": "8d4b6f1bf97d69d51305926d0b21bd04"
+    },
+    {
+      "url": "/icons/icon-384.png",
+      "revision": "6ed42457aba1b04c5b0d9e7480716556"
+    },
+    {
+      "url": "/icons/icon-512.png",
+      "revision": "812be59c95cdf1a0fc1383d1808dd3d5"
+    },
+    {
+      "url": "/icons/icon-maskable-192.png",
+      "revision": "1d0eacfd68789174575a17564eac1c65"
+    },
+    {
+      "url": "/icons/icon-maskable-512.png",
+      "revision": "7f0622db1299db29f4881d63bef10c58"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-after-the-deeds.svg",
+      "revision": "d5fe08d7d7945f9012d2c2268dc8eea2"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-clothes-of-simplicity.svg",
+      "revision": "5ae1710cd6b178403774cb5e869a2368"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-crowd-silence.svg",
+      "revision": "8ab3bc3c6c5ac1f928c157e6c6ed55bc"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-forgiveness-not-permission.svg",
+      "revision": "1f0a0e112dd92375ac8b0a208680cf76"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-haram-gentleness.svg",
+      "revision": "799963defaca143f7b82f418f5f05152"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-heart-before-feet.svg",
+      "revision": "8056b298ab6576233b7fc7a2bb8f6836"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-ihram.svg",
+      "revision": "e0eb214e48909c59c1aa4778cad2c104"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-leave-a-mark.svg",
+      "revision": "be9f3809eab5519d523bcf181343a046"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-niyyah-witness.svg",
+      "revision": "048a346d897febeda75f4c7ddc3009cc"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-return-dua-heart.svg",
+      "revision": "5d5b547d22f3271061d8e95e0140468b"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-stop-not-end.svg",
+      "revision": "6ed3019793a82d2c140c50269d0072a9"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-tawaf.svg",
+      "revision": "d301ea098b8a1ba03f72f2ad7bf54ad3"
+    },
+    {
+      "url": "/theme-boot.js",
+      "revision": "3b01740596aa4fe1e4640c483286945f"
+    }
+  ]
+}

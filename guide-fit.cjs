@@ -1,0 +1,13 @@
+﻿const fs=require('fs');
+let p='components/guide/GuideScreen.tsx'; let s=fs.readFileSync(p,'utf8');
+s=s.replace('<AppBar titleKey="guide.title" back backHref={routes.home} />','<AppBar titleKey="guide.title" back backHref={routes.home} subtitle={t("guide.progress", { n: stepsDone.length })} />');
+fs.writeFileSync(p,s,'utf8');
+p='components/guide/StepCard.tsx'; s=fs.readFileSync(p,'utf8');
+s=s.replace('        maxHeight: "max(14rem, calc(100dvh - var(--guide-chrome) - 2rem))",\r\n        minHeight: "min(15.5rem, calc(100dvh - var(--guide-chrome) - 2rem))",','        maxHeight: "max(14rem, calc(100dvh - var(--guide-chrome)))",\r\n        minHeight: "min(15.5rem, calc(100dvh - var(--guide-chrome)))",');
+s=s.replace('        maxHeight: "max(14rem, calc(100dvh - var(--guide-chrome) - 2rem))",\n        minHeight: "min(15.5rem, calc(100dvh - var(--guide-chrome) - 2rem))",','        maxHeight: "max(14rem, calc(100dvh - var(--guide-chrome)))",\n        minHeight: "min(15.5rem, calc(100dvh - var(--guide-chrome)))",');
+fs.writeFileSync(p,s,'utf8');
+p='components/system/ProgressBar.tsx'; s=fs.readFileSync(p,'utf8');
+s=s.replace('    <div className={cn("flex flex-col gap-2", className)}>','    <div className={cn("flex flex-col gap-1", className)}>');
+s=s.replace('      <div className="flex items-center justify-between gap-3">\r\n        <p className="text-caption text-text-muted tnum">{label}</p>\r\n        <span className="font-ui text-[0.62rem] uppercase tracking-[0.16em] text-text-muted tnum">{pct}%</span>\r\n      </div>','      <p className="sr-only">{label} · {pct}%</p>');
+s=s.replace('      <div className="flex items-center justify-between gap-3">\n        <p className="text-caption text-text-muted tnum">{label}</p>\n        <span className="font-ui text-[0.62rem] uppercase tracking-[0.16em] text-text-muted tnum">{pct}%</span>\n      </div>','      <p className="sr-only">{label} · {pct}%</p>');
+fs.writeFileSync(p,s,'utf8');

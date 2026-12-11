@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "place-black-stone",
+      "nameTH": "หินดำ",
+      "nameEN": "Black Stone",
+      "teaserTH": "จุดเริ่มและสิ้นสุดของฏอวาฟ",
+      "doHereTH": [
+        "เริ่มฏอวาฟจากแนวเดียวกับหินดำ โดยหันหน้าเข้าหาหินดำและกล่าวตักบีร",
+        "พยายามไม่เบียดผู้คนเพื่อสัมผัสหรือจูบหินดำ หากทำได้ยากให้กล่าวตักบีรและเดินต่อไป",
+        "รักษาจังหวะการเดินให้สม่ำเสมอและนับรอบอย่างมีสติ"
+      ],
+      "duaRef": "dua-black-stone",
+      "noDuaQaRef": null,
+      "guidanceTH": "โดยทั่วไปแล้ว การสัมผัสหินดำไม่ใช่เงื่อนไขของการฏอวาฟ หากฝูงชนหนาแน่น ให้กล่าวตักบีรแต่ไกลและเริ่มเดินโดยไม่ต้องฝ่าฝูงชน"
+    },
+    {
+      "id": "place-maqam",
+      "nameTH": "มะกอมอิบรอฮีม",
+      "nameEN": "Maqam Ibrahim",
+      "teaserTH": "สถานที่ยืนของนบีอิบรอฮีมหลังกะอบะฮ์",
+      "doHereTH": [
+        "เมื่อผ่านมะกอมอิบรอฮีมระหว่างฏอวาฟ ให้อ่านอายะฮ์ที่ระบุไว้",
+        "หลังฏอวาฟเสร็จ โดยทั่วไปนิยมละหมาด 2 ร็อกอะฮ์ใกล้มะกอมอิบรอฮีมหากทำได้โดยไม่เบียดผู้อื่น",
+        "หากพื้นที่แน่น สามารถละหมาดในพื้นที่อื่นภายในมัสยิดได้"
+      ],
+      "duaRef": "dua-maqam",
+      "noDuaQaRef": null,
+      "guidanceTH": "มะกอมอิบรอฮีมเป็นสถานที่ที่ควรให้ความเคารพ ไม่ใช่จุดสำหรับสัมผัสหรือถ่ายรูปโดยรบกวนผู้อื่น"
+    },
+    {
+      "id": "place-safa",
+      "nameTH": "เศาะฟา",
+      "nameEN": "Safa",
+      "teaserTH": "จุดเริ่มต้นของการสะแอ",
+      "doHereTH": [
+        "ขึ้นเศาะฟาและหันหน้าไปทางกะอบะฮ์",
+        "อ่านอายะฮ์ที่ระบุไว้และกล่าวตักบีร",
+        "เริ่มเดินไปมัรวะฮ์เพื่อนับเที่ยวแรก"
+      ],
+      "duaRef": "dua-safa",
+      "noDuaQaRef": null,
+      "guidanceTH": "โดยทั่วไปการสะแอเริ่มที่เศาะฟาและสิ้นสุดที่มัรวะฮ์ ผู้แสวงบุญเป็นผู้นับเที่ยวด้วยตนเอง แอปนี้ไม่ได้ตรวจจับตำแหน่งอัตโนมัติ"
+    },
+    {
+      "id": "place-marwa",
+      "nameTH": "มัรวะฮ์",
+      "nameEN": "Marwa",
+      "teaserTH": "จุดสิ้นสุดของการสะแอ",
+      "doHereTH": [
+        "เมื่อถึงมัรวะฮ์ นับเป็นอีกหนึ่งเที่ยว",
+        "กล่าวดุอาขณะสะแอและเดินกลับไปเศาะฟาหากยังไม่ครบ 7 เที่ยว",
+        "เมื่อครบ 7 เที่ยวที่มัรวะฮ์ การสะแอสิ้นสุด"
+      ],
+      "duaRef": "dua-sai",
+      "duaLabelKey": "dua.fromPlace.marwa",
+      "noDuaQaRef": null,
+      "guidanceTH": "หนึ่งเที่ยวหมายถึงจากเศาะฟาไปมัรวะฮ์ หรือจากมัรวะฮ์กลับเศาะฟา ผู้แสวงบุญเป็นผู้นับเอง"
+    },
+    {
+      "id": "place-kaaba",
+      "nameTH": "กะอ์บะฮ์",
+      "nameEN": "Kaaba",
+      "nameAR": "الكعبة",
+      "teaserTH": "ศูนย์กลางของการฏอวาฟและทิศกิบละฮ์ของมุสลิมทั่วโลก",
+      "teaserEN": "The centre of tawaf and the qiblah for Muslims around the world.",
+      "teaserAR": "مركز الطواف وقبلة المسلمين في أنحاء العالم.",
+      "doHereTH": [
+        "เดินฏอวาฟโดยให้กะอ์บะฮ์อยู่ด้านซ้าย และรักษาการไหลของผู้คน",
+        "มีสมาธิกับการอิบาดะฮ์ ดุอา และความปลอดภัยของตนเองกับผู้ร่วมทาง",
+        "หลีกเลี่ยงการหยุดถ่ายภาพหรือยืนกีดขวางเส้นทาง"
+      ],
+      "doHereEN": [
+        "Perform tawaf with the Kaaba on your left and keep the flow of people moving.",
+        "Focus on worship, supplication, and the safety of yourself and companions.",
+        "Avoid stopping for photographs or blocking the path."
+      ],
+      "doHereAR": [
+        "طف بالكعبة عن يسارك مع المحافظة على انسياب الناس.",
+        "ركّز على العبادة والدعاء وسلامتك وسلامة من معك.",
+        "تجنّب الوقوف للتصوير أو إعاقة الطريق."
+      ],
+      "duaRef": "dua-between-corners",
+      "noDuaQaRef": null,
+      "guidanceTH": "กะอ์บะฮ์เป็นสถานที่ศักดิ์สิทธิ์และมีผู้คนหนาแน่นมาก การเข้าใกล้ไม่ใช่เป้าหมายของการฏอวาฟ ให้ความสำคัญกับความปลอดภัยและมารยาทเหนือสิ่งอื่นใด",
+      "guidanceEN": "The Kaaba is sacred and often crowded. Getting close is not the aim of tawaf; put safety and courtesy first.",
+      "guidanceAR": "الكعبة موضع مقدس وغالبًا ما يكون مزدحمًا. الاقتراب منها ليس غاية الطواف؛ قدّم السلامة وحسن الخلق."
+    },
+    {
+      "id": "place-rukn-yamani",
+      "nameTH": "มุมยะมานี",
+      "nameEN": "Rukn Yamani",
+      "nameAR": "الركن اليماني",
+      "teaserTH": "มุมกะอ์บะฮ์ก่อนถึงหินดำในรอบฏอวาฟ",
+      "teaserEN": "The corner of the Kaaba before the Black Stone during tawaf.",
+      "teaserAR": "ركن الكعبة الذي يسبق الحجر الأسود أثناء الطواف.",
+      "doHereTH": [
+        "หากเข้าถึงได้โดยไม่เบียดผู้อื่น สามารถสัมผัสมุมยะมานีด้วยมือขวา",
+        "หากเข้าถึงไม่ได้ ให้เดินต่ออย่างสงบโดยไม่ชี้หรือผลักผู้คน",
+        "อ่านดุอาระหว่างมุมยะมานีกับหินดำตามที่ท่านจดจำได้"
+      ],
+      "doHereEN": [
+        "If it can be reached without crowding others, you may touch Rukn Yamani with your right hand.",
+        "If it cannot be reached, keep walking calmly without pointing or pushing.",
+        "Recite the supplication between Rukn Yamani and the Black Stone as you know it."
+      ],
+      "doHereAR": [
+        "إن تيسر الوصول دون مزاحمة فيمكن استلام الركن اليماني باليد اليمنى.",
+        "إن لم يتيسر فامض بهدوء من غير إشارة أو مزاحمة.",
+        "ادع بالدعاء بين الركن اليماني والحجر الأسود بما تحفظ."
+      ],
+      "duaRef": "dua-between-corners",
+      "noDuaQaRef": null,
+      "guidanceTH": "การสัมผัสมุมยะมานีเป็นเรื่องที่ทำได้เมื่อปลอดภัยเท่านั้น อย่าทำให้ผู้อื่นเดือดร้อนเพื่อเข้าถึงจุดนี้",
+      "guidanceEN": "Touching Rukn Yamani is only for when it is safe; never inconvenience others to reach it.",
+      "guidanceAR": "استلام الركن اليماني عند التيسّر والأمان فقط؛ فلا تؤذِ أحدًا للوصول إليه."
+    },
+    {
+      "id": "place-zamzam",
+      "nameTH": "น้ำซัมซัม",
+      "nameEN": "Zamzam",
+      "nameAR": "زمزم",
+      "teaserTH": "น้ำอันประเสริฐในมัสยิดอัลหะรอมสำหรับดื่มและขอดุอา",
+      "teaserEN": "Blessed water in Masjid al-Haram for drinking and making du'a.",
+      "teaserAR": "ماء مبارك في المسجد الحرام للشرب والدعاء.",
+      "doHereTH": [
+        "ดื่มน้ำซัมซัมด้วยความสงบและกล่าวบิสมิลลาฮ์",
+        "ขอดุอาในสิ่งที่ดีสำหรับโลกนี้และโลกหน้า",
+        "รักษาความสะอาดและเว้นทางให้ผู้ที่กำลังรอใช้น้ำ"
+      ],
+      "doHereEN": [
+        "Drink Zamzam calmly and say Bismillah.",
+        "Ask Allah for what is good in this life and the next.",
+        "Keep the area clean and leave space for those waiting."
+      ],
+      "doHereAR": [
+        "اشرب من زمزم بهدوء وسمّ الله.",
+        "اسأل الله خير الدنيا والآخرة.",
+        "حافظ على نظافة المكان واترك مجالًا للمنتظرين."
+      ],
+      "duaRef": "dua-zamzam",
+      "noDuaQaRef": null,
+      "guidanceTH": "ไม่มีท่าทางตายตัวที่ต้องทำขณะดื่มน้ำซัมซัม ให้ดื่มอย่างสุภาพและปฏิบัติตามระเบียบของมัสยิด",
+      "guidanceEN": "There is no need for a fixed ritual while drinking Zamzam. Drink respectfully and follow mosque guidance.",
+      "guidanceAR": "لا يلزم فعل هيئة محددة عند شرب زمزم؛ اشرب بأدب واتبع تعليمات المسجد."
+    },
+    {
+      "id": "place-masjid-haram",
+      "nameTH": "มัสยิดอัลหะรอม",
+      "nameEN": "Masjid al-Haram",
+      "nameAR": "المسجد الحرام",
+      "teaserTH": "มัสยิดอันศักดิ์สิทธิ์ที่โอบล้อมกะอ์บะฮ์ในนครมักกะฮ์",
+      "teaserEN": "The sacred mosque surrounding the Kaaba in Makkah.",
+      "teaserAR": "المسجد المقدس المحيط بالكعبة في مكة.",
+      "doHereTH": [
+        "เข้ามัสยิดด้วยเท้าขวาและกล่าวดุอาเข้าสู่มัสยิดตามที่จดจำได้",
+        "ปฏิบัติตามป้าย เจ้าหน้าที่ และเส้นทางเข้าออกเพื่อความปลอดภัย",
+        "รักษาความสงบ ลดเสียงรบกวน และเคารพสิทธิของผู้ละหมาด"
+      ],
+      "doHereEN": [
+        "Enter with the right foot and say the du'a for entering a mosque as you know it.",
+        "Follow signs, staff, and entry routes for safety.",
+        "Keep the space calm, reduce noise, and respect those praying."
+      ],
+      "doHereAR": [
+        "ادخل برجلك اليمنى وقل دعاء دخول المسجد بما تحفظ.",
+        "اتبع اللوحات وتعليمات العاملين ومسارات الدخول للسلامة.",
+        "حافظ على الهدوء واحترم المصلين."
+      ],
+      "duaRef": "dua-enter-masjid",
+      "noDuaQaRef": null,
+      "guidanceTH": "พื้นที่และเวลาการเข้าใช้งานอาจเปลี่ยนตามการจัดการของมัสยิด จงให้คำแนะนำของเจ้าหน้าที่เป็นหลัก",
+      "guidanceEN": "Access and routes can change with mosque operations. Treat staff instructions as the primary guidance.",
+      "guidanceAR": "قد تتغير المداخل والمسارات بحسب إدارة المسجد؛ فتعليمات العاملين هي المرجع الأول."
+    },
+    {
+      "id": "place-rawdah",
+      "nameTH": "เราฎอฮ์",
+      "nameEN": "Rawdah",
+      "teaserTH": "พื้นที่ระหว่างมินบัรกับห้องของนบี",
+      "doHereTH": [
+        "ละหมาดและกล่าวดุอาในพื้นที่เราฎอฮ์หากเข้าได้โดยไม่เบียดผู้อื่น",
+        "ให้เกียรติสถานที่และปฏิบัติตามคำแนะนำของเจ้าหน้าที่",
+        "หากพื้นที่แน่น สามารถละหมาดในพื้นที่อื่นของมัสยิดได้"
+      ],
+      "duaRef": null,
+      "noDuaQaRef": "cat-crowd",
+      "guidanceTH": "ไม่มีดุอาประจำสถานที่นี้ในคลังดุอา โดยทั่วไปแล้วควรละหมาด กล่าวดุอา และรักษามารยาทในมัสยิด โปรดดูคำถาม-ตอบเรื่องการปฏิบัติในฝูงชน"
+    },
+    {
+      "id": "place-baqi",
+      "nameTH": "ญันนะตุลบะกีอ์",
+      "nameEN": "Jannat al-Baqi",
+      "nameAR": "جنة البقيع",
+      "teaserTH": "สุสานเก่าแก่ในมะดีนะฮ์ ใกล้มัสยิดอันนะบะวีย์",
+      "teaserEN": "The historic cemetery in Madinah, beside the Prophet's Mosque.",
+      "teaserAR": "المقبرة التاريخية في المدينة بجوار المسجد النبوي.",
+      "doHereTH": [
+        "เยี่ยมเยือนด้วยความนอบน้อมและขอดุอาให้ผู้ล่วงลับ",
+        "ปฏิบัติตามเวลาเข้าออกและคำแนะนำของเจ้าหน้าที่",
+        "หลีกเลี่ยงการถ่ายภาพ การส่งเสียงดัง หรือการกระทำที่รบกวนความสงบ"
+      ],
+      "doHereEN": [
+        "Visit with humility and make du'a for those who have passed away.",
+        "Follow opening times and staff guidance.",
+        "Avoid photographs, loud voices, and behaviour that disrupts the peace."
+      ],
+      "doHereAR": [
+        "زر بتواضع وادعُ للموتى.",
+        "اتبع أوقات الزيارة وتعليمات العاملين.",
+        "تجنّب التصوير ورفع الصوت وكل ما يخل بالسكينة."
+      ],
+      "duaRef": null,
+      "noDuaQaRef": "cat-crowd",
+      "guidanceTH": "การเข้าชมอาจมีข้อกำหนดตามเวลาและกลุ่มผู้เข้าเยี่ยม โปรดเคารพกติกาของสถานที่และคำแนะนำเจ้าหน้าที่",
+      "guidanceEN": "Visits can have time and access rules. Respect the place's guidance and its staff.",
+      "guidanceAR": "قد تكون للزيارة أوقات وضوابط دخول؛ فاحترم تعليمات المكان والعاملين فيه."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "term-tawaf",
+      "termTH": "ฏอวาฟ",
+      "termEN": "Tawaf",
+      "definitionTH": "การเดินเวียนรอบกะอบะฮ์ 7 รอบ โดยเริ่มและสิ้นสุดที่แนวหินดำ",
+      "definitionEN": "Walking around the Ka'bah seven times, starting and ending at the Black Stone.",
+      "firstScreens": ["home", "guide", "counter", "dua", "rules"]
+    },
+    {
+      "id": "term-sai",
+      "termTH": "สะแอ",
+      "termEN": "Sa'i",
+      "definitionTH": "การเดินระหว่างเศาะฟาและมัรวะฮ์ 7 เที่ยว โดยเริ่มที่เศาะฟาและสิ้นสุดที่มัรวะฮ์",
+      "definitionEN": "Walking between Safa and Marwa seven times, starting at Safa and ending at Marwa.",
+      "firstScreens": ["home", "guide", "counter", "dua", "rules"]
+    },
+    {
+      "id": "term-ihram",
+      "termTH": "อิห์รอม",
+      "termEN": "Ihram",
+      "definitionTH": "สภาวะการครองอิห์รอมสำหรับผู้แสวงบุญ ประกอบด้วยการตั้งเจตนาและปฏิบัติตามข้อห้ามที่เกี่ยวข้อง",
+      "definitionEN": "The sacred state entered by a pilgrim, comprising intention and the related prohibitions.",
+      "firstScreens": ["guide", "rules", "qa"]
+    },
+    {
+      "id": "term-talbiyah",
+      "termTH": "ตัลบิยะห์",
+      "termEN": "Talbiyah",
+      "definitionTH": "ถ้อยคำตอบรับที่กล่าวขณะครองอิห์รอม ความว่า \"ลับบัยกัลลอฮุมมะลับบัยก์\"",
+      "definitionEN": "The response recited in ihram: \"Labbayk Allahumma labbayk\".",
+      "firstScreens": ["guide", "dua"]
+    },
+    {
+      "id": "term-yamani",
+      "termTH": "ยะมานี",
+      "termEN": "Yemeni corner",
+      "definitionTH": "มุมยะมานี เป็นมุมหนึ่งของกะอบะฮ์ก่อนถึงหินดำ เมื่อเดินฏอวาฟจะผ่านมุมนี้ก่อนหินดำ",
+      "definitionEN": "The Yemeni corner of the Ka'bah, passed just before the Black Stone during tawaf.",
+      "firstScreens": ["guide", "dua"]
+    },
+    {
+      "id": "term-rukn",
+      "termTH": "รุกน์",
+      "termEN": "Rukn",
+      "definitionTH": "รุกน์หมายถึงองค์ประกอบหลักของการทำอิบาดะห์ที่ขาดไม่ได้ หากขาดอาจทำให้การปฏิบัติไม่สมบูรณ์",
+      "definitionEN": "An essential element of an act of worship that cannot be omitted.",
+      "firstScreens": ["guide", "rules", "dua"]
+    },
+    {
+      "id": "term-fidyah",
+      "termTH": "ฟิดยะห์",
+      "termEN": "Fidyah",
+      "definitionTH": "การชดเชยที่อาจกำหนดเมื่อทำข้อห้ามอิห์รอมบางประการ โดยทั่วไปอาจเป็นการถือศีลอด การให้อาหาร หรือการเชือดสัตว์ ตามเงื่อนไข",
+      "definitionEN": "Compensation that may be required for certain ihram prohibitions, such as fasting, feeding others, or sacrifice, depending on the case.",
+      "firstScreens": ["qa", "rules"]
+    }
+  ]
+}

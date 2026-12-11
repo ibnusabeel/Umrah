@@ -1,0 +1,347 @@
+/*
+ * DESIGN tokens — v2 redesign (Wave "R").
+ * Single source of truth: app/globals.css imports this file; tailwind.config.ts maps it.
+ *
+ * The v2 system is a warm, calm "companion" palette: cream paper, sage/mint for the one primary
+ * action, gold for celebration only, blush for soft emphasis. Families: Sarabun (Thai/Latin) and
+ * Scheherazade New (Arabic). Rules:
+ *   - No component may use a raw hex value; use var(--c-*) or the Tailwind token utility.
+ *   - Soft tokens (mint/gold/blush *-soft) are surfaces; text on them uses the matching *-ink.
+ *   - Logical properties only (ms-/me-/ps-/pe-/start-/end-/text-start/text-end); never left/right.
+ */
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  /* Canvas & surfaces — v3 "Noor": raw-silk paper, deeper so a white module can lift off it.
+     The v2 palette was a single cream temperature; v3 holds a warm paper canvas against cool
+     emerald ink, so the two families read as light and shadow instead of two creams. */
+  --c-bg: #f6f1e4;
+  --c-bg-deep: #ece0c8;
+  --c-surface: #fffdf6;
+  --c-surface-tint: #f3e9d4;
+  --c-surface-raised: #ffffff;
+
+  /* Emerald — the single primary action colour (AA on every paper surface) */
+  --c-primary: #0f5b46;
+  --c-primary-soft: #d2ead9;
+  --c-primary-ink: #093f2f;
+  --c-on-primary: #ffffff;
+
+  /* Lamp gold — celebration and the 3D light source (never load-bearing body text) */
+  --c-gold: #b5851f;
+  --c-gold-soft: #f7e3ae;
+  --c-gold-ink: #5c3e05;
+
+  /* Blush — gentle emphasis, softer than the danger red */
+  --c-blush: #dfa78d;
+  --c-blush-soft: #fae8db;
+  --c-blush-ink: #7c3c1c;
+
+  /* Sky — informational (offline, storage, tips) */
+  --c-sky-soft: #dbe9ef;
+  --c-sky-ink: #1e4c63;
+
+  /* Text */
+  --c-text: #17251f;
+  --c-text-soft: #3e5147;
+  /* 4.5:1 is the floor on EVERY surface this can land on, including the tinted ones. */
+  --c-text-muted: #5a6b60;
+
+  /* Lines & focus */
+  --c-line: #e6d9bf;
+  --c-line-strong: #d3c3a1;
+  --c-border: #a79678;
+  --c-focus: #0f5b46;
+
+  /* Status */
+  --c-danger-ink: #9e3a27;
+  --c-success-ink: #0f5b46;
+
+  /* Overlay & highlight */
+  --c-overlay: rgba(9, 36, 28, 0.5);
+  --c-highlight: #f7e3ae;
+  --c-storage: #dbe9ef;
+  --c-storage-ink: #1e4c63;
+
+  /* Flat elevation — a solid offset shelf, not a soft blur. Depth comes from a printed edge;
+     the 1px border and the shelf share the same shelf colour so the module reads as one slab. */
+  --c-shelf: #e6d9bf;
+  --sh-card: 3px 3px 0 0 var(--c-shelf);
+  --sh-raised: 5px 5px 0 0 var(--c-shelf);
+  --sh-counter: 8px 8px 0 0 var(--c-shelf);
+  --sh-shelf: 5px 5px 0 0 var(--c-shelf);
+  --sh-sheet: 0 -18px 48px rgba(9, 36, 28, 0.22);
+  --sh-press: inset 0 2px 5px rgba(9, 36, 28, 0.18);
+  --sh-glow: 0 0 44px var(--c-halo);
+
+  /* Celebration ring (DotCounter / completion) */
+  --c-celebrate: #b5851f;
+  --c-celebrate-soft: #f7e3ae;
+
+  /* Noor night family — the room the 3D objects live in. Used by hero panels and the nav dock
+     in BOTH themes, so the app has one constant "night" to hold the gold light. */
+  --c-night: #07251c;
+  --c-night-2: #0c3a2c;
+  --c-lamp: #f0c268;
+  --c-halo: rgba(240, 194, 104, 0.22);
+  --c-hairline-gold: rgba(181, 133, 31, 0.45);
+
+  /* Brand panel — the one deep surface in a paper page (home hero, counter face, settings hero).
+     It stays emerald in BOTH themes: in light mode it is the anchor that keeps a paper page from
+     going flat, and in dark mode it is one step above the canvas so the ring/gold detail carries
+     the edge instead of contrast. */
+  --c-brand: #0a2e24;
+  --c-brand-deep: #061f18;
+  --c-brand-ink: #fdf5e1;
+  --c-brand-ink-soft: rgba(253, 245, 225, 0.76);
+  --c-brand-ink-muted: rgba(253, 245, 225, 0.6);
+  --c-brand-line: rgba(240, 194, 104, 0.24);
+  --c-brand-ring: rgba(240, 194, 104, 0.36);
+  --sh-brand: 0 0 0 1px rgba(240, 194, 104, 0.12), 8px 8px 0 0 rgba(10, 46, 36, 0.16);
+
+  /* Arabic reads at the same weight in both themes; only the per-theme ink changes. */
+  --font-ar-weight: 400;
+}
+
+:root.dark,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Canvas & surfaces — night ink, not black (softens at night, keeps OLED clean) */
+  --c-bg: #0a1511;
+  --c-bg-deep: #06100c;
+  --c-surface: #10201a;
+  --c-surface-tint: #17291f;
+  --c-surface-raised: #14251d;
+
+  --c-primary: #79dcb3;
+  --c-primary-soft: #0f382a;
+  --c-primary-ink: #c7f2df;
+  --c-on-primary: #05130e;
+
+  --c-gold: #efc06a;
+  --c-gold-soft: #2f2510;
+  --c-gold-ink: #f8dfae;
+
+  --c-blush: #d9a48f;
+  --c-blush-soft: #39261e;
+  --c-blush-ink: #f6cdb9;
+
+  --c-sky-soft: #182b32;
+  --c-sky-ink: #b9dcea;
+
+  --c-text: #f5efe0;
+  --c-text-soft: #d2dacf;
+  --c-text-muted: #a2b0a6;
+
+  --c-line: #23352b;
+  --c-line-strong: #314a3b;
+  --c-border: #5a6f61;
+  --c-focus: #8fe4c1;
+
+  --c-danger-ink: #ffb3a1;
+  --c-success-ink: #9be4c5;
+
+  --c-overlay: rgba(0, 0, 0, 0.66);
+  --c-highlight: #453514;
+  --c-storage: #182b32;
+  --c-storage-ink: #b9dcea;
+
+  /* Flat elevation in night: the shelf is one shade above the canvas, not a shadow. */
+  --c-shelf: #1b2c23;
+  --sh-card: 3px 3px 0 0 var(--c-shelf);
+  --sh-raised: 5px 5px 0 0 var(--c-shelf);
+  --sh-counter: 8px 8px 0 0 var(--c-shelf);
+  --sh-shelf: 5px 5px 0 0 var(--c-shelf);
+  --sh-sheet: 0 -18px 48px rgba(0, 0, 0, 0.6);
+  --sh-press: inset 0 2px 6px rgba(0, 0, 0, 0.5);
+  --sh-glow: 0 0 44px var(--c-halo);
+
+  --c-celebrate: #efc06a;
+  --c-celebrate-soft: #2f2510;
+
+  --c-night: #061c15;
+  --c-night-2: #0b2f24;
+  --c-lamp: #efc06a;
+  --c-halo: rgba(239, 192, 106, 0.2);
+  --c-hairline-gold: rgba(239, 192, 106, 0.4);
+
+  /* Brand panel in dark mode: raised a step above the canvas so the hero still reads as a card. */
+  --c-brand: #0d3025;
+  --c-brand-deep: #071b15;
+  --c-brand-ink: #fdf5e1;
+  --c-brand-ink-soft: rgba(253, 245, 225, 0.78);
+  --c-brand-ink-muted: rgba(253, 245, 225, 0.6);
+  --c-brand-line: rgba(240, 194, 104, 0.24);
+  --c-brand-ring: rgba(240, 194, 104, 0.36);
+  --sh-brand: 0 0 0 1px rgba(240, 194, 104, 0.14), 8px 8px 0 0 rgba(0, 0, 0, 0.35);
+
+  /* No optical weight lift in dark: cream ink on deep forest already reads heavier than ink on
+     paper, so the same 400 cut carries both themes. */
+  --font-ar-weight: 400;
+}
+
+:root {
+  /* Typography; rem everywhere so the OS/browser text size scales the app (ARCH D10-1).
+     Sarabun runs smaller on the same em than the previous Thai face, so the v2 scale sits a
+     step up. Arabic leading is looser than Thai (see the language override further down):
+     Scheherazade New has longer ascenders and descenders than Latin, and Arabic runs are read
+     along a longer line. */
+  --font-ui: "Sarabun", system-ui, sans-serif;
+  --font-ar: "Scheherazade New", "Noto Naskh Arabic", "Amiri", serif;
+
+  --fw-regular: 400;
+  --fw-strong: 600;
+  --fw-display: 700;
+  --fw-arabic: 400;
+  --font-ar-weight: var(--fw-arabic);
+  --tracking-body: 0.004em;
+  --tracking-label: 0.01em;
+  --measure-body: 60ch;
+  --measure-arabic: 34em;
+
+  --type-counter: clamp(5rem, 28vw, 8rem);
+  --type-counter-lh: 1;
+  --type-display: 3.5rem;
+  --type-display-lh: 1.2;
+  --type-h1: 2.125rem;
+  --type-h1-lh: 1.35;
+  --type-h2: 1.8125rem;
+  --type-h2-lh: 1.45;
+  --type-h3: 1.5rem;
+  --type-h3-lh: 1.5;
+  --type-reading: 1.25rem;
+  --type-reading-lh: 1.9;
+  --type-body: 1.1875rem;
+  --type-body-lh: 1.8;
+  --type-body-sm: 1.0625rem;
+  --type-body-sm-lh: 1.7;
+  --type-label: 1.125rem;
+  --type-label-lh: 1.45;
+  --type-caption: 1rem;
+  --type-caption-lh: 1.6;
+  /* Arabic card/detail runs carry diacritics and long tails, so they keep more leading than the
+     Thai scale. Measured, not guessed: Scheherazade New's line box at 30px is 61px tall (ascender +
+     descender + diacritic room), so a 1.8 ratio clips the last line of a two-line clamp. 2.05 gives
+     a 61.5px line — two clean lines plus the ink overflow that `line-clamp` counts. */
+  --type-arabic-card: 1.875rem;
+  --type-arabic-card-lh: 2.05;
+  --type-arabic-detail: 2.375rem;
+  --type-arabic-detail-lh: 1.95;
+
+  /* Tap targets (ARCH D10-7) */
+  --tap-min: 2.75rem;
+  --tap-comfortable: 3.5rem;
+  --tap-primary: 3.75rem;
+  --tap-chip: 3rem;
+
+  /* Spacing (4px base) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+
+  /* Page gutter: 16 @375 / 24 @768 / 32 @1024+ (responsive below) */
+  --gutter: var(--sp-4);
+  --content-max: 100%;
+
+  /* Radius — soft, toy-adjacent but never chunky */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-2xl: 40px;
+  --r-full: 9999px;
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+
+  /* Z-index */
+  --z-nav: 40;
+  --z-banner: 50;
+  --z-sheet: 60;
+  --z-popover: 70;
+  --z-toast: 80;
+
+  /* Layout bands (responsive shell, C-1 / AppShell) */
+  --nav-bar-h: 5.25rem;
+  --app-bar-h: 4rem;
+  --sticky-bar-h: var(--app-bar-h);
+  --rail-w: 248px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-top: env(safe-area-inset-top, 0px);
+}
+
+html[lang="th"] {
+  --measure-body: 34em;
+}
+
+html[lang="ar"] {
+  /* D-012: Scheherazade New ships a real 700, so Arabic recovers a true bold hierarchy instead of
+     leaning on size alone. "strong" and "display" step down slightly from the Latin values because
+     Scheherazade's strokes are thinner at equal weight and a 700 reads as a 800 next to Sarabun. */
+  --fw-strong: 600;
+  --fw-display: 700;
+  /* Every size override carries its line-height pair (ARCH D10-2). Sizes stay a step up from the
+     Latin scale because Scheherazade's x-height is small; the leading is looser than Sarabun's
+     because Arabic ascenders/descenders climb further, but far tighter than the Nastaleeq era
+     (≈2.0-2.15) — Scheherazade's baseline-hugging descenders need roughly a third less. */
+  --type-reading: 1.375rem;
+  --type-reading-lh: 1.85;
+  --type-body: 1.3125rem;
+  --type-body-lh: 1.8;
+  --type-body-sm: 1.1875rem;
+  --type-body-sm-lh: 1.7;
+  --type-label: 1.25rem;
+  --type-label-lh: 1.6;
+  --type-caption: 1.125rem;
+  --type-caption-lh: 1.65;
+  --type-h2: 1.9375rem;
+  --type-h2-lh: 1.7;
+  --type-h3: 1.6875rem;
+  --type-h3-lh: 1.65;
+  --tracking-body: normal;
+  --tracking-label: normal;
+  --measure-body: var(--measure-arabic);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: var(--sp-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --gutter: var(--sp-8);
+    --content-max: 45rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --content-max: 52.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+  }
+}
