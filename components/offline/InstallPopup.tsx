@@ -50,18 +50,34 @@ export function InstallPopup() {
     window.addEventListener("beforeinstallprompt", onPrompt);
     window.addEventListener("appinstalled", onInstalled);
 
+    // Never stack the install prompt on top of an update banner: the sheet's full-screen
+    // overlay would swallow every tap on "Update now" and the update would look stuck.
+    // Checked when the timer fires, not only here: the banner usually appears later.
+    const bannerIsVisible = () => document.querySelector('[data-testid="update-banner"]') !== null;
+    const show = () => {
+      if (bannerIsVisible()) return;
+      timer = setTimeout(() => {
+        if (bannerIsVisible()) return;
+        setOpen(true);
+      }, 1800);
+    };
     let timer: ReturnType<typeof setTimeout> | undefined;
+    // A banner that appears while this popup is already open must win: close the popup.
+    const hideForBanner = () => {
+      if (bannerIsVisible()) setOpen(false);
+    };
+    const observer = new MutationObserver(hideForBanner);
+    observer.observe(document.body, { childList: true, subtree: true });
     try {
-      if (window.localStorage.getItem(DISMISSED_KEY) !== "1") {
-        timer = setTimeout(() => setOpen(true), 1800);
-      }
+      if (window.localStorage.getItem(DISMISSED_KEY) !== "1") show();
     } catch {
-      timer = setTimeout(() => setOpen(true), 1800);
+      show();
     }
     return () => {
       if (timer) clearTimeout(timer);
       window.removeEventListener("beforeinstallprompt", onPrompt);
       window.removeEventListener("appinstalled", onInstalled);
+      observer.disconnect();
     };
   }, []);
 

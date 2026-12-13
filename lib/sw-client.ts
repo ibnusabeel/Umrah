@@ -14,13 +14,20 @@
  *     in the Counter screen) and no quiz answer is mid-flight.
  *   - The banner is announced at most once per waiting SW per session: the waiting script is
  *     hashed and remembered in `sessionStorage`.
+ *   - The reload follows ACTIVATION, not `controllerchange`. `clientsClaim()` is forbidden (B-018),
+ *     so a newly activated SW never takes over an already-open page and `controllerchange` never
+ *     fires on the page that asked for the update. Waiting for it left the banner in "updating"
+ *     until it turned into "failed" although the update had in fact activated.
  */
+
 import { Workbox } from "workbox-window";
 
 export type SwEvent =
   | { type: "waiting"; hash: string }
   | { type: "controlling" }
   | { type: "error"; message: string };
+
+export type ApplyOutcome = "posted" | "deferred" | "activated" | "unavailable";
 
 const listeners = new Set<(event: SwEvent) => void>();
 const SEEN_PREFIX = "ub.sw.seen.";
@@ -31,6 +38,8 @@ let workbox: Workbox | null = null;
 let registration: ServiceWorkerRegistration | null = null;
 let started = false;
 let currentHash: string | null = null;
+/** The waiting SW that received `SKIP_WAITING`; `whenActivated` watches it. */
+let activating: ServiceWorker | null = null;
 
 export function isHomeRoute(pathname: string): boolean {
   return pathname === "/" || pathname === "";
@@ -133,40 +142,78 @@ export function initServiceWorker(): void {
   }
 }
 
-export type ApplyOutcome = "posted" | "deferred" | "unavailable";
+/** Ask `waiting` to activate and remember it for `whenActivated`. */
+function postSkipWaiting(waiting: ServiceWorker): void {
+  activating = waiting;
+  waiting.postMessage({ type: "SKIP_WAITING" });
+}
 
 /**
  * Apply the waiting update. Home only: every other route defers and remembers the intent so the
  * update applies when the user returns Home.
+ *
+ * `"activated"` means nothing is waiting because the new SW already activated (an earlier tap,
+ * or another tab asked first): on Home the caller should simply reload into the new build.
  */
 export function applyUpdate(pathname: string): ApplyOutcome {
-  const waiting = registration?.waiting;
-  if (!waiting) return "unavailable";
+  if (!registration) return "unavailable";
+
+  const waiting = registration.waiting;
+  if (!waiting) {
+    if (!registration.active) return "unavailable";
+    if (shouldDefer(pathname)) {
+      sessionSet(APPLY_ON_HOME, "1");
+      return "deferred";
+    }
+    return "activated";
+  }
 
   if (shouldDefer(pathname)) {
     sessionSet(APPLY_ON_HOME, "1");
     return "deferred";
   }
 
-  waiting.postMessage({ type: "SKIP_WAITING" });
+  postSkipWaiting(waiting);
   return "posted";
 }
 
 /**
- * Called on every route change. When a deferred update exists and the user has landed on Home,
- * post `SKIP_WAITING` there (never on the route where it was requested).
+ * Resolve once the SW that received `SKIP_WAITING` reaches `"activated"`; `false` when it does
+ * not within `timeoutMs` or is discarded (`"redundant"`, e.g. an even newer SW replaced it).
+ * `true` immediately when it has already activated before this was called.
  */
-export function maybeApplyOnHome(pathname: string): boolean {
-  if (!isHomeRoute(pathname)) return false;
-  if (sessionGet(APPLY_ON_HOME) !== "1") return false;
-  const waiting = registration?.waiting;
-  if (!waiting) {
-    sessionRemove(APPLY_ON_HOME);
-    return false;
-  }
+export function whenActivated(timeoutMs: number): Promise<boolean> {
+  const sw = activating;
+  if (!sw) return Promise.resolve(false);
+  if (sw.state === "activated") return Promise.resolve(true);
+  if (sw.state === "redundant") return Promise.resolve(false);
+
+  return new Promise((resolve) => {
+    let timer: number | undefined;
+    const finish = (activated: boolean) => {
+      window.clearTimeout(timer);
+      sw.removeEventListener("statechange", onChange);
+      resolve(activated);
+    };
+    const onChange = () => {
+      if (sw.state === "activated") finish(true);
+      else if (sw.state === "redundant") finish(false);
+    };
+    timer = window.setTimeout(() => finish(false), timeoutMs);
+    sw.addEventListener("statechange", onChange);
+  });
+}
+
+/**
+ * Called on every route change. When a deferred update exists and the user has landed on Home,
+ * post `SKIP_WAITING` there (never on the route where it was requested). Same outcomes as
+ * `applyUpdate`; `null` when nothing is pending.
+ */
+export function maybeApplyOnHome(pathname: string): ApplyOutcome | null {
+  if (!isHomeRoute(pathname)) return null;
+  if (sessionGet(APPLY_ON_HOME) !== "1") return null;
   sessionRemove(APPLY_ON_HOME);
-  waiting.postMessage({ type: "SKIP_WAITING" });
-  return true;
+  return applyUpdate(pathname);
 }
 
 /** The new SW activated while the user was away from Home: reload when they return. */
@@ -195,4 +242,5 @@ export function __resetServiceWorkerForTests(): void {
   registration = null;
   started = false;
   currentHash = null;
+  activating = null;
 }

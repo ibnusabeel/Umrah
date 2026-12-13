@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { RefreshCw } from "lucide-react";
 import { toast } from "sonner";
@@ -14,6 +14,8 @@ import {
   markReloadOnHome,
   maybeApplyOnHome,
   subscribeSw,
+  whenActivated,
+  type ApplyOutcome,
 } from "@/lib/sw-client";
 import { cn } from "@/lib/utils";
 
@@ -26,6 +28,10 @@ import { cn } from "@/lib/utils";
  * - "Update now" on any route other than Home shows `sys.update.deferred`; the banner persists and
  *   the update is posted only when the user returns Home. A reload therefore never interrupts a
  *   count or a quiz answer (progress survives in localStorage regardless).
+ * - On Home the reload follows ACTIVATION of the new SW, not `controllerchange`: `clientsClaim()`
+ *   is forbidden (B-018), so an activated SW never takes over this page and `controllerchange`
+ *   never fires here. Waiting for it left the banner in "updating" until it turned into "failed"
+ *   although the update had activated — the button looked dead.
  * - States: available | updating | done | failed.
  */
 type Phase = "hidden" | "available" | "updating" | "done" | "failed";
@@ -38,7 +44,35 @@ export function UpdateBanner() {
   const pathname = usePathname();
   const [phase, setPhase] = useState<Phase>("hidden");
   const [deferred, setDeferred] = useState(false);
-  const timer = useRef<number | undefined>(undefined);
+
+  /** Home only (every caller guarantees it): confirm, then reload into the new build. */
+  const finish = () => {
+    setPhase("done");
+    toast(t("sys.update.done"));
+    window.setTimeout(() => window.location.reload(), RELOAD_DELAY_MS);
+  };
+
+  const apply = async (outcome: ApplyOutcome) => {
+    if (outcome === "deferred") {
+      setDeferred(true);
+      return;
+    }
+    setDeferred(false);
+    if (outcome === "unavailable") {
+      setPhase("failed");
+      return;
+    }
+    // Nothing is waiting because the new SW already activated (an earlier tap, or another tab
+    // asked first). There is nothing left to wait for: the reload IS the update.
+    if (outcome === "activated") {
+      finish();
+      return;
+    }
+    setPhase("updating");
+    const activated = await whenActivated(UPDATE_TIMEOUT_MS);
+    if (activated) finish();
+    else setPhase("failed");
+  };
 
   useEffect(() => {
     initServiceWorker();
@@ -48,9 +82,7 @@ export function UpdateBanner() {
         setPhase((current) => (current === "hidden" ? "available" : current));
       } else if (event.type === "controlling") {
         if (isHomeRoute(window.location.pathname)) {
-          setPhase("done");
-          toast(t("sys.update.done"));
-          window.setTimeout(() => window.location.reload(), RELOAD_DELAY_MS);
+          finish();
         } else {
           // The new SW activated while the user was elsewhere; reload on return to Home.
           markReloadOnHome();
@@ -58,6 +90,8 @@ export function UpdateBanner() {
         }
       }
     });
+    // `finish` only reads `t`; re-subscribing on every render would be worse than a stale toast.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [t]);
 
   // Route change: apply a deferred update on Home, or perform a pending reload on Home.
@@ -66,40 +100,13 @@ export function UpdateBanner() {
       window.location.reload();
       return;
     }
-    if (maybeApplyOnHome(pathname)) {
-      setDeferred(false);
-      setPhase("updating");
-      startTimeout();
-    }
-    // `startTimeout` is stable enough for this effect; re-running on pathname is the point.
+    const outcome = maybeApplyOnHome(pathname);
+    if (outcome) void apply(outcome);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pathname]);
 
-  useEffect(
-    () => () => {
-      if (timer.current) window.clearTimeout(timer.current);
-    },
-    [],
-  );
-
-  function startTimeout() {
-    if (timer.current) window.clearTimeout(timer.current);
-    timer.current = window.setTimeout(() => setPhase("failed"), UPDATE_TIMEOUT_MS);
-  }
-
   const updateNow = () => {
-    const outcome = applyUpdate(pathname);
-    if (outcome === "deferred") {
-      setDeferred(true);
-      return;
-    }
-    if (outcome === "posted") {
-      setDeferred(false);
-      setPhase("updating");
-      startTimeout();
-      return;
-    }
-    setPhase("failed");
+    void apply(applyUpdate(pathname));
   };
 
   const later = () => {
