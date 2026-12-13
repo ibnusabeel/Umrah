@@ -123,8 +123,6 @@ export const th = {
   "guide.audio.pause": "หยุดเสียง",
   "guide.audio.loading": "กำลังโหลดเสียง…",
   "guide.audio.unavailable": "เสียงยังใช้ไม่ได้ตอนนี้ — อ่านจากข้อความอาหรับด้านบนได้เลย",
-  "guide.audio.limitation":
-    "เวอร์ชันนี้ยังไม่มีเสียงอ่านที่บันทึกไว้ — ข้อความอาหรับและคำแปลไทยครบถ้วน",
   "guide.dua.openFull": "อ่านเต็ม",
   "guide.dua.backToStep": "กลับไปขั้นตอนที่ {n}",
   "guide.empty.recite": "เนื้อหาบทอ่านยังไม่พร้อม — ใช้ปุ่ม \"อ่านเต็ม\" ในคลังดุอาอ์",
@@ -176,8 +174,6 @@ export const th = {
   "dua.source": "แหล่งอ้างอิง: {source}",
   "dua.audio.unavailable": "เสียงยังใช้ไม่ได้ — อ่านข้อความอาหรับแทนได้",
   "dua.audio.notReady": "เสียงยังไม่พร้อม",
-  "dua.audio.limitation":
-    "เวอร์ชันนี้ยังไม่มีเสียงอ่านที่บันทึกไว้ — ข้อความอาหรับและคำแปลไทยครบถ้วน",
   "dua.fromPlace.marwa": "ดุอาขณะสะแอ",
   "dua.bookmark.add": "บันทึก",
   "dua.bookmark.saved": "บันทึกแล้ว",
@@ -350,7 +346,6 @@ export const th = {
   "conditions.sectionB": "ข้อห้าม 9 ประการของอิห์รอม",
   "conditions.general": "โดยทั่วไปแล้ว…",
   "conditions.ifBroken": "หากเกิดข้อผิดพลาด ดูในถาม-ตอบ ›",
-  "conditions.disclaimerAnchor": "ดูคำแนะนำทั่วไป ›",
   "conditions.error": "เปิดหน้าเงื่อนไขไม่ได้ — ลองอีกครั้ง",
 
   // §Offline, PWA, storage (S-2, S-16..S-18, S-22, S-23, S-24)
@@ -401,12 +396,6 @@ export const th = {
   "sys.storage.retry": "ลองบันทึกอีกครั้ง",
   "sys.audio.unavailable": "เสียงยังใช้ไม่ได้ — อ่านได้จากข้อความ",
 
-  // §Disclaimer (verbatim C-3.5 from DESIGN.md §Disclaimer; presentation only)
-  "disclaimer.short": "คำแนะนำทั่วไป — ไม่ใช่วินิจฉัยเฉพาะบุคคล",
-  "disclaimer.title": "คำแนะนำทั่วไป",
-  "disclaimer.full":
-    "เนื้อหานี้เป็นคำแนะนำทั่วไปตามฟัตวาทั่วไป ไม่ใช่คำวินิจฉัยเฉพาะบุคคล หากมีกรณีเฉพาะโปรดปรึกษาผู้ทรงความรู้ (อุละมาอ์)",
-
   // §Settings & confirm (S-19, S-20)
   "settings.title": "เพิ่มเติม",
   "settings.section.lang": "ภาษา",
@@ -429,11 +418,12 @@ export const th = {
   "install.popup.ios.note": "ถ้าไม่เห็นเมนูนี้ ให้เลือกเปิดหน้านี้ใน Safari ก่อน",
   "install.popup.later": "ไว้ทีหลัง",
   "install.popup.close": "ปิด",
-  "settings.section.legal": "คำแนะนำและข้อมูล",
+  "settings.section.legal": "ข้อมูล",
   "settings.section.content": "เนื้อหา",
   "settings.janazah": "วิธีละหมาดญะนาซะห์",
   "settings.janazah.body": "4 ตักบีร พร้อมภาพประกอบ และคำเรียกจากประกาศมัสยิด",
-  "settings.disclaimer": "คำแนะนำทั่วไป",
+  "settings.adhkar": "อัซการ์ยามเช้าและยามเย็น",
+  "settings.adhkar.body": "ซิกร์ประจำวันพร้อมคำอ่านไทย ความหมาย และจำนวนครั้ง",
   "settings.about": "เกี่ยวกับ",
   "settings.about.body": "ข้อมูลทั้งหมดอยู่ในเครื่องคุณเท่านั้น — ไม่มีการส่งข้อมูลออกไป",
   "settings.version": "เวอร์ชัน {v}",
@@ -447,6 +437,32 @@ export const th = {
   "sys.error.body": "ลองโหลดหน้านี้ใหม่ ถ้ายังไม่หาย ให้กลับหน้าหลัก",
   "sys.error.home": "กลับหน้าหลัก",
 
+
+  // §Adhkar (S-30) — the daily morning/evening checklist.
+  "home.card.adhkar": "อัซการ์ เช้า–เย็น",
+  "home.card.adhkar.sub": "ซิกร์ 14 บท พร้อมคำอ่านไทยและความหมาย",
+  "adhkar.title": "อัซการ์ เช้า–เย็น",
+  "adhkar.period.morning": "ยามเช้า",
+  "adhkar.period.evening": "ยามเย็น",
+  "adhkar.period.switchAria": "เลือกช่วงเวลาของอัซการ์",
+  "adhkar.period.morning.window": "หลังละหมาดฟัจร์ — ก่อนดวงอาทิตย์ขึ้น",
+  "adhkar.period.evening.window": "หลังละหมาดอัศร์ — ก่อนมัฆริบ",
+  "adhkar.count": "{n} บท",
+  "adhkar.repeat": "อ่าน {n} ครั้ง",
+  "adhkar.read": "อ่านแล้ว",
+  "adhkar.mark": "ทำเครื่องหมาย",
+  "adhkar.read.aria": "ทำเครื่องหมายว่าอ่าน {title} แล้ว",
+  "adhkar.unread.aria": "ยกเลิกเครื่องหมายอ่านแล้วของ {title}",
+  "adhkar.progress": "อ่านแล้ว {done}/{total}",
+  "adhkar.progress.aria": "อ่านแล้ว {done} จาก {total} บท",
+  "adhkar.reset": "ล้างเครื่องหมาย",
+  "adhkar.reset.aria": "ล้างเครื่องหมายอ่านแล้วทั้งหมดของ{period}",
+  "adhkar.transliteration": "คำอ่าน",
+  "adhkar.transliteration.note": "คำอ่านไทยเป็นการถอดเสียงเพื่อช่วยออกเสียง ไม่ใช่ตัวบท — ถ้อยคำที่ได้ผลบุญคือตัวบทอาหรับ",
+  "adhkar.meaning": "ความหมาย",
+  "adhkar.source": "ที่มา: {source}",
+  "adhkar.audio.note": "ยังไม่มีไฟล์เสียงอ่านที่ได้รับอนุญาตให้ใช้ในแอปนี้ — ใช้คำอ่านภาษาไทยด้านบน หรือฟังจากผู้สอนที่เชื่อถือได้",
+
   // §Scene bands (v3 Noor) — one line per secondary screen, never a second title.
   "scene.dua": "ดุอาอ์พร้อมคำอ่านไทยและคำแปล ใช้ได้แม้ไม่มีสัญญาณ",
   "scene.qa": "คำตอบสั้น ๆ พร้อมหลักฐานอ้างอิงจากคลังความรู้",
@@ -454,6 +470,7 @@ export const th = {
   "scene.places": "สถานที่สำคัญในมักกะฮ์และมะดีนะฮ์ พร้อมสิ่งที่ควรทำ",
   "scene.settings": "ภาษา การแสดงผล และข้อมูลที่เก็บไว้ในเครื่องนี้",
   "scene.janazah": "ขั้นตอนละหมาดญะนาซะห์และดุอาอ์ที่ใช้",
+  "scene.adhkar": "ซิกร์ยามเช้าและยามเย็น พร้อมคำอ่านไทยและความหมาย",
   "scene.rules": "กฎและข้อห้ามก่อนฏอวาฟ",
 } as const;
 

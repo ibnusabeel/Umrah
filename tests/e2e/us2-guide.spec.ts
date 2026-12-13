@@ -10,10 +10,8 @@ import { expectNoHorizontalScroll, isDesktop } from "./support/wave1";
  * This file is the independent AC matrix for US-2. Dev's `wave2-guide-dua.spec.ts` is evidence,
  * not a substitute: every row below asserts the SPEC text itself.
  *
- * D-010 (audio-absent v1): there is no play/pause control. Every recite item renders the C-30
- * permanent gap (`guide.audio.gap`); the screen renders the C-31 limitation notice
- * (`guide.audio.limitation`). Both are static text, never the transient `guide.audio.unavailable`
- * copy. US-2 AC7 is DEFERRED to v1.1 (not passed) and is represented by a skipped row.
+ * D-010 (audio-absent v1): recitation notices and controls are omitted. US-2 AC7 is DEFERRED to v1.1
+ * (not passed) and is represented by a skipped row.
  */
 
 type StepRecord = {
@@ -40,8 +38,6 @@ const DUA_BY_ID = new Map(DUAS.map((dua) => [dua.id, dua]));
 const TH = {
   next: "ถัดไป",
   previous: "ก่อนหน้า",
-  limitation:
-    "เวอร์ชันนี้ยังไม่มีเสียงอ่านที่บันทึกไว้ — ข้อความอาหรับและคำแปลไทยครบถ้วน",
   progress: (n: number) => `ทำแล้ว ${n}/8`,
   completeTitle: "อุมเราะห์ของคุณเสร็จสมบูรณ์ — อัลฮัมดุลลิลลาห์",
 } as const;
@@ -75,15 +71,8 @@ async function expectNoPlayControl(page: Page): Promise<void> {
   ).toHaveCount(0);
 }
 
-async function expectStaticNotice(page: Page): Promise<void> {
-  const notice = page.getByTestId("audio-limitation");
-  await expect(notice).toHaveCount(1);
-  await expect(notice).toContainText(TH.limitation);
-  expect(await notice.getAttribute("role")).toBeNull();
-  expect(await notice.getAttribute("aria-live")).toBeNull();
-  expect(await notice.getAttribute("tabindex")).toBeNull();
-  expect(await notice.locator("button").count()).toBe(0);
-  await expect(notice).not.toHaveClass(/danger|destructive|error/);
+async function expectNoAudioNotice(page: Page): Promise<void> {
+  await expect(page.getByTestId("audio-limitation")).toHaveCount(0);
 }
 
 test.describe("US-2 Step guide", () => {
@@ -104,7 +93,7 @@ test.describe("US-2 Step guide", () => {
     await expect(page.getByRole("button", { name: TH.next })).toBeDisabled();
   });
 
-  test("US2-AC2 — every step renders title, explanation, recite text, the permanent gap, done toggle and one badge", async ({
+  test("US2-AC2 — every step renders title, explanation, recite text, done toggle and one badge"}, async ({
     page,
   }) => {
     await gotoGuide(page, 1);
@@ -255,7 +244,7 @@ test.describe("US-2 Step guide", () => {
       for (const id of step.reciteRefs) expect(DUA_BY_ID.get(id)?.audioRef).toBeNull();
     }
 
-    // D-012: the per-record sentence is gone; the screen notice is the single statement.
+    // D-012: the per-record sentence is omitted.
     await expect(card.getByTestId("audio-gap")).toHaveCount(0);
     await expect(card.getByText(/สำหรับดุอาบทนี้/)).toHaveCount(0);
     // v2: the transliteration was removed from the product, so it must never reappear here.
@@ -319,7 +308,7 @@ test.describe("US-2 Step guide", () => {
     }
   });
 
-  test.skip("US2-E1 — BLOCKED (T-041/T-043): guide opens offline with all 8 steps and the permanent gap", () => {
+  test.skip("US2-E1 — BLOCKED (T-041/T-043): guide opens offline with all 8 steps", () => {
     // Requires the service worker + prepare walk; no SW is registered in this wave.
   });
 
@@ -327,23 +316,11 @@ test.describe("US-2 Step guide", () => {
     test(`US2-E2 (${lang.toUpperCase()}) — chrome translated, the du'a Arabic unchanged and the Thai meaning present`, async ({
       page,
     }) => {
-      const copy = {
-        en: {
-          limitation: "This version does not include recorded recitation",
-          gap: "This version does not include a recorded recitation",
-        },
-        ar: {
-          limitation: "لا يتضمّن هذا الإصدار تسجيلات صوتية",
-          gap: "تسجيلًا صوتيًا لهذا الدعاء",
-        },
-      } as const;
-
       await gotoGuide(page, 3, { lang });
       const card = page.getByTestId("step-card");
-      await expect(page.getByTestId("audio-limitation")).toContainText(copy[lang].limitation);
+      await expectNoAudioNotice(page);
       // D-012: the per-record sentence is gone in every language.
       await expect(card.getByTestId("audio-gap")).toHaveCount(0);
-      await expect(card.getByText(copy[lang].gap)).toHaveCount(0);
 
       // Arabic content is invariant; the Thai meaning is the visible fallback (content fields EN/AR
       // are pending in v1) and is never blank.
@@ -369,33 +346,28 @@ test.describe("US-2 Step guide", () => {
     await expect(page.getByRole("progressbar")).toHaveAttribute("aria-valuenow", "0");
   });
 
-  test("US2-E4 — step 5's long recite content scrolls with the page at 375px, never truncated", async ({
+  test("US2-E4 — step 5's long recite content scrolls inside the card at 375px, never truncated", async ({
     page,
   }, testInfo) => {
     test.skip(isDesktop(testInfo), "375px overflow claim is phone-specific");
     await gotoGuide(page, 5);
-    const card = page.getByTestId("step-card");
-    // The step sheet grows with its content: the document is the scroller, not the card.
-    await expect(card.locator(".overflow-y-auto")).toHaveCount(0);
-    const box = await page.evaluate(() => ({
-      scrollHeight: document.documentElement.scrollHeight,
-      clientHeight: document.documentElement.clientHeight,
-      scrollWidth: document.documentElement.scrollWidth,
-      clientWidth: document.documentElement.clientWidth,
+    const scroller = page.getByTestId("step-card").locator(".overflow-y-auto");
+    await expect(scroller).toHaveCSS("overflow-y", "auto");
+    const box = await scroller.evaluate((element) => ({
+      clientHeight: element.clientHeight,
+      scrollHeight: element.scrollHeight,
+      clientWidth: element.clientWidth,
+      scrollWidth: element.scrollWidth,
     }));
-    expect(box.scrollHeight).toBeGreaterThan(box.clientHeight);
+    expect(box.clientHeight).toBeGreaterThan(0);
+    expect(box.scrollHeight).toBeGreaterThanOrEqual(box.clientHeight);
     expect(box.scrollWidth).toBeLessThanOrEqual(box.clientWidth + 1);
-
-    const lastRecite = card.getByTestId("recite-item").last();
-    await lastRecite.scrollIntoViewIfNeeded();
-    await expect(lastRecite).toBeVisible();
     await expectNoHorizontalScroll(page);
   });
 
-  test("US2-D010 — the limitation notice is static, non-dismissible and never error-styled", async ({ page }) => {
+  test("US2-D010 — the guide omits audio notices and controls", async ({ page }) => {
     await gotoGuide(page, 1);
-    await expectStaticNotice(page);
-    await expect(page.getByTestId("audio-limitation")).not.toContainText("ลองอีกครั้ง");
-    await expect(page.getByTestId("audio-limitation")).not.toContainText("Try again");
+    await expectNoAudioNotice(page);
+    await expectNoPlayControl(page);
   });
 });

@@ -19,7 +19,9 @@ import rawConditions from "@/data/conditions.json";
 import rawTerms from "@/data/terms.json";
 import rawAudio from "@/data/audio-manifest.json";
 import rawJanazah from "@/data/janazah.json";
+import rawAdhkar from "@/data/adhkar.json";
 import {
+  adhkarFileSchema,
   audioManifestFileSchema,
   conditionsFileSchema,
   duasFileSchema,
@@ -29,6 +31,8 @@ import {
   qaFileSchema,
   stepsFileSchema,
   termsFileSchema,
+  type AdhkarFile,
+  type AdhkarItem,
   type AudioManifestItem,
   type Condition,
   type Dua,
@@ -56,6 +60,8 @@ import {
 } from "./schema-primitives";
 
 export type {
+  AdhkarFile,
+  AdhkarItem,
   AudioManifestItem,
   Condition,
   Dua,
@@ -108,6 +114,8 @@ type Collections = {
   prohibitions: Prohibition[];
   terms: Term[];
   audio: AudioManifestItem[];
+  /** Optional so existing callers that predate adhkar keep compiling; validateAll always supplies it. */
+  adhkar?: AdhkarItem[];
 };
 
 export function crossFileViolations(c: Collections): string[] {
@@ -180,6 +188,16 @@ export function crossFileViolations(c: Collections): string[] {
     }
   }
 
+  // X-3 audio parity for adhkar (same manifest contract as du'as)
+  for (const item of c.adhkar ?? []) {
+    if (item.audioRef === null) continue;
+    const clip = c.audio.find((a) => a.id === item.audioRef);
+    if (!clip) out.push(`adhkar ${item.id}: audioRef ${item.audioRef} has no audio-manifest row`);
+    else if (clip.durationSec !== item.durationSec) {
+      out.push(`adhkar ${item.id}: durationSec disagrees with the manifest`);
+    }
+  }
+
   // X-4 place mapping
   for (const place of c.places) {
     if (place.duaRef !== PLACE_PLAN[place.id as PlaceId]) {
@@ -225,6 +243,7 @@ export function validateAll(): ValidationResult {
   const terms = parseWith("terms.json", termsFileSchema, rawTerms);
   const audio = parseWith("audio-manifest.json", audioManifestFileSchema, rawAudio);
   const janazah = parseWith("janazah.json", janazahFileSchema, rawJanazah);
+  const adhkar = parseWith("adhkar.json", adhkarFileSchema, rawAdhkar);
 
   const violations = [
     ...steps.violations,
@@ -236,6 +255,7 @@ export function validateAll(): ValidationResult {
     ...terms.violations,
     ...audio.violations,
     ...janazah.violations,
+    ...adhkar.violations,
   ];
   // Cross-file rules need shape-valid records in the strictest sense; run them regardless so one
   // run lists content AND reference problems (they only read well-typed fields).
@@ -251,6 +271,7 @@ export function validateAll(): ValidationResult {
       prohibitions: conditions.value.prohibitions as Prohibition[],
       terms: terms.value.items as Term[],
       audio: audio.value.items as AudioManifestItem[],
+      adhkar: adhkar.value.items as AdhkarItem[],
     }),
   );
   return { ok: violations.length === 0, violations };
@@ -268,6 +289,7 @@ export function draftViolations(): string[] {
     ["terms.json", rawTerms],
     ["audio-manifest.json", rawAudio],
     ["janazah.json", rawJanazah],
+    ["adhkar.json", rawAdhkar],
   ].flatMap(([file, data]) => draftSentinelViolations(data).map((v) => `${file} ${v}`));
 }
 
@@ -293,6 +315,14 @@ export const janazah: JanazahFile = rawJanazah as unknown as JanazahFile;
 export const janazahSteps: JanazahStep[] = [...(rawJanazah.steps as JanazahStep[])].sort((a, b) => a.order - b.order);
 export const janazahAnnouncements: JanazahAnnouncement[] = rawJanazah.announcements as JanazahAnnouncement[];
 export const janazahVirtues: JanazahVirtue[] = rawJanazah.virtues as JanazahVirtue[];
+/**
+ * Morning/evening adhkar. One flat list with an `order` that is unique *per period* (a morning-only
+ * wording can share the number of its evening counterpart), so each view is built by filtering.
+ */
+export const adhkar: AdhkarFile = rawAdhkar as unknown as AdhkarFile;
+export const adhkarItems: AdhkarItem[] = [...(rawAdhkar.items as AdhkarItem[])].sort((a, b) => a.order - b.order);
+export const adhkarByPeriod = (period: AdhkarItem["periods"][number]): AdhkarItem[] =>
+  adhkarItems.filter((item) => item.periods.includes(period));
 export const qa: { categories: QaCategory[]; questions: QaQuestion[] } = {
   categories: [...(rawQa.categories as QaCategory[])].sort((a, b) => a.order - b.order),
   questions: rawQa.questions as QaQuestion[],
@@ -307,6 +337,7 @@ export const termsById = byId(terms);
 export const audioById = byId(audioManifest);
 export const janazahStepById = byId(janazahSteps);
 export const janazahAnnouncementById = byId(janazahAnnouncements);
+export const adhkarById = byId(adhkarItems);
 
 /** Search haystacks: lowercase TH + EN (+ AR for Q&A) built once (AP-4/AP-6). */
 export const searchIndex = {

@@ -134,3 +134,32 @@ export function salvageBookmarks(persisted: unknown): Partial<PersistedBookmarks
 
   return out;
 }
+
+export type PersistedAdhkar = { date: string; done: { morning: string[]; evening: string[] } };
+
+const ADHKAR_ID = /^adhkar-[a-z0-9-]+$/;
+const DAY_KEY = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Adhkar progress salvage — keeps only well-formed ids and a parseable local day, deduplicated. */
+export function salvageAdhkar(persisted: unknown): Partial<PersistedAdhkar> {
+  if (!persisted || typeof persisted !== "object") return {};
+  const raw = persisted as Record<string, unknown>;
+  const out: Partial<PersistedAdhkar> = {};
+  if (typeof raw.date === "string" && DAY_KEY.test(raw.date) && Number.isFinite(Date.parse(raw.date))) {
+    out.date = raw.date;
+  }
+  const done = raw.done && typeof raw.done === "object" ? (raw.done as Record<string, unknown>) : null;
+  if (done) {
+    const list = (value: unknown): string[] => {
+      if (!Array.isArray(value)) return [];
+      const seen = new Set<string>();
+      for (const entry of value) {
+        if (typeof entry === "string" && ADHKAR_ID.test(entry)) seen.add(entry);
+      }
+      return [...seen];
+    };
+    out.done = { morning: list(done.morning), evening: list(done.evening) };
+  }
+  return out;
+}
+

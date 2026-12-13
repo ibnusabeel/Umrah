@@ -8,7 +8,7 @@
  * The field argument is typed per collection (`FieldOf<K>`): `pick(place, "title", "AR")` does not
  * compile — only `pick(place, "name", "AR")` does (debate-5 C-1).
  */
-import type { Condition, Dua, JanazahAnnouncement, JanazahVirtue, JanazahStep, Lesson, Place, Prohibition, QaCategory, QaQuestion, QuizOption, QuizQuestion, Step, Term } from "./schemas";
+import type { AdhkarItem, Condition, Dua, JanazahAnnouncement, JanazahVirtue, JanazahStep, Lesson, Place, Prohibition, QaCategory, QaQuestion, QuizOption, QuizQuestion, Step, Term } from "./schemas";
 import type { ContentLang } from "./schema-primitives";
 
 export type { ContentLang };
@@ -31,6 +31,7 @@ type FieldMap = {
   janazahStep: "title" | "body" | "note";
   janazahAnnouncement: "literal" | "usage";
   janazahVirtue: "title" | "body";
+  adhkar: "title" | "translation";
 };
 
 export type RecordKind = keyof FieldMap;
@@ -52,6 +53,7 @@ export type RecordKindRecord = {
   janazahStep: JanazahStep;
   janazahAnnouncement: JanazahAnnouncement;
   janazahVirtue: JanazahVirtue;
+  adhkar: AdhkarItem;
 };
 
 /** Fields whose value is an array of sentences (picked wholesale, never mixed element-by-element). */
@@ -113,6 +115,12 @@ export const announcementLiteral = (a: JanazahAnnouncement, lang: ContentLang) =
 export const announcementUsage = (a: JanazahAnnouncement, lang: ContentLang) => pick(a, "usage", lang);
 export const janazahVirtueTitle = (v: JanazahVirtue, lang: ContentLang) => pick(v, "title", lang);
 export const janazahVirtueBody = (v: JanazahVirtue, lang: ContentLang) => pick(v, "body", lang);
+
+// Adhkar — title and meaning localise; the Thai transliteration is invariant (it is the reading aid).
+export const adhkarTitle = (a: AdhkarItem, lang: ContentLang) => pick(a, "title", lang);
+export const adhkarTranslation = (a: AdhkarItem, lang: ContentLang) => pick(a, "translation", lang);
+/** Invariant Thai phonetic reading of the Arabic — never localised, never swapped for a translation. */
+export const adhkarTransliteration = (a: AdhkarItem): string => a.transliterationTH;
 
 /** UI language (`th|en|ar`) → content language (`TH|EN|AR`). */
 export const toContentLang = (lang: "th" | "en" | "ar"): ContentLang => lang.toUpperCase() as ContentLang;

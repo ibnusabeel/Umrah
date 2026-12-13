@@ -92,7 +92,7 @@ Disclaimer reachability verified in DESIGN S-7/S-15 (`DESIGN.md:510,565-567,1410
 | qa-comp-hair | cat-compensation | ตัดผมขณะครองอิห์รอมต้องชดเชยอย่างไร | options and conditions | aos-po | reviewed | Compensation options depend on amount/type; correct general guidance. |
 | qa-comp-perfume | cat-compensation | ใช้น้ำหอมขณะครองอิห์รอมต้องชดเชยอย่างไร | options and conditions | aos-po | reviewed | Perfume compensation depends on school/case; correct general guidance. |
 
-## Lessons + quizzes (12 lessons, 3 questions each)
+## Lessons + quizzes (22 lessons, 3 questions each)
 
 | ID | Item (TH) | Verify | Reviewer | Status | Note |
 |---|---|---|---|---|---|
@@ -108,6 +108,16 @@ Disclaimer reachability verified in DESIGN S-7/S-15 (`DESIGN.md:510,565-567,1410
 | lesson-crowd-silence | ความเงียบภายในฝูงชน | inward tone; practical; 3 Qs | aos-po | pending | Inner stillness amid crowds. |
 | lesson-after-the-deeds | หลังการงาน ไม่ใช่ปลายทาง | inward tone; no ranking of deeds; 3 Qs | aos-po | pending | After-the-act reflection, not a finish line. |
 | lesson-leave-a-mark | ฝากไว้เพียงรอยเท้า ไม่ใช่ร่องรอยของตัวตน | inward tone; no ego praise; 3 Qs | aos-po | pending | Leaving only footprints; humbled anonymity. |
+| lesson-first-sight | แรกเห็นกะอ์บะฮ์ | expectation framing; no ruling language; 3 Qs | aos-po | pending | First sight of the Kaaba; sight not a condition; no mandatory wording. |
+| lesson-talbiyah | เสียงที่ตอบรับ | meaning framing; no ruling language; 3 Qs | aos-po | pending | Talbiyah as response; timing stated as general; no scholarly ruling asserted. |
+| lesson-sai | เจ็ดเที่ยวที่ไม่ใช่การวิ่ง | non-legal tone; crowd safety; 3 Qs | aos-po | pending | Sa'i as effort; count and start/end explained; no fiqh detail beyond the common description. |
+| lesson-zamzam | น้ำที่ไม่มีวันเหือด | no healthcare claim; cautious wording; 3 Qs | aos-po | pending | Zamzam as provision, not remedy; explicitly directs to medical care. |
+| lesson-halal-provision | เสบียงที่สะอาด | Qur'anic wording; no ruling language; 3 Qs | aos-po | pending | Taqwa as best provision; fair dealing; no halal certification claim. |
+| lesson-body-trust | ร่างกายคือของฝากที่ต้องดูแล | no medical ruling; consult framing; 3 Qs | aos-po | pending | Body as trust; rest and hydration; allowances deferred to someone learned. |
+| lesson-waiting | การรอที่ไม่เสียเปล่า | inward tone; practical; 3 Qs | aos-po | pending | Waiting as part of the journey; no promise of reward for waiting. |
+| lesson-anger-heat | ความโกรธในที่ที่คนแน่น | hadith meaning only; no legal claim; 3 Qs | aos-po | pending | Anger restraint; hadith quoted by meaning; practical de-escalation only. |
+| lesson-parents-dua | ดุอาอ์ที่พาพ่อแม่ไปด้วย | Qur'anic du'a; no ruling on behalf; 3 Qs | aos-po | pending | Parents in du'a; charity on their behalf kept general. |
+| lesson-phone-presence | มือถือในที่ศักดิ์สิทธิ์ | no absolute prohibition; etiquette framing; 3 Qs | aos-po | pending | Phone etiquette; no blanket ban asserted; safety and non-disturbance first. |
 
 
 ## Janazah guide (S-25: 6 steps, 6 requested announcement phrases, 3 notes)
@@ -140,4 +150,4 @@ Disclaimer reachability verified in DESIGN S-7/S-15 (`DESIGN.md:510,565-567,1410
 
 | Item | Verify | Reviewer | Status | Note |
 |---|---|---|---|---|
-| `data/audio-manifest.json` (empty) | **Deferred by D-010 (Option 3): recorded recitation does not ship in v1.** No clips are bundled; every du'a ships `audioRef: null`; Guide and Du'a show the screen limitation notice and the permanent-gap message (`SPEC.md` §C-5), never the transient unavailable copy. Cleared audio is a v1.1 BACKLOG #25 commitment (CTO owner; v1.1-planning trigger). | aos-po | deferred (not reviewed as shipped) | **Not reviewed as shipped, not silently dropped.** Empty manifest + all `audioRef: null` confirmed; there is no recitation content to review. D-010 (`REVIEWS/ceo-3.md`) records the omission, the visible limitation notice and the v1.1 commitment. B-006 closes as "deferred by D-010", not "fixed". |
+| `data/audio-manifest.json` (empty) | **Deferred by D-010 (Option 3): recorded recitation does not ship in v1.** No clips are bundled; every du'a ships `audioRef: null`. Cleared audio is a v1.1 BACKLOG #25 commitment (CTO owner; v1.1-planning trigger). | aos-po | deferred (not reviewed as shipped) | **Not reviewed as shipped, not silently dropped.** Empty manifest + all `audioRef: null` confirmed; there is no recitation content to review. D-010 (`REVIEWS/ceo-3.md`) records the omission and v1.1 commitment. B-006 closes as "deferred by D-010", not "fixed". |

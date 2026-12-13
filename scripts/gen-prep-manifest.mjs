@@ -61,6 +61,7 @@ const R = {
   places: "/places/",
   rules: "/rules/",
   janazah: "/janazah/",
+  adhkar: "/adhkar/",
   mustajab: "/dua/mustajab/",
   duaLibrary: (id) => withSlash(`/dua/${encodeURIComponent(id)}`),
   place: (id) => withSlash(`/places/${encodeURIComponent(id)}`),
@@ -86,6 +87,7 @@ const DATA_FILES = [
   "terms.json",
   "audio-manifest.json",
   "janazah.json",
+  "adhkar.json",
 ];
 
 // lib/routes.ts exposes some sections as functions (guide/counter/qa) and some as strings.
@@ -135,6 +137,9 @@ const allRoutes = [
   // S-25 lives under More, so it is chrome-adjacent: precached, but it is NOT a prepare-walk section
   // (the walk stays at the DESIGN's 8 content sections; its payload is the janazah.json artifact).
   R.janazah,
+  // Morning/evening adhkar: a standalone practice screen, precached like janazah but not a
+  // prepare-walk section (its payload is the adhkar.json artifact).
+  R.adhkar,
   // S-6 companion (read-only transcription of the printed book): precached chrome route.
   R.mustajab,
   R.serviceWorkerOfflineFallback,

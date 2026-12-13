@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { BookOpen, HeartHandshake, MapPin, MessageCircle, PlusCircle, ScrollText, Settings, Sparkles, X } from "lucide-react";
+import { BookOpen, HeartHandshake, MapPin, MessageCircle, PlusCircle, ScrollText, Settings, Sparkles, SunMoon, X } from "lucide-react";
 import { useI18n } from "@/components/system/I18nProvider";
 import { BrandMark } from "@/components/system/BrandMark";
 import { Skeleton } from "@/components/system/Skeleton";
@@ -160,6 +160,15 @@ export default function HomePage() {
           icon={ScrollText}
           href={routes.janazah}
           emphasis="wide"
+        />
+        {/* Morning/evening adhkar: a daily habit, not a journey stop. Sits with the reference
+            pages so a reader can find it in one tap before Fajr or after 'Asr. */}
+        <BigActionCard
+          title={t("home.card.adhkar")}
+          subtitle={t("home.card.adhkar.sub")}
+          icon={SunMoon}
+          href={routes.adhkar}
+          emphasis="wide-alt"
         />
       </div>
 

@@ -235,6 +235,36 @@
     "/learn/lesson-leave-a-mark/",
     "/learn/lesson-leave-a-mark/quiz/",
     "/learn/lesson-leave-a-mark/result/",
+    "/learn/lesson-first-sight/",
+    "/learn/lesson-first-sight/quiz/",
+    "/learn/lesson-first-sight/result/",
+    "/learn/lesson-talbiyah/",
+    "/learn/lesson-talbiyah/quiz/",
+    "/learn/lesson-talbiyah/result/",
+    "/learn/lesson-sai/",
+    "/learn/lesson-sai/quiz/",
+    "/learn/lesson-sai/result/",
+    "/learn/lesson-zamzam/",
+    "/learn/lesson-zamzam/quiz/",
+    "/learn/lesson-zamzam/result/",
+    "/learn/lesson-halal-provision/",
+    "/learn/lesson-halal-provision/quiz/",
+    "/learn/lesson-halal-provision/result/",
+    "/learn/lesson-body-trust/",
+    "/learn/lesson-body-trust/quiz/",
+    "/learn/lesson-body-trust/result/",
+    "/learn/lesson-waiting/",
+    "/learn/lesson-waiting/quiz/",
+    "/learn/lesson-waiting/result/",
+    "/learn/lesson-anger-heat/",
+    "/learn/lesson-anger-heat/quiz/",
+    "/learn/lesson-anger-heat/result/",
+    "/learn/lesson-parents-dua/",
+    "/learn/lesson-parents-dua/quiz/",
+    "/learn/lesson-parents-dua/result/",
+    "/learn/lesson-phone-presence/",
+    "/learn/lesson-phone-presence/quiz/",
+    "/learn/lesson-phone-presence/result/",
     "/more/",
     "/settings/",
     "/more/offline/",
@@ -282,7 +312,7 @@
     },
     {
       "url": "/data/lessons.json",
-      "revision": "e1d2c3a069d872940d2f673781dc377f"
+      "revision": "af045084fb289fbc20de35cb913dbe6a"
     },
     {
       "url": "/data/places.json",
@@ -385,6 +415,14 @@
       "revision": "d5fe08d7d7945f9012d2c2268dc8eea2"
     },
     {
+      "url": "/illustrations/lessons/lesson-anger-heat.svg",
+      "revision": "a307f1b6a8ee5d45d7b7109840a7f13b"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-body-trust.svg",
+      "revision": "e23ee60a3ec90da72795fb32c9f8821e"
+    },
+    {
       "url": "/illustrations/lessons/lesson-clothes-of-simplicity.svg",
       "revision": "5ae1710cd6b178403774cb5e869a2368"
     },
@@ -393,8 +431,16 @@
       "revision": "8ab3bc3c6c5ac1f928c157e6c6ed55bc"
     },
     {
+      "url": "/illustrations/lessons/lesson-first-sight.svg",
+      "revision": "8768772facb8830f82b3f85f02698154"
+    },
+    {
       "url": "/illustrations/lessons/lesson-forgiveness-not-permission.svg",
       "revision": "1f0a0e112dd92375ac8b0a208680cf76"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-halal-provision.svg",
+      "revision": "80029e9f32afbd0e924ceaa6d5f1f51c"
     },
     {
       "url": "/illustrations/lessons/lesson-haram-gentleness.svg",
@@ -417,16 +463,40 @@
       "revision": "048a346d897febeda75f4c7ddc3009cc"
     },
     {
+      "url": "/illustrations/lessons/lesson-parents-dua.svg",
+      "revision": "2ee1e05bfa9365d9efd9639b80fdfc26"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-phone-presence.svg",
+      "revision": "e7fa27881d37b178e8c75a42702d3781"
+    },
+    {
       "url": "/illustrations/lessons/lesson-return-dua-heart.svg",
       "revision": "5d5b547d22f3271061d8e95e0140468b"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-sai.svg",
+      "revision": "c25db864edf071c4b7f160186d5069a0"
     },
     {
       "url": "/illustrations/lessons/lesson-stop-not-end.svg",
       "revision": "6ed3019793a82d2c140c50269d0072a9"
     },
     {
+      "url": "/illustrations/lessons/lesson-talbiyah.svg",
+      "revision": "e9661d0be7bd04c176d69008988c070d"
+    },
+    {
       "url": "/illustrations/lessons/lesson-tawaf.svg",
       "revision": "d301ea098b8a1ba03f72f2ad7bf54ad3"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-waiting.svg",
+      "revision": "18dc5c857cf39bc0dca9f32514f95245"
+    },
+    {
+      "url": "/illustrations/lessons/lesson-zamzam.svg",
+      "revision": "76681bba6d9aa519a8407da6c3795bb9"
     },
     {
       "url": "/theme-boot.js",

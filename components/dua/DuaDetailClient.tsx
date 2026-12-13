@@ -3,7 +3,6 @@
 import { useI18n } from "@/components/system/I18nProvider";
 import { AppBar } from "@/components/system/AppBar";
 import { ErrorState } from "@/components/system/ErrorState";
-import { AudioGapNote } from "@/components/content/AudioGapNote";
 import { ArabicText } from "@/components/dua/ArabicText";
 import { DuaBookmarkButton } from "@/components/dua/DuaBookmarkButton";
 import { MeaningBlock } from "@/components/dua/MeaningBlock";
@@ -79,8 +78,7 @@ export function DuaDetailClient({ id, fromStep }: DuaDetailClientProps) {
         ) : null}
       </div>
 
-      {/* No audio slot in v2.1: absent clip = nothing to say here (D-012). */}
-      {dua.audioRef !== null ? <AudioGapNote variant="record" audioRef={dua.audioRef} density="detail" /> : null}
+      {/* No audio status copy in the reading view. */}
 
       <p className="text-caption text-text-muted">{t("dua.source", { source: dua.sourceRef })}</p>
     </div>

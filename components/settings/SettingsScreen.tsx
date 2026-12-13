@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ChevronRight, Download, Info, ScrollText, Trash2 } from "lucide-react";
+import { ChevronRight, Download, ScrollText, SunMoon, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import { useI18n } from "@/components/system/I18nProvider";
 import { AppBar } from "@/components/system/AppBar";
@@ -141,17 +141,22 @@ export function SettingsScreen() {
           </span>
           <ChevronRight aria-hidden className="size-4 shrink-0 text-text-muted transition-transform duration-fast group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
         </Link>
+        {/* Morning/evening adhkar — reached from Settings as well as Home, because the habit is
+            time-of-day driven and a pilgrim may look for it in either place. */}
+        <Link href={routes.adhkar} data-testid="settings-adhkar" className="group flex min-h-touch items-center gap-3 py-1 text-label text-text">
+          <SunMoon aria-hidden className="size-5 shrink-0 text-primary" />
+          <span className="min-w-0 flex-1">
+            <span className="block">{t("settings.adhkar")}</span>
+            <span className="mt-1 block text-caption text-text-muted">{t("settings.adhkar.body")}</span>
+          </span>
+          <ChevronRight aria-hidden className="size-4 shrink-0 text-text-muted transition-transform duration-fast group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
+        </Link>
       </section>
 
-      <section aria-labelledby="settings-legal" className="flex flex-col gap-3 border-b border-line pb-6">
-        <h2 id="settings-legal" className="text-caption font-strong uppercase tracking-label text-text-muted">
+      <section aria-labelledby="settings-about" className="flex flex-col gap-3 border-b border-line pb-6">
+        <h2 id="settings-about" className="text-caption font-strong uppercase tracking-label text-text-muted">
           {t("settings.section.legal")}
         </h2>
-        <Link href={routes.disclaimer} className="group flex min-h-touch items-center gap-3 py-1 text-label text-text">
-          <Info aria-hidden className="size-5 shrink-0 text-primary" />
-          <span className="min-w-0 flex-1">{t("settings.disclaimer")}</span>
-          <ChevronRight aria-hidden className="size-4 text-text-muted transition-transform duration-fast group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
-        </Link>
         <div>
           <p className="text-label text-text">{t("settings.about")}</p>
           <p className="mt-1 text-bodysm text-text-muted">{t("settings.about.body")}</p>

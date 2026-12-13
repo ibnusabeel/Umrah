@@ -1,6 +1,6 @@
 /**
- * S-19 More / Settings (T-013; US-10 persistence, C-3 disclaimer reachable).
- * Asserts language/theme persistence paths, disclaimer route, version and reset-all isolation.
+ * S-19 More / Settings (T-013; US-10 persistence).
+ * Asserts language/theme persistence paths, version and reset-all isolation.
  */
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { fireEvent, render, screen, within } from "@testing-library/react";
@@ -59,9 +59,9 @@ describe("S-19 language + theme", () => {
 });
 
 describe("S-19 rows", () => {
-  it("links the disclaimer and shows the version", () => {
+  it("omits the removed disclaimer link and shows the version", () => {
     renderSettings();
-    expect(screen.getByRole("link", { name: /คำแนะนำทั่วไป/ })).toHaveAttribute("href", "/more/about/disclaimer/");
+    expect(screen.queryByRole("link", { name: /คำแนะนำทั่วไป/ })).toBeNull();
     expect(screen.getByText("เวอร์ชัน 0.1.0")).toBeInTheDocument();
   });
 

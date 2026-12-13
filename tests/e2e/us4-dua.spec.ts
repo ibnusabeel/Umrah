@@ -7,10 +7,9 @@ import { expectNoHorizontalScroll, isDesktop } from "./support/wave1";
 /**
  * US-4 — Du'a library and detail (S-6 / S-6b). QA-owned AC regression (T-025, Wave 2).
  *
- * D-010: the C-31 screen notice (`dua.audio.limitation`) renders once on S-6/S-6b and no play
- * control exists. The transient `dua.audio.unavailable` / `dua.audio.notReady` copy is never used
- * for the no-clip state. D-012 (v2.1): the per-record C-30 gap was removed from every card and
- * detail, so these specs assert its ABSENCE. US-4 AC7 (offline audio) is DEFERRED to v1.1.
+ * D-010: recitation status copy and play controls are omitted on S-6/S-6b. Transient
+ * copy is never used for the no-clip state. D-012 (v2.1): the per-record C-30 gap was removed from
+ * every card and detail, so these specs assert its ABSENCE. US-4 AC7 (offline audio) is DEFERRED to v1.1.
  */
 
 type DuaRecord = {
@@ -44,8 +43,6 @@ const REQUIRED_SITUATIONS = [
 const SITUATIONS = [...new Set(DUAS.flatMap((dua) => dua.situations))];
 
 const TH = {
-  limitation:
-    "เวอร์ชันนี้ยังไม่มีเสียงอ่านที่บันทึกไว้ — ข้อความอาหรับและคำแปลไทยครบถ้วน",
   results: (n: number) => `พบ ${n} รายการ`,
 } as const;
 
@@ -101,9 +98,7 @@ test.describe("US-4 Du'a library", () => {
     );
   });
 
-  test("US4-AC2 — Arabic, Thai meaning and the permanent gap are all present; no play control", async ({
-    page,
-  }) => {
+  test("US4-AC2 — Arabic, Thai meaning and no audio status copy; no play control", async ({ page }) => {
     // T-037 grew the library to 28 records and this AC visits every detail page, so the default
     // 60s budget no longer fits the loop.
     test.setTimeout(180_000);
@@ -117,7 +112,7 @@ test.describe("US-4 Du'a library", () => {
       .getByTestId("dua-card")
       .evaluateAll((elements) => elements.map((element) => element.getAttribute("data-dua")));
     expect([...new Set(renderedIds)].sort()).toEqual(DUAS.map((dua) => dua.id).sort());
-    await expect(page.getByTestId("audio-limitation")).toContainText(TH.limitation);
+    await expect(page.getByTestId("audio-limitation")).toHaveCount(0);
     // D-012: the repeated per-record gap is gone — one notice per screen, none per card.
     await expect(page.getByTestId("audio-gap")).toHaveCount(0);
     for (const card of await page.getByTestId("dua-card").all()) {

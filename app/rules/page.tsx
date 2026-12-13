@@ -5,7 +5,6 @@ import { useI18n } from "@/components/system/I18nProvider";
 import { AppBar } from "@/components/system/AppBar";
 import { ErrorState } from "@/components/system/ErrorState";
 import { Skeleton } from "@/components/system/Skeleton";
-import { DisclaimerBlock } from "@/components/system/DisclaimerBlock";
 import { SceneBanner } from "@/components/ui/SceneBanner";
 import { ConditionCard } from "@/components/conditions/ConditionCard";
 import { ProhibitionGrid } from "@/components/conditions/ProhibitionGrid";
@@ -16,9 +15,8 @@ import { routes } from "@/lib/routes";
  * `/rules/` — S-14 conditions & prohibitions (T-034; SPEC US-8 AC 1–5 + edge cases; DESIGN S-14).
  *
  * Section A lists the pre-tawaf conditions; Section B renders exactly the nine prohibitions from
- * `conditions.json` as a single-open IconCard grid (1 col at 375, 2 at ≥640). The C-3.5 disclaimer
- * is visible in-line at the top of Section B, and each expanded card deep-links to the right Q&A
- * category/question. Grid order and text alignment mirror under RTL automatically.
+ * `conditions.json` as a single-open IconCard grid (1 col at 375, 2 at ≥640). Each expanded card
+ * deep-links to the right Q&A category/question. Grid order and text alignment mirror under RTL.
  */
 export default function RulesPage() {
   const { t } = useI18n();
@@ -70,7 +68,6 @@ export default function RulesPage() {
             <h2 id="conditions-section-b" className="text-h3 text-text">
               {t("conditions.sectionB")}
             </h2>
-            <DisclaimerBlock />
             <ProhibitionGrid items={prohibitions} />
           </section>
         </>

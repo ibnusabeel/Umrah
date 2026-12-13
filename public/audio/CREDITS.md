@@ -20,15 +20,15 @@ the 320 KB-per-clip budget is enforced by `scripts/audit-build.mjs` (T-041):
 A record with no cleared clip keeps `audioRef: null` and renders the C-30 permanent-gap message
 (`SPEC.md` §C-5); no play control renders.
 
-## Not sourced (D-010 — all 28 records)
+## Not sourced (D-010 — all 29 records)
 
 Evidence: `.company/work/umrah-buddy/REVIEWS/audio-census.md`. The census is a bounded research pass,
 not a clearance. Five rows below have a census-level candidate; none is cleared, and D-010 accepts no
 partial set. No clip row is invented and no unlicensed/synthetic/TTS/stitched audio is used.
 
 The census covered the 10 records that existed when D-010 was ruled. T-037 expanded the library to 28
-records; the 18 added records were never searched, so their row states that plainly instead of
-claiming a search that did not happen. They still ship with `audioRef: null` and the same C-30
+records and `dua-niyyah` followed later; the 19 added records were never searched, so each row states
+that plainly instead of claiming a search that did not happen. They still ship with `audioRef: null` and the same C-30
 permanent-gap message, and extending the census to them is a v1.1 task (BACKLOG #25).
 
 | Du'a id | Sources searched | Reason no clip ships in v1 |
@@ -61,6 +61,7 @@ permanent-gap message, and extending the census to them is a v1.1 task (BACKLOG 
 | `dua-enter-masjid` | archive.org ("Invocation for entering the mosque", PD Mark 1.0), Wikimedia Commons, Openverse, Freesound | The only candidate has no named reciter (uploader is an email address) and rests on a third-party Public Domain Mark, failing affirmative provenance and the CREDITS reciter requirement. |
 | `dua-travel` | archive.org ("SYAIKH ALI BASHFAR 043", uploader PD dedication), Wikimedia Commons (Chapter 43 is CC BY-SA, outside the gate), Openverse, Freesound | Candidate only. The PD dedication is made by the uploading masjid, not by a grant from Sheikh Ali Bashfar; chain of title is not independently evidenced. |
 | `dua-after-umrah` | Wikimedia Commons ("Chapter 2, Al-Baqarah (Murattal)", CC0), archive.org, Openverse, Freesound | Candidate only. The shipped text is the second clause of 2:127, so a sub-verse cut is required, and the same author/category chain-of-title caveat applies; not cleared. |
+| `dua-niyyah` | _(none yet)_ | Not searched: added after the D-010 census closed. Ships with `audioRef: null`; census extension tracked in BACKLOG #25. |
 
 ## Licensing note
 - The recitation text itself is Qur'an / traditional du'a and not copyrightable; the **recording** is.

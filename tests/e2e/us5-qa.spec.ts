@@ -27,7 +27,7 @@ const QA = readData<QaData>("qa.json");
 const TH = {
   categories: ["สุภาพสตรี", "การปฏิบัติในฝูงชน", "ข้อห้ามอิห์รอม", "การชดเชย"],
   all: "ทั้งหมด",
-  disclaimer: "คำแนะนำทั่วไป — ไม่ใช่วินิจฉัยเฉพาะบุคคล",
+  disclaimer: "ฟัตวาทั่วไป",
   foundInAnswer: "พบในคำตอบ",
 } as const;
 

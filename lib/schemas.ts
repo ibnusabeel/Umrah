@@ -422,3 +422,96 @@ export type JanazahStep = z.infer<typeof janazahStepSchema>;
 export type JanazahAnnouncement = z.infer<typeof janazahAnnouncementSchema>;
 export type JanazahVirtue = z.infer<typeof janazahVirtueSchema>;
 export type JanazahFile = z.infer<typeof janazahFileSchema>;
+
+// ---------------------------------------------------------------------------------------------
+// 3.9 adhkar.json — the morning/evening remembrances (adhkar al-sabah / al-masa).
+// One record can serve both periods; morning- and evening-specific wordings are separate records
+// because the Arabic text itself differs (أصبحنا / أمسينا). Thai transliteration is required here
+// (unlike the v2 du'a screens, which dropped it): adhkar are recited verbatim, every day.
+// ---------------------------------------------------------------------------------------------
+export const ADHKAR_PERIOD = ["morning", "evening"] as const;
+export type AdhkarPeriod = (typeof ADHKAR_PERIOD)[number];
+
+export const adhkarItemSchema = z
+  .object({
+    id: z.string().regex(/^adhkar-[a-z0-9-]+$/),
+    /** Which period(s) this wording belongs to. Shared wording is ONE record, never duplicated. */
+    periods: z.array(z.enum(ADHKAR_PERIOD)).min(1).max(2),
+    /** Reading order inside a period; unique per period (the file schema enforces it). */
+    order: z.number().int().min(1),
+    titleTH: requiredText,
+    titleEN: optionalText,
+    titleAR: optionalText,
+    arabic: requiredText,
+    /** Thai phonetic reading (คำอ่าน) — how the Arabic sounds, not a translation. */
+    transliterationTH: requiredText,
+    translationTH: requiredText,
+    translationEN: optionalText,
+    translationAR: optionalText,
+    /** Prescribed repetitions (e.g. 3× al-Ikhlas, 100× subhan Allah). */
+    repeat: z.number().int().min(1).max(1000),
+    sourceRef: requiredText,
+    sourceUrl: z.string().url().startsWith("https://").optional(),
+    /** Same audio-manifest contract as du'as: the id names the row in audio-manifest.json. */
+    audioRef: z.string().regex(/^[a-z0-9-]+$/).nullable(),
+    durationSec: z.number().int().min(1).optional(),
+  })
+  .strict()
+  .superRefine((item, ctx) => {
+    if (item.audioRef !== null && item.durationSec === undefined) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["durationSec"],
+        message: "durationSec is required when audioRef is set",
+      });
+    }
+    const isDraft = (value: string) => value.includes("__");
+    if (!isDraft(item.arabic) && !arabicScript.test(item.arabic)) {
+      ctx.addIssue({ code: "custom", path: ["arabic"], message: "arabic must contain Arabic script" });
+    }
+    for (const field of ["transliterationTH", "translationTH"] as const) {
+      if (!isDraft(item[field]) && !thaiScript.test(item[field])) {
+        ctx.addIssue({ code: "custom", path: [field], message: `${field} must contain Thai script` });
+      }
+    }
+    if (new Set(item.periods).size !== item.periods.length) {
+      ctx.addIssue({ code: "custom", path: ["periods"], message: "periods must not repeat" });
+    }
+  });
+export type AdhkarItem = z.infer<typeof adhkarItemSchema>;
+
+export const adhkarFileSchema = z
+  .object({
+    schema: schemaVersion,
+    introTH: requiredText,
+    introEN: optionalText,
+    introAR: optionalText,
+    items: z.array(adhkarItemSchema).min(1),
+  })
+  .strict()
+  .superRefine((file, ctx) => {
+    const ids = file.items.map((item) => item.id);
+    if (new Set(ids).size !== ids.length) {
+      ctx.addIssue({ code: "custom", path: ["items"], message: "item ids must be unique" });
+    }
+    for (const period of ADHKAR_PERIOD) {
+      const inPeriod = file.items.filter((item) => item.periods.includes(period));
+      if (inPeriod.length === 0) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["items"],
+          message: `period "${period}" needs at least one item`,
+        });
+      }
+      const orders = inPeriod.map((item) => item.order);
+      if (new Set(orders).size !== orders.length) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["items"],
+          message: `order values must be unique within period "${period}"`,
+        });
+      }
+    }
+  });
+export type AdhkarFile = z.infer<typeof adhkarFileSchema>;
+

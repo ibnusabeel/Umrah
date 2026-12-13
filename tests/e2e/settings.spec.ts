@@ -20,13 +20,10 @@ test.describe("S-19 More / Settings (T-013)", () => {
       await expect(page.getByRole("heading", { name: "ภาษา" })).toBeVisible();
       await expect(page.getByRole("heading", { name: "ธีม" })).toBeVisible();
       await expect(page.getByRole("heading", { name: "ออฟไลน์" })).toBeVisible();
-      await expect(page.getByRole("heading", { name: "คำแนะนำและข้อมูล" })).toBeVisible();
+      await expect(page.getByRole("heading", { name: "ข้อมูล" })).toBeVisible();
       await expect(page.getByRole("group", { name: "เปลี่ยนภาษา" })).toBeVisible();
       await expect(page.getByRole("group", { name: "ธีม" })).toBeVisible();
-      await expect(page.getByRole("link", { name: /คำแนะนำทั่วไป/ })).toHaveAttribute(
-        "href",
-        "/more/about/disclaimer/",
-      );
+      await expect(page.getByRole("link", { name: /คำแนะนำทั่วไป/ })).toHaveCount(0);
       await expect(page.getByText("เวอร์ชัน 0.1.0")).toBeVisible();
       await expect(page.getByRole("button", { name: "รีเซ็ตความคืบหน้าทั้งหมด" })).toBeVisible();
     });
@@ -59,19 +56,12 @@ test.describe("S-19 More / Settings (T-013)", () => {
     await expect(page.getByRole("button", { name: "มืด" })).toHaveAttribute("aria-pressed", "true");
   });
 
-  test("SETTINGS-DISCLAIMER — verbatim C-3.5 Thai disclaimer is reachable in one tap", async ({ page }) => {
+  test("SETTINGS-DISCLAIMER — removed disclaimer copy and destination are not shown", async ({ page }) => {
     await page.goto("/more/");
     await waitForHydrated(page);
-    await page.getByRole("link", { name: /คำแนะนำทั่วไป/ }).click();
-    await page.waitForURL("**/more/about/disclaimer/");
-
-    await expect(page.getByRole("heading", { level: 1, name: "คำแนะนำทั่วไป" })).toBeVisible();
-    await expect(
-      page.getByText(
-        "เนื้อหานี้เป็นคำแนะนำทั่วไปตามฟัตวาทั่วไป ไม่ใช่คำวินิจฉัยเฉพาะบุคคล หากมีกรณีเฉพาะโปรดปรึกษาผู้ทรงความรู้ (อุละมาอ์)",
-      ),
-    ).toBeVisible();
-    await expect(page.getByRole("link", { name: /ย้อนกลับ/ })).toHaveAttribute("href", "/more/");
+    await expect(page.getByRole("link", { name: /คำแนะนำทั่วไป/ })).toHaveCount(0);
+    const response = await page.goto("/more/about/disclaimer/");
+    expect(response?.status()).toBe(404);
   });
 
   test("SETTINGS-OFFLINE-ROW — status row and prepare CTA link to the shipped offline routes", async ({ page }) => {

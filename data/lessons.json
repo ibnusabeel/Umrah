@@ -1235,6 +1235,1083 @@
         ]
       },
       "illustration": "/illustrations/lessons/lesson-leave-a-mark.svg"
+    },
+    {
+      "id": "lesson-first-sight",
+      "titleTH": "แรกเห็นกะอ์บะฮ์",
+      "titleEN": "The first sight of the Kaaba",
+      "titleAR": "أول نظرة إلى الكعبة",
+      "summaryTH": "ความคาดหวังก่อนเห็นกะอ์บะฮ์ครั้งแรก และวิธีกลับมาอยู่กับช่วงเวลานั้นโดยไม่ฝืนความรู้สึก",
+      "summaryEN": "The expectation before your first sight of the Kaaba — and how to return to the moment without forcing a feeling.",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "หลายคนรอคอยวินาทีที่ประตูเปิดแล้วเห็นกะอ์บะฮ์เป็นครั้งแรก ความรู้สึกในช่วงนั้นไม่จำเป็นต้องยิ่งใหญ่เสมอไป บางคนน้ำตาไหล บางคนเงียบอยู่กับตัวเอง และบางคนก็รู้สึกเฉย ๆ",
+        "กะอ์บะฮ์ไม่ได้ศักดิ์สิทธิ์ด้วยตัวมันเอง แต่เป็นทิศทางที่ผู้คนทั่วโลกหันไปหาในละหมาด การได้เห็นจึงเป็นการได้เห็นสัญลักษณ์ของการเชื่อฟังมากกว่าตัววัตถุ",
+        "มีรายงานบางสายกล่าวถึงการดุอาอ์เมื่อเห็นกะอ์บะฮ์ครั้งแรก แต่การเห็นไม่ใช่เงื่อนไขของการอุมเราะห์ และไม่มีคำกล่าวใดที่บังคับให้ต้องเอ่ย",
+        "ระวังทางเดินและฝูงชนก่อนหยุดยืน ถ้าต้องการถ่ายรูปให้หาที่ที่ไม่กีดขวางผู้อื่น แล้วค่อยกลับมาอยู่กับการงานตรงหน้า"
+      ],
+      "bodyEN": [
+        "Many people wait for the second the doors open and the Kaaba comes into view. The feeling is not always enormous: some weep, some go quiet, and some feel surprisingly ordinary.",
+        "The Kaaba is not sacred in itself. It is the direction the world turns to in prayer, so seeing it means seeing a sign of obedience more than an object.",
+        "Some reports mention making du'a at the first sight of the Kaaba, but seeing it is not a condition of Umrah, and no wording is required.",
+        "Watch the walkway and the crowd before you stop. If you want a photo, find a place that does not block others, then return to the work in front of you."
+      ],
+      "reflectionTH": [
+        "คุณจินตนาการช่วงเวลาแรกเห็นกะอ์บะฮ์ไว้อย่างไร และความคาดหวังนั้นช่วยหรือกดดันคุณ",
+        "ถ้าความรู้สึกไม่เป็นอย่างที่คิด คุณจะพูดกับตัวเองว่าอะไร"
+      ],
+      "reflectionEN": [
+        "How did you imagine your first sight of the Kaaba, and did that expectation help or pressure you?",
+        "If the feeling is not what you expected, what will you say to yourself?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "การเห็นกะอ์บะฮ์เป็นเงื่อนไขที่ขาดไม่ได้ของการอุมเราะห์หรือไม่",
+            "questionEN": "Is seeing the Kaaba a condition of Umrah?",
+            "options": [
+              {
+                "textTH": "ใช่ ถ้าไม่เห็นถือว่าอุมเราะห์ไม่สมบูรณ์",
+                "textEN": "Yes — without seeing it, the Umrah is incomplete.",
+                "explanationTH": "ไม่ใช่ การเห็นกะอ์บะฮ์ไม่ใช่เงื่อนไขของอุมเราะห์",
+                "explanationEN": "No — seeing the Kaaba is not a condition of Umrah."
+              },
+              {
+                "textTH": "ไม่ใช่ เป็นช่วงเวลาของหัวใจ ไม่ใช่เงื่อนไข",
+                "textEN": "No — it is a moment for the heart, not a condition.",
+                "explanationTH": "ถูกต้อง การเห็นไม่ใช่เงื่อนไข และไม่มีคำกล่าวใดบังคับ",
+                "explanationEN": "Correct — seeing is not a condition, and no wording is required."
+              },
+              {
+                "textTH": "ต้องเห็นก่อนจึงจะเนียตได้",
+                "textEN": "You must see it before you can make the intention.",
+                "explanationTH": "การเนียตทำได้ก่อนเห็น และไม่ผูกกับการเห็น",
+                "explanationEN": "The intention is made before seeing and is not tied to it."
+              }
+            ],
+            "correctIndex": 1
+          },
+          {
+            "questionTH": "เมื่ออยากหยุดถ่ายรูปในฝูงชน ควรทำอย่างไร",
+            "questionEN": "What should you do if you want to stop for a photo in a crowd?",
+            "options": [
+              {
+                "textTH": "หยุดกลางทางทันทีเพื่อให้ได้มุมที่ต้องการ",
+                "textEN": "Stop in the walkway at once to get the angle you want.",
+                "explanationTH": "การหยุดกลางทางอาจกีดขวางผู้อื่นและไม่ปลอดภัย",
+                "explanationEN": "Stopping in the walkway can block others and is unsafe."
+              },
+              {
+                "textTH": "ปีนขึ้นที่สูงเพื่อให้เห็นชัด",
+                "textEN": "Climb somewhere high for a clearer view.",
+                "explanationTH": "การปีนในสถานที่ที่คนพลุกพล่านอาจเป็นอันตราย",
+                "explanationEN": "Climbing in a crowded place can be dangerous."
+              },
+              {
+                "textTH": "หาที่ที่ไม่กีดขวางแล้วค่อยหยุด",
+                "textEN": "Find a place that does not block others, then stop.",
+                "explanationTH": "ถูกต้อง ให้ความปลอดภัยและทางเดินของผู้อื่นมาก่อน",
+                "explanationEN": "Correct — put safety and other people's path first."
+              }
+            ],
+            "correctIndex": 2
+          },
+          {
+            "questionTH": "ถ้าวันนั้นหัวใจไม่รู้สึกซาบซึ้งเป็นพิเศษ ควรทำอย่างไร",
+            "questionEN": "If your heart does not feel especially moved that day, what should you do?",
+            "options": [
+              {
+                "textTH": "ไม่ต้องฝืน กลับมาอยู่กับการงานตรงหน้า",
+                "textEN": "Do not force it; return to the work in front of you.",
+                "explanationTH": "ถูกต้อง ความรู้สึกไม่ใช่เงื่อนไข และไม่ต้องฝืน",
+                "explanationEN": "Correct — feeling is not a condition, and you need not force it."
+              },
+              {
+                "textTH": "เลิกทำอุมเราะห์แล้วกลับไปพัก",
+                "textEN": "Abandon the Umrah and go back to rest.",
+                "explanationTH": "ความรู้สึกที่สงบกว่าที่คิดไม่ใช่เหตุให้ละทิ้งการงาน",
+                "explanationEN": "A quieter feeling than expected is not a reason to abandon the rite."
+              },
+              {
+                "textTH": "บังคับตัวเองให้ร้องไห้เพื่อให้สมกับโอกาส",
+                "textEN": "Force yourself to cry so the moment feels worthy.",
+                "explanationTH": "การฝืนความรู้สึกไม่ได้ทำให้การงานดีขึ้น",
+                "explanationEN": "Forcing a feeling does not improve the deed."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-first-sight.svg"
+    },
+    {
+      "id": "lesson-talbiyah",
+      "titleTH": "เสียงที่ตอบรับ",
+      "titleEN": "The voice that answers",
+      "titleAR": "الصوت الذي يلبي",
+      "summaryTH": "ตัลบิยะห์คือคำตอบรับ ไม่ใช่การประกาศตัวตน เรียนรู้ความหมายและจังหวะของมันโดยไม่ต้องแข่งกับเสียงใคร",
+      "summaryEN": "The talbiyah is an answer, not an announcement — its meaning and its pace, without competing with anyone's voice.",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "ตัลบิยะห์คือคำกล่าวที่เริ่มหลังเข้าสู่อิห์รอม ความหมายคือการตอบรับ “ข้าพระองค์มาแล้ว โอ้อัลลอฮ์ ข้าพระองค์มาแล้ว” ไม่ใช่การประกาศว่าตนมาถึง",
+        "โดยทั่วไป ผู้แสวงบุญกล่าวตัลบิยะห์ไปเรื่อย ๆ จนถึงจุดเริ่มฏอวาฟแล้วจึงหยุด รายละเอียดปลีกย่อยอาจแตกต่างตามทัศนะของนักวิชาการ",
+        "ไม่จำเป็นต้องกล่าวเสียงดังกว่าใคร เสียงที่ดังเกินไปอาจรบกวนผู้ที่กำลังภาวนาอยู่ใกล้ ๆ ให้กล่าวในระดับที่ตัวเองได้ยินและตั้งใจได้",
+        "ถ้าเสียงเริ่มแห้งหรือเหนื่อย หัวใจยังกล่าวต่อได้ การตอบรับไม่ได้ขึ้นอยู่กับความยาวหรือความดัง"
+      ],
+      "bodyEN": [
+        "The talbiyah is the phrase begun after entering ihram. It means answering: “Here I am, O Allah, here I am” — not announcing that you have arrived.",
+        "Generally, pilgrims keep saying it until the start of tawaf and then stop. Minor details may differ between scholarly views.",
+        "There is no need to be louder than anyone. A voice loud enough to disturb someone praying nearby is not the point; say it at a level where you can hear and mean it.",
+        "If your voice dries out or tires, the heart can keep answering. The response is not measured by length or volume."
+      ],
+      "reflectionTH": [
+        "เมื่อคุณกล่าวตัลบิยะห์ คุณกำลังตอบรับสิ่งใด",
+        "ในชีวิตประจำวัน มีเสียงใดที่ทำให้คุณลืมตอบรับสิ่งที่สำคัญ"
+      ],
+      "reflectionEN": [
+        "When you say the talbiyah, what are you answering?",
+        "In daily life, what noise makes you forget to answer what matters?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "ความหมายหลักของตัลบิยะห์คืออะไร",
+            "questionEN": "What is the core meaning of the talbiyah?",
+            "options": [
+              {
+                "textTH": "การประกาศว่าตนมาถึงแล้ว",
+                "textEN": "Announcing that you have arrived.",
+                "explanationTH": "ตัลบิยะห์เป็นการตอบรับ ไม่ใช่การประกาศตัวตน",
+                "explanationEN": "The talbiyah is a response, not a self-announcement."
+              },
+              {
+                "textTH": "การตอบรับว่าข้าพระองค์มาแล้ว",
+                "textEN": "Answering that you have come.",
+                "explanationTH": "ถูกต้อง นี่คือความหมายหลักของคำนี้",
+                "explanationEN": "Correct — this is the core meaning."
+              },
+              {
+                "textTH": "การขอโทษต่อหน้าผู้อื่น",
+                "textEN": "Apologising in front of others.",
+                "explanationTH": "ตัลบิยะห์ไม่ใช่การขอโทษต่อหน้าคน",
+                "explanationEN": "The talbiyah is not a public apology."
+              }
+            ],
+            "correctIndex": 1
+          },
+          {
+            "questionTH": "โดยทั่วไป ตัลบิยะห์กล่าวจนถึงเมื่อใด",
+            "questionEN": "Generally, until when is the talbiyah said?",
+            "options": [
+              {
+                "textTH": "จนถึงวันที่เดินทางกลับบ้าน",
+                "textEN": "Until the day you travel home.",
+                "explanationTH": "โดยทั่วไปหยุดที่จุดเริ่มฏอวาฟ ไม่ใช่จนกลับบ้าน",
+                "explanationEN": "It generally stops at the start of tawaf, not at the journey home."
+              },
+              {
+                "textTH": "หลังตัดผมเสร็จ",
+                "textEN": "After trimming the hair.",
+                "explanationTH": "การตัดผมเกิดหลังการงาน ไม่ใช่จุดหยุดตัลบิยะห์",
+                "explanationEN": "Trimming comes after the rites, not at the talbiyah's stopping point."
+              },
+              {
+                "textTH": "จนถึงจุดเริ่มฏอวาฟ",
+                "textEN": "Until the start of tawaf.",
+                "explanationTH": "ถูกต้อง โดยทั่วไปหยุดเมื่อเริ่มฏอวาฟ",
+                "explanationEN": "Correct — it generally stops when tawaf begins."
+              }
+            ],
+            "correctIndex": 2
+          },
+          {
+            "questionTH": "ถ้าเสียงแห้งระหว่างกล่าวตัลบิยะห์ ควรทำอย่างไร",
+            "questionEN": "If your voice dries out while saying the talbiyah, what should you do?",
+            "options": [
+              {
+                "textTH": "กล่าวในระดับที่ตัวเองได้ยินและปล่อยให้หัวใจตอบรับต่อ",
+                "textEN": "Say it at a level you can hear and let the heart keep answering.",
+                "explanationTH": "ถูกต้อง การตอบรับไม่ได้ขึ้นอยู่กับความดัง",
+                "explanationEN": "Correct — the response is not measured by volume."
+              },
+              {
+                "textTH": "หยุดกล่าวและรอให้เสียงกลับมาปกติ",
+                "textEN": "Stop saying it and wait for your voice to return.",
+                "explanationTH": "สามารถกล่าวเบา ๆ ต่อได้ ไม่จำเป็นต้องหยุดทั้งหมด",
+                "explanationEN": "You can continue quietly; stopping entirely is not required."
+              },
+              {
+                "textTH": "กล่าวให้ดังกว่าคนอื่นเพื่อกลบเสียงแห้ง",
+                "textEN": "Say it louder than others to cover the dryness.",
+                "explanationTH": "เสียงที่ดังเกินไปอาจรบกวนผู้อื่น",
+                "explanationEN": "Being louder can disturb others."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-talbiyah.svg"
+    },
+    {
+      "id": "lesson-sai",
+      "titleTH": "เจ็ดเที่ยวที่ไม่ใช่การวิ่ง",
+      "titleEN": "Seven trips, not a race",
+      "titleAR": "سبعة أشواط لا سباق",
+      "summaryTH": "สะแอระหว่างเศาะฟาและมัรวะฮ์คือการเดินด้วยความพยายาม ไม่ใช่การแข่งความเร็ว เรียนรู้การนับและจังหวะของตัวเอง",
+      "summaryEN": "Sa'i between Safa and Marwa is effort, not speed — how to count the trips and keep your own pace.",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "สะแอคือการเดินระหว่างเศาะฟาและมัรวะฮ์เจ็ดเที่ยว เริ่มจากเศาะฟาและจบที่มัรวะฮ์ การนับหนึ่งเที่ยวคือการเดินจากเนินหนึ่งไปอีกเนินหนึ่ง",
+        "ระหว่างทางมีเครื่องหมายสีเขียวสองจุด โดยทั่วไปผู้ชายจะเร่งฝีเท้าเล็กน้อยในช่วงนั้น ส่วนผู้หญิงเดินตามปกติ แต่ในฝูงชนที่แน่น การเดินให้ปลอดภัยมาก่อน",
+        "เรื่องราวของฮาญัรที่วิ่งหาน้ำให้อิสมาอีลเตือนเราว่า ความพยายามของมนุษย์กับการไว้วางใจในอัลลอฮ์ไปด้วยกัน ไม่ใช่การรอเฉย ๆ",
+        "อย่าแข่งกับคนข้างหน้า ถ้าต้องหยุดพักก็หยุดได้ การงานนี้วัดที่ความตั้งใจและการทำให้ครบ ไม่ได้วัดที่ความเร็ว"
+      ],
+      "bodyEN": [
+        "Sa'i is walking seven times between Safa and Marwa, beginning at Safa and ending at Marwa. One trip is the walk from one hill to the other.",
+        "There are two green markers along the way. Generally men quicken their pace slightly between them, while women walk normally — but in a dense crowd, walking safely comes first.",
+        "Hajar's search for water for Isma'il reminds us that human effort and trust in Allah belong together; trust is not idleness.",
+        "Do not race the person ahead of you. If you need to rest, rest. This rite is measured by intention and completion, not speed."
+      ],
+      "reflectionTH": [
+        "ช่วงไหนของชีวิตที่คุณกำลัง “วิ่ง” ทั้งที่ควรเดินให้พอดี",
+        "การพยายามกับการไว้วางใจ กำลังทำงานร่วมกันหรือขัดกันในใจคุณตอนนี้"
+      ],
+      "reflectionEN": [
+        "Where in your life are you running when you should be walking at a sustainable pace?",
+        "Are effort and trust working together in your heart right now, or pulling against each other?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "สะแอเริ่มต้นและสิ้นสุดที่ใด",
+            "questionEN": "Where does sa'i begin and end?",
+            "options": [
+              {
+                "textTH": "เริ่มที่มัรวะฮ์ จบที่เศาะฟา",
+                "textEN": "Begins at Marwa and ends at Safa.",
+                "explanationTH": "ทิศทางกลับกัน สะแอเริ่มที่เศาะฟา",
+                "explanationEN": "That is the reverse; sa'i begins at Safa."
+              },
+              {
+                "textTH": "เริ่มที่เศาะฟา จบที่มัรวะฮ์",
+                "textEN": "Begins at Safa and ends at Marwa.",
+                "explanationTH": "ถูกต้อง เริ่มจากเศาะฟาและจบที่มัรวะฮ์",
+                "explanationEN": "Correct — it begins at Safa and ends at Marwa."
+              },
+              {
+                "textTH": "เริ่มที่กะอ์บะฮ์ จบที่เศาะฟา",
+                "textEN": "Begins at the Kaaba and ends at Safa.",
+                "explanationTH": "สะแอไม่ได้เริ่มที่กะอ์บะฮ์",
+                "explanationEN": "Sa'i does not begin at the Kaaba."
+              }
+            ],
+            "correctIndex": 1
+          },
+          {
+            "questionTH": "การนับ “หนึ่งเที่ยว” ของสะแอคืออะไร",
+            "questionEN": "What counts as one trip in sa'i?",
+            "options": [
+              {
+                "textTH": "เดินจากเศาะฟาไปมัรวะฮ์หนึ่งครั้ง",
+                "textEN": "One walk from Safa to Marwa.",
+                "explanationTH": "ถูกต้อง หนึ่งเที่ยวคือการเดินจากเนินหนึ่งไปอีกเนินหนึ่ง",
+                "explanationEN": "Correct — one trip is the walk from one hill to the other."
+              },
+              {
+                "textTH": "เดินไปกลับสองครั้ง",
+                "textEN": "Two walks, back and forth.",
+                "explanationTH": "การเดินไปกลับหนึ่งรอบนับเป็นสองเที่ยว ไม่ใช่หนึ่งเที่ยว",
+                "explanationEN": "A return counts as two trips, not one."
+              },
+              {
+                "textTH": "เดินรอบกะอ์บะฮ์หนึ่งรอบ",
+                "textEN": "One circuit around the Kaaba.",
+                "explanationTH": "นั่นคือฏอวาฟ ไม่ใช่สะแอ",
+                "explanationEN": "That is tawaf, not sa'i."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "เมื่ออยู่ในฝูงชนแน่นระหว่างสะแอ ควรให้ความสำคัญกับอะไร",
+            "questionEN": "In a dense crowd during sa'i, what should come first?",
+            "options": [
+              {
+                "textTH": "ความเร็วเพื่อไม่ให้เสียเวลา",
+                "textEN": "Speed, so you do not lose time.",
+                "explanationTH": "ความเร็วไม่ใช่เป้าหมายของการงานนี้",
+                "explanationEN": "Speed is not the goal of this rite."
+              },
+              {
+                "textTH": "การถ่ายรูปให้ครบทุกมุม",
+                "textEN": "Photographing every angle.",
+                "explanationTH": "การถ่ายรูปไม่ควรแย่งความสำคัญจากความปลอดภัย",
+                "explanationEN": "Photos should not take priority over safety."
+              },
+              {
+                "textTH": "ความปลอดภัยของตัวเองและผู้อื่น",
+                "textEN": "The safety of yourself and others.",
+                "explanationTH": "ถูกต้อง ความปลอดภัยมาก่อนในฝูงชนที่แน่น",
+                "explanationEN": "Correct — safety comes first in a dense crowd."
+              }
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-sai.svg"
+    },
+    {
+      "id": "lesson-zamzam",
+      "titleTH": "น้ำที่ไม่มีวันเหือด",
+      "titleEN": "Water that does not run dry",
+      "summaryTH": "น้ำซัมซัมในฐานะเครื่องเตือนใจเรื่องการเลี้ยงดู ไม่ใช่เรื่องเหนือธรรมชาติที่ต้องพิสูจน์",
+      "titleAR": "ماء زمزم",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "น้ำซัมซัมไหลอยู่ในเขตมัสยิดอัลหะรอมมานานกว่าพันปี ผู้คนดื่มและนำกลับบ้าน ความต่อเนื่องของมันเป็นเครื่องเตือนใจถึงการเลี้ยงดูที่ยั่งยืน",
+        "เรื่องราวของฮาญัรและอิสมาอีลสอนว่า การเลี้ยงดูอาจเริ่มจากการพยายามที่ดูเล็กน้อย แต่ผลของมันยาวนานกว่าที่คนทำคิดไว้",
+        "น้ำนี้ไม่ใช่ยาวิเศษและไม่ได้แทนการรักษาพยาบาล ถ้ามีอาการเจ็บป่วย ควรปรึกษาแพทย์ตามปกติ การดื่มจึงเป็นการดื่มด้วยความสำนึก ไม่ใช่การฝากความหวังไว้ที่น้ำ",
+        "มีรายงานให้ดุอามีขณะดื่ม แต่การดื่มไม่ต้องประกอบพิธีรีตองใด ๆ ให้ดื่มอย่างมีสติและไม่ผลักกันในฝูงชน"
+      ],
+      "bodyEN": [
+        "Zamzam water has flowed within the Sacred Mosque for well over a thousand years. People drink it and carry it home, and its continuity is a reminder of provision that lasts.",
+        "The story of Hajar and Isma'il teaches that care can begin with an effort that looks small, while its result outlives what the one who made it could have imagined.",
+        "The water is not a magic remedy and does not replace medical care. If you are unwell, see a doctor as usual; drinking it is an act of gratitude, not a place to park your hope.",
+        "Some reports mention du'a while drinking, but drinking needs no ritual. Drink with attention and do not push in the crowd."
+      ],
+      "reflectionTH": [
+        "มีสิ่งใดในชีวิตที่เริ่มจากความพยายามเล็ก ๆ แต่ยังหล่อเลี้ยงคุณอยู่จนวันนี้",
+        "คุณกำลังฝากความหวังไว้กับสิ่งใดมากเกินไปหรือไม่"
+      ],
+      "reflectionEN": [
+        "What in your life began with a small effort and still sustains you today?",
+        "Are you resting too much hope on something that cannot carry it?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "น้ำซัมซัมแทนที่การรักษาพยาบาลหรือไม่",
+            "questionEN": "Does zamzam water replace medical care?",
+            "options": [
+              {
+                "textTH": "ใช่ ดื่มแล้วไม่ต้องไปพบแพทย์",
+                "textEN": "Yes — once you drink it you no longer need a doctor.",
+                "explanationTH": "ไม่ใช่ ถ้าเจ็บป่วยควรปรึกษาแพทย์ตามปกติ",
+                "explanationEN": "No — if you are unwell, see a doctor as usual."
+              },
+              {
+                "textTH": "ไม่ใช่ เป็นการดื่มด้วยความสำนึก",
+                "textEN": "No — it is drunk with gratitude.",
+                "explanationTH": "ถูกต้อง น้ำนี้ไม่ใช่ยาวิเศษและไม่แทนการรักษา",
+                "explanationEN": "Correct — it is not a magic remedy and does not replace treatment."
+              },
+              {
+                "textTH": "ใช่ แต่เฉพาะเมื่อดื่มในมัสยิด",
+                "textEN": "Yes, but only if you drink it inside the mosque.",
+                "explanationTH": "สถานที่ดื่มไม่เปลี่ยนหลักการนี้",
+                "explanationEN": "Where you drink does not change this principle."
+              }
+            ],
+            "correctIndex": 1
+          },
+          {
+            "questionTH": "เรื่องราวของฮาญัรสอนเรื่องใดมากที่สุด",
+            "questionEN": "What does Hajar's story most of all teach?",
+            "options": [
+              {
+                "textTH": "การเลี้ยงดูที่เริ่มจากความพยายามเล็ก ๆ และยั่งยืน",
+                "textEN": "Care that begins with a small effort and lasts.",
+                "explanationTH": "ถูกต้อง นี่คือแก่นของเรื่องนี้",
+                "explanationEN": "Correct — this is the heart of the story."
+              },
+              {
+                "textTH": "การหลีกเลี่ยงการเดินไกล",
+                "textEN": "Avoiding long walks.",
+                "explanationTH": "เรื่องนี้สอนเรื่องความพยายาม ไม่ใช่การหลีกเลี่ยง",
+                "explanationEN": "The story is about effort, not avoidance."
+              },
+              {
+                "textTH": "การเก็บน้ำไว้ใช้ส่วนตัว",
+                "textEN": "Storing water for yourself.",
+                "explanationTH": "น้ำนี้เป็นของส่วนรวมและเป็นการเลี้ยงดูผู้อื่น",
+                "explanationEN": "The water belongs to everyone and is a form of care."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "การดื่มน้ำซัมซัมต้องมีพิธีรีตองพิเศษหรือไม่",
+            "questionEN": "Does drinking zamzam require a special ritual?",
+            "options": [
+              {
+                "textTH": "ต้องกล่าวบทอ่านยาวก่อนทุกครั้ง",
+                "textEN": "You must recite a long passage first every time.",
+                "explanationTH": "ไม่มีข้อบังคับเช่นนั้น",
+                "explanationEN": "No such requirement exists."
+              },
+              {
+                "textTH": "ต้องดื่มให้ครบเจ็ดอึก",
+                "textEN": "You must drink exactly seven sips.",
+                "explanationTH": "ไม่มีการกำหนดจำนวนอึกแบบบังคับ",
+                "explanationEN": "No fixed number of sips is required."
+              },
+              {
+                "textTH": "ไม่ต้อง มีเพียงการดื่มอย่างมีสติ",
+                "textEN": "No — only drinking with attention.",
+                "explanationTH": "ถูกต้อง ดื่มได้ตามปกติโดยไม่ต้องมีพิธี",
+                "explanationEN": "Correct — drink normally, with no ritual needed."
+              }
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-zamzam.svg"
+    },
+    {
+      "id": "lesson-halal-provision",
+      "titleTH": "เสบียงที่สะอาด",
+      "titleEN": "Provision that is clean",
+      "summaryTH": "การกินและการใช้จ่ายที่ถูกต้องเป็นส่วนหนึ่งของการเดินทาง ไม่ใช่รายละเอียดที่แยกออกจากการงาน",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "อัลกุรอานกล่าวถึงเสบียงในการเดินทางว่า สิ่งที่ดีที่สุดที่เตรียมไว้คือตักวา นั่นหมายความว่าเสบียงไม่ได้มีเพียงอาหารและเงิน แต่รวมถึงวิธีที่เราได้มาและใช้ไปด้วย",
+        "การเลือกสิ่งที่มีที่มาไม่ชัดเจน การต่อรองอย่างไม่เป็นธรรม หรือการเอาเปรียบคนที่ไม่มีทางเลือก ล้วนเป็นเรื่องที่เกี่ยวกับการงาน ไม่ใช่เรื่องแยกออกไป",
+        "ในทางปฏิบัติ ให้ซื้อของจากร้านที่ชัดเจนเรื่องแหล่งที่มา ตรวจดูราคาก่อนตกลง และอย่าใช้ความจำเป็นของอีกฝ่ายเป็นเครื่องต่อรอง",
+        "การประหยัดไม่ใช่ความตระหนี่ การรู้จักพอช่วยให้เสบียงที่เหลือแบ่งปันให้คนอื่นได้"
+      ],
+      "bodyEN": [
+        "The Qur'an speaks of provision for the journey and says the best provision is taqwa. That means provision is not only food and money; it includes how we obtain and use them.",
+        "Choosing what has an unclear source, haggling unfairly, or taking advantage of someone with no other option are all part of the rite, not separate from it.",
+        "In practice: buy from shops that are clear about where things come from, agree on the price before you commit, and never use another person's need as leverage.",
+        "Frugality is not stinginess. Knowing what is enough leaves room to share what remains."
+      ],
+      "reflectionTH": [
+        "ในวันนี้ คุณได้มาซึ่งสิ่งใดมาด้วยวิธีที่คุณภูมิใจ",
+        "มีจุดใดที่คุณใช้ความจำเป็นของอีกฝ่ายเป็นเครื่องต่อรองโดยไม่รู้ตัว"
+      ],
+      "reflectionEN": [
+        "What did you obtain today in a way you are proud of?",
+        "Where might you have leaned on someone else's necessity without noticing?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "ตามอัลกุรอาน เสบียงที่ดีที่สุดคืออะไร",
+            "questionEN": "According to the Qur'an, what is the best provision?",
+            "options": [
+              {
+                "textTH": "เงินสำรองจำนวนมาก",
+                "textEN": "A large reserve of money.",
+                "explanationTH": "อัลกุรอานกล่าวถึงตักวามากกว่าเงินสำรอง",
+                "explanationEN": "The Qur'an names taqwa rather than savings."
+              },
+              {
+                "textTH": "อาหารที่พอเพียง",
+                "textEN": "Enough food.",
+                "explanationTH": "อาหารเป็นส่วนหนึ่ง แต่ไม่ใช่คำตอบของอัลกุรอาน",
+                "explanationEN": "Food is part of provision but not the Qur'an's answer."
+              },
+              {
+                "textTH": "ตักวา",
+                "textEN": "Taqwa.",
+                "explanationTH": "ถูกต้อง อัลกุรอานกล่าวว่าเสบียงที่ดีที่สุดคือตักวา",
+                "explanationEN": "Correct — the Qur'an says the best provision is taqwa."
+              }
+            ],
+            "correctIndex": 2
+          },
+          {
+            "questionTH": "การต่อรองราคาอย่างไรที่ขัดกับการงาน",
+            "questionEN": "Which kind of bargaining conflicts with the rite?",
+            "options": [
+              {
+                "textTH": "ถามราคาก่อนตกลงอย่างชัดเจน",
+                "textEN": "Asking the price clearly before agreeing.",
+                "explanationTH": "ความชัดเจนเป็นสิ่งที่ควรทำ",
+                "explanationEN": "Clarity is the right approach."
+              },
+              {
+                "textTH": "ใช้ความจำเป็นของอีกฝ่ายกดราคาให้ต่ำเกินควร",
+                "textEN": "Using the other person's need to push the price down unfairly.",
+                "explanationTH": "ถูกต้อง นี่คือการเอาเปรียบ",
+                "explanationEN": "Correct — that is exploitation."
+              },
+              {
+                "textTH": "เลือกซื้อจากร้านที่บอกแหล่งที่มา",
+                "textEN": "Buying from a shop that states its source.",
+                "explanationTH": "นี่เป็นวิธีที่ถูกต้อง",
+                "explanationEN": "That is the right way."
+              }
+            ],
+            "correctIndex": 1
+          },
+          {
+            "questionTH": "การประหยัดระหว่างการเดินทางหมายถึงอะไร",
+            "questionEN": "What does frugality during the journey mean?",
+            "options": [
+              {
+                "textTH": "รู้จักพอและแบ่งปันส่วนที่เหลือ",
+                "textEN": "Knowing what is enough and sharing what remains.",
+                "explanationTH": "ถูกต้อง การประหยัดไม่ใช่ความตระหนี่",
+                "explanationEN": "Correct — frugality is not stinginess."
+              },
+              {
+                "textTH": "ไม่ใช้จ่ายกับสิ่งใดเลย",
+                "textEN": "Spending nothing at all.",
+                "explanationTH": "การไม่ใช้จ่ายเลยไม่ใช่ความหมายของการประหยัด",
+                "explanationEN": "Spending nothing is not what frugality means."
+              },
+              {
+                "textTH": "เก็บทุกอย่างไว้ใช้เอง",
+                "textEN": "Keeping everything for yourself.",
+                "explanationTH": "การประหยัดควรเปิดทางให้การแบ่งปัน",
+                "explanationEN": "Frugality should leave room to share."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-halal-provision.svg"
+    },
+    {
+      "id": "lesson-body-trust",
+      "titleTH": "ร่างกายคือของฝากที่ต้องดูแล",
+      "titleEN": "The body is something entrusted",
+      "summaryTH": "การดูแลร่างกายระหว่างการงานเป็นส่วนหนึ่งของความรับผิดชอบ ไม่ใช่ความอ่อนแอ",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "การเดินทางไกล การเดินมาก และการพักผ่อนไม่พอ ทำให้ร่างกายอ่อนล้าได้ตามปกติ การยอมรับข้อจำกัดของตัวเองจึงเป็นส่วนหนึ่งของการงาน ไม่ใช่การขาดความมุ่งมั่น",
+        "การดื่มน้ำก่อนกระหาย การพักเป็นช่วงสั้น ๆ และการสวมรองเท้าที่เหมาะกับเท้า ช่วยให้ทำการงานได้ครบโดยไม่ต้องฝืน",
+        "มีข้อยกเว้นในบางกรณีสำหรับผู้ที่เจ็บป่วยหรือมีข้อจำกัด เช่น การละศีลอดหรือการละหมาดในท่าที่ทำได้ แต่การตัดสินใจเหล่านี้ควรปรึกษาผู้รู้ ไม่ใช่ตัดสินเองตามอารมณ์",
+        "ร่างกายที่ได้รับความดูแลจะพาเราไปทำงานได้ไกลกว่าการฝืนจนหมดแรงกลางทาง"
+      ],
+      "bodyEN": [
+        "Long travel, much walking and too little sleep tire the body as a matter of course. Accepting your limits is part of the work, not a failure of resolve.",
+        "Drinking before thirst, taking short rests and wearing shoes that suit your feet let you complete the rites without forcing yourself.",
+        "There are allowances in some cases for people who are ill or limited — such as breaking a fast or praying in a posture you can manage — but those decisions belong with someone learned, not with your mood.",
+        "A cared-for body carries you further than one pushed until it collapses halfway."
+      ],
+      "reflectionTH": [
+        "คุณมีแนวโน้มจะฝืนร่างกายเพื่อทำตามแผนหรือไม่",
+        "การพักสั้น ๆ ก่อนหมดแรงจะช่วยคุณได้อย่างไรในวันนี้"
+      ],
+      "reflectionEN": [
+        "Do you tend to push your body to keep to the plan?",
+        "How could a short rest before you run out help you today?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "การยอมรับข้อจำกัดของร่างกายระหว่างการงานหมายถึงอะไร",
+            "questionEN": "What does accepting the body's limits during the rites mean?",
+            "options": [
+              {
+                "textTH": "ขาดความมุ่งมั่น",
+                "textEN": "A lack of resolve.",
+                "explanationTH": "การดูแลร่างกายเป็นส่วนหนึ่งของการงาน ไม่ใช่ความอ่อนแอ",
+                "explanationEN": "Caring for the body is part of the work, not weakness."
+              },
+              {
+                "textTH": "เป็นส่วนหนึ่งของความรับผิดชอบ",
+                "textEN": "It is part of responsibility.",
+                "explanationTH": "ถูกต้อง ร่างกายคือของฝากที่ต้องดูแล",
+                "explanationEN": "Correct — the body is something entrusted to you."
+              },
+              {
+                "textTH": "เป็นข้ออ้างที่จะไม่ทำการงาน",
+                "textEN": "An excuse to skip the rites.",
+                "explanationTH": "การดูแลร่างกายต่างจากการละทิ้งการงาน",
+                "explanationEN": "Care is different from abandoning the rites."
+              }
+            ],
+            "correctIndex": 1
+          },
+          {
+            "questionTH": "ข้อใดช่วยให้ทำการงานได้ครบโดยไม่ฝืนเกินไป",
+            "questionEN": "Which habit helps you complete the rites without overexertion?",
+            "options": [
+              {
+                "textTH": "ดื่มน้ำก่อนกระหายและพักสั้น ๆ",
+                "textEN": "Drinking before thirst and resting briefly.",
+                "explanationTH": "ถูกต้อง การดูแลล่วงหน้าช่วยลดการฝืน",
+                "explanationEN": "Correct — looking after yourself early reduces strain."
+              },
+              {
+                "textTH": "อดน้ำเพื่อไม่ต้องเข้าห้องน้ำ",
+                "textEN": "Skipping water so you need fewer toilet stops.",
+                "explanationTH": "การอดน้ำอาจทำให้ร่างกายแย่ลง",
+                "explanationEN": "Skipping water can make things worse."
+              },
+              {
+                "textTH": "เดินต่อแม้ปวดเท้าอย่างรุนแรง",
+                "textEN": "Keep walking through severe foot pain.",
+                "explanationTH": "การฝืนจนบาดเจ็บไม่ใช่ทางที่ควร",
+                "explanationEN": "Pushing through injury is not the right way."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "เมื่อมีข้อจำกัดด้านสุขภาพ ควรตัดสินใจอย่างไร",
+            "questionEN": "When health limits arise, how should you decide?",
+            "options": [
+              {
+                "textTH": "ตัดสินใจเองตามอารมณ์ในขณะนั้น",
+                "textEN": "Decide alone, following how you feel.",
+                "explanationTH": "เรื่องแบบนี้ควรปรึกษาผู้รู้ ไม่ใช่ตัดสินตามอารมณ์",
+                "explanationEN": "This belongs with someone learned, not with your mood."
+              },
+              {
+                "textTH": "เลิกทำการงานทันที",
+                "textEN": "Stop the rites at once.",
+                "explanationTH": "การมีข้อจำกัดไม่ได้หมายถึงต้องเลิกทั้งหมด",
+                "explanationEN": "A limit does not mean abandoning everything."
+              },
+              {
+                "textTH": "ปรึกษาผู้รู้และแพทย์เมื่อจำเป็น",
+                "textEN": "Consult someone learned and a doctor when needed.",
+                "explanationTH": "ถูกต้อง รวมทั้งแพทย์เมื่อเป็นเรื่องสุขภาพ",
+                "explanationEN": "Correct — including a doctor where health is concerned."
+              }
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-body-trust.svg"
+    },
+    {
+      "id": "lesson-waiting",
+      "titleTH": "การรอที่ไม่เสียเปล่า",
+      "titleEN": "Waiting is not wasted",
+      "summaryTH": "เวลารอในแถวและฝูงชนสามารถใช้ให้เป็นประโยชน์ได้ โดยไม่ต้องฝืนให้ทุกวินาทีมีค่า",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "การรอเป็นส่วนที่หลีกเลี่ยงไม่ได้ของการเดินทาง ไม่ว่าจะรอคิว รถ หรือประตูเปิด ความหงุดหงิดมักมาจากการคิดว่าเวลาที่รออยู่ไม่นับเป็นการงาน",
+        "การรออย่างมีสติไม่ใช่การปล่อยเวลาเสียไป แต่คือการยอมรับว่าบางสิ่งไม่อยู่ในการควบคุมของเรา",
+        "ในช่วงรอ อาจกล่าวซิกร์เบา ๆ ทบทวนดุอาอ์ หรือเพียงพักหายใจให้เต็มปอด สิ่งเล็ก ๆ เหล่านี้ทำให้ช่วงเวลาว่างไม่กลายเป็นความวุ่นวาย",
+        "ถ้าการรอยืดเยื้อจนกระทบแผน ให้ปรับแผนอย่างใจเย็น มากกว่าจะใช้ความโกรธกับสิ่งที่ยังไม่เกิด"
+      ],
+      "bodyEN": [
+        "Waiting is unavoidable on this journey — for a queue, a bus, or a door to open. Frustration usually comes from the idea that waiting time does not count as part of the work.",
+        "Waiting with attention is not wasting time; it is accepting that some things are not ours to control.",
+        "While waiting you can repeat a quiet dhikr, review a du'a, or simply breathe fully. These small acts keep the empty time from turning into restlessness.",
+        "If waiting drags on and disrupts your plan, adjust the plan calmly rather than spending anger on what has not happened."
+      ],
+      "reflectionTH": [
+        "ช่วงรอทำให้คุณรู้สึกอย่างไร และความรู้สึกนั้นมาจากความคิดใด",
+        "คุณจะใช้เวลาว่างช่วงสั้น ๆ ให้สงบขึ้นได้อย่างไร"
+      ],
+      "reflectionEN": [
+        "How does waiting make you feel, and which thought is behind that feeling?",
+        "How could you make a short stretch of empty time calmer?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "การรออย่างมีสติหมายถึงอะไร",
+            "questionEN": "What does waiting with attention mean?",
+            "options": [
+              {
+                "textTH": "การปล่อยเวลาเสียไปโดยไม่ทำอะไร",
+                "textEN": "Letting time pass without doing anything.",
+                "explanationTH": "การรออย่างมีสติไม่ใช่การปล่อยเวลาเสียไป",
+                "explanationEN": "Waiting with attention is not wasting time."
+              },
+              {
+                "textTH": "การยอมรับว่าบางสิ่งไม่อยู่ในการควบคุม",
+                "textEN": "Accepting that some things are not yours to control.",
+                "explanationTH": "ถูกต้อง นี่คือแก่นของการรออย่างมีสติ",
+                "explanationEN": "Correct — that is the heart of it."
+              },
+              {
+                "textTH": "การบังคับให้ทุกวินาทีมีค่า",
+                "textEN": "Forcing every second to be productive.",
+                "explanationTH": "การฝืนให้ทุกวินาทีมีค่าอาจเพิ่มความกดดัน",
+                "explanationEN": "Forcing every second can add pressure."
+              }
+            ],
+            "correctIndex": 1
+          },
+          {
+            "questionTH": "ความหงุดหงิดระหว่างการรมักมาจากความคิดใด",
+            "questionEN": "Frustration while waiting usually comes from which thought?",
+            "options": [
+              {
+                "textTH": "เวลาที่รออยู่ไม่นับเป็นการงาน",
+                "textEN": "That waiting time does not count as part of the work.",
+                "explanationTH": "ถูกต้อง ความคิดนี้ทำให้ช่วงรอรู้สึกเสียเปล่า",
+                "explanationEN": "Correct — that thought makes waiting feel wasted."
+              },
+              {
+                "textTH": "การรอเป็นสิ่งที่หลีกเลี่ยงได้เสมอ",
+                "textEN": "That waiting is always avoidable.",
+                "explanationTH": "การรอเป็นส่วนที่หลีกเลี่ยงไม่ได้ของการเดินทาง",
+                "explanationEN": "Waiting is unavoidable on this journey."
+              },
+              {
+                "textTH": "คนอื่นทำให้เราต้องรอ",
+                "textEN": "That other people make us wait.",
+                "explanationTH": "การโทษผู้อื่นไม่ได้ช่วยให้ช่วงรอสงบขึ้น",
+                "explanationEN": "Blaming others does not make waiting calmer."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "ถ้าการรอยืดเยื้อจนกระทบแผน ควรทำอย่างไร",
+            "questionEN": "If waiting drags on and disrupts your plan, what should you do?",
+            "options": [
+              {
+                "textTH": "ใช้ความโกรธกับสิ่งที่ยังไม่เกิด",
+                "textEN": "Spend anger on what has not happened.",
+                "explanationTH": "ความโกรธไม่ช่วยแก้แผนที่กระทบ",
+                "explanationEN": "Anger does not fix a disrupted plan."
+              },
+              {
+                "textTH": "เลิกทำตามแผนทั้งหมด",
+                "textEN": "Abandon the plan entirely.",
+                "explanationTH": "การปรับแผนต่างจากการเลิกทั้งหมด",
+                "explanationEN": "Adjusting is different from abandoning."
+              },
+              {
+                "textTH": "ปรับแผนอย่างใจเย็น",
+                "textEN": "Adjust the plan calmly.",
+                "explanationTH": "ถูกต้อง การปรับอย่างใจเย็นช่วยได้มากกว่า",
+                "explanationEN": "Correct — a calm adjustment helps more."
+              }
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-waiting.svg"
+    },
+    {
+      "id": "lesson-anger-heat",
+      "titleTH": "ความโกรธในที่ที่คนแน่น",
+      "titleEN": "Anger in a crowded place",
+      "summaryTH": "ความโกรธเกิดขึ้นได้ แต่การจัดการกับมันคือการงานที่แท้จริง โดยเฉพาะในที่ที่คนเบียดเสียด",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "ในที่ที่คนแน่นและอากาศร้อน ความหงุดหงิดเกิดขึ้นได้ง่าย การถูกชนหรือถูกแซงคิวอาจทำให้โกรธทันที",
+        "มีหะดีษกล่าวว่า ผู้ที่แข็งแรงไม่ใช่ผู้ที่ชนะในการต่อสู้ แต่คือผู้ที่ควบคุมตัวเองได้เมื่อโกรธ ความแข็งแรงจึงวัดที่การยับยั้ง ไม่ใช่การเอาชนะ",
+        "เมื่อรู้ตัวว่าโกรธ ให้หยุดพูด ถอยออกมาสักก้าว หรือเปลี่ยนอิริยาบถ การเปลี่ยนท่าทางช่วยให้ร่างกายผ่อนลงได้",
+        "การขอโทษเมื่อทำเกินไปไม่ทำให้เสียศักดิ์ศรี แต่ช่วยให้ความสัมพันธ์ไม่เสียหายเพราะช่วงเวลาสั้น ๆ"
+      ],
+      "bodyEN": [
+        "In a dense crowd and hot air, irritation rises easily. Being bumped or cut in line can make anger flare at once.",
+        "A hadith says the strong one is not the one who wins a fight, but the one who controls himself when angry. Strength is measured by restraint, not by winning.",
+        "When you notice anger, stop talking, step back, or change posture. Changing your body helps the body settle.",
+        "Apologising when you overstep does not cost you dignity; it keeps a short moment from damaging a relationship."
+      ],
+      "reflectionTH": [
+        "อะไรทำให้คุณโกรธง่ายที่สุดในที่ที่คนเยอะ",
+        "คุณจะทำอะไรเป็นก้าวแรกเมื่อรู้ตัวว่าโกรธ"
+      ],
+      "reflectionEN": [
+        "What makes you angriest in a crowded place?",
+        "What will be your first step once you notice you are angry?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "ตามหะดีษ ความแข็งแรงที่แท้จริงคืออะไร",
+            "questionEN": "According to the hadith, what is true strength?",
+            "options": [
+              {
+                "textTH": "การชนะในการต่อสู้",
+                "textEN": "Winning a fight.",
+                "explanationTH": "หะดีษกล่าวตรงกันข้าม ผู้แข็งแรงคือผู้ควบคุมตัวเอง",
+                "explanationEN": "The hadith says the opposite: the strong one controls himself."
+              },
+              {
+                "textTH": "การควบคุมตัวเองเมื่อโกรธ",
+                "textEN": "Controlling yourself when angry.",
+                "explanationTH": "ถูกต้อง ความแข็งแรงวัดที่การยับยั้ง",
+                "explanationEN": "Correct — strength is measured by restraint."
+              },
+              {
+                "textTH": "การพูดให้ดังกว่าคนอื่น",
+                "textEN": "Speaking louder than others.",
+                "explanationTH": "ความดังไม่ใช่ความแข็งแรง",
+                "explanationEN": "Volume is not strength."
+              }
+            ],
+            "correctIndex": 1
+          },
+          {
+            "questionTH": "เมื่อรู้ตัวว่าโกรธ ข้อใดเป็นก้าวแรกที่ช่วยได้",
+            "questionEN": "When you notice anger, which first step helps?",
+            "options": [
+              {
+                "textTH": "พูดต่อไปจนกว่าอีกฝ่ายจะเข้าใจ",
+                "textEN": "Keep talking until the other person understands.",
+                "explanationTH": "การพูดต่ออาจทำให้สถานการณ์แย่ลง",
+                "explanationEN": "Talking on can make things worse."
+              },
+              {
+                "textTH": "เก็บความโกรธไว้แล้วค่อยระบายทีหลัง",
+                "textEN": "Store the anger and vent it later.",
+                "explanationTH": "การเก็บไว้ไม่ช่วยให้สงบลง",
+                "explanationEN": "Storing it does not settle it."
+              },
+              {
+                "textTH": "หยุดพูดและถอยออกมาสักก้าว",
+                "textEN": "Stop talking and step back.",
+                "explanationTH": "ถูกต้อง การหยุดและเปลี่ยนท่าทางช่วยให้ผ่อนลง",
+                "explanationEN": "Correct — stopping and changing posture help you settle."
+              }
+            ],
+            "correctIndex": 2
+          },
+          {
+            "questionTH": "การขอโทษเมื่อทำเกินไปส่งผลอย่างไร",
+            "questionEN": "What does apologising after overstepping do?",
+            "options": [
+              {
+                "textTH": "ช่วยให้ความสัมพันธ์ไม่เสียหาย",
+                "textEN": "It keeps a relationship from being damaged.",
+                "explanationTH": "ถูกต้อง การขอโทษไม่ทำให้เสียศักดิ์ศรี",
+                "explanationEN": "Correct — apologising costs no dignity."
+              },
+              {
+                "textTH": "ทำให้เสียศักดิ์ศรี",
+                "textEN": "It costs you dignity.",
+                "explanationTH": "การยอมรับผิดไม่ใช่การเสียศักดิ์ศรี",
+                "explanationEN": "Admitting fault is not losing dignity."
+              },
+              {
+                "textTH": "ไม่มีความหมายเพราะโกรธเป็นเรื่องปกติ",
+                "textEN": "It means nothing because anger is normal.",
+                "explanationTH": "ความโกรธเป็นเรื่องปกติ แต่การจัดการกับมันคือการงาน",
+                "explanationEN": "Anger is normal, but managing it is part of the work."
+              }
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-anger-heat.svg"
+    },
+    {
+      "id": "lesson-parents-dua",
+      "titleTH": "ดุอาอ์ที่พาพ่อแม่ไปด้วย",
+      "titleEN": "A du'a that carries your parents",
+      "summaryTH": "การระลึกถึงพ่อแม่ระหว่างการเดินทาง และวิธีทำความดีแทนท่านเมื่อท่านไม่ได้มาด้วย",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "หลายคนเดินทางมาคนเดียวเพราะพ่อแม่ไม่อาจมาได้ การระลึกถึงท่านจึงเป็นส่วนหนึ่งของการเดินทาง ไม่ใช่เรื่องที่ต้องเก็บไว้ทีหลัง",
+        "อัลกุรอานสอนให้ขอดุอาอ์เพื่อพ่อแม่ด้วยคำที่ว่า “โอ้พระผู้อภิบาลของฉัน ทรงโปรดเมตตาแก่ท่านทั้งสอง เช่นที่ท่านทั้งสองได้เลี้ยงดูฉันเมื่อครั้งเยาว์วัย”",
+        "การดุอาอ์ให้ท่าน การบริจาคแทนท่าน หรือการทำความดีอื่น ๆ เป็นการแบ่งผลบุญที่ทำได้ในระหว่างนี้",
+        "ถ้าท่านยังมีชีวิตอยู่ การโทรหาท่านสั้น ๆ เพื่อบอกว่าคุณปลอดภัยก็เป็นการทำความดีที่ง่ายและสำคัญ"
+      ],
+      "bodyEN": [
+        "Many travel alone because their parents could not come. Remembering them belongs to the journey, not to the list of things to do later.",
+        "The Qur'an teaches a du'a for parents: “My Lord, have mercy on them as they cared for me when I was small.”",
+        "Making du'a for them, giving charity on their behalf, and other good deeds are ways to share the reward while you are here.",
+        "If they are still alive, a short call to say you are safe is a simple and important good deed."
+      ],
+      "reflectionTH": [
+        "มีสิ่งใดที่คุณอยากบอกพ่อแม่เมื่อทำการงานนี้เสร็จ",
+        "คุณจะทำความดีใดแทนท่านได้บ้างในสัปดาห์นี้"
+      ],
+      "reflectionEN": [
+        "What do you want to tell your parents when this journey is done?",
+        "What good deed could you do on their behalf this week?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "อัลกุรอานสอนให้ขอดุอาอ์เพื่อใครด้วยถ้อยคำที่ว่า “ทรงโปรดเมตตาแก่ท่านทั้งสอง”",
+            "questionEN": "Whom does the Qur'an teach us to pray for with the words “have mercy on them”?",
+            "options": [
+              {
+                "textTH": "พ่อแม่",
+                "textEN": "Parents.",
+                "explanationTH": "ถูกต้อง นี่คือดุอาอ์เพื่อพ่อแม่",
+                "explanationEN": "Correct — this is the du'a for parents."
+              },
+              {
+                "textTH": "เพื่อนร่วมเดินทาง",
+                "textEN": "Travel companions.",
+                "explanationTH": "ถ้อยคำนี้กล่าวถึงพ่อแม่โดยตรง",
+                "explanationEN": "The words refer directly to parents."
+              },
+              {
+                "textTH": "ผู้ที่อยู่ในมัสยิด",
+                "textEN": "Those in the mosque.",
+                "explanationTH": "ถ้อยคำนี้ไม่ได้จำกัดเฉพาะผู้อยู่ในมัสยิด",
+                "explanationEN": "The words are not limited to people in the mosque."
+              }
+            ],
+            "correctIndex": 0
+          },
+          {
+            "questionTH": "การทำความดีแทนพ่อแม่ทำได้อย่างไร",
+            "questionEN": "How can you do good on behalf of your parents?",
+            "options": [
+              {
+                "textTH": "ทำได้เฉพาะหลังการงานเสร็จ",
+                "textEN": "Only after the rites are finished.",
+                "explanationTH": "ทำได้ในระหว่างนี้เช่นกัน",
+                "explanationEN": "It can be done during the journey too."
+              },
+              {
+                "textTH": "ทำได้ด้วยการดุอาอ์ การบริจาคแทนท่าน และความดีอื่น ๆ",
+                "textEN": "Through du'a, charity on their behalf, and other good deeds.",
+                "explanationTH": "ถูกต้อง นี่คือวิธีแบ่งผลบุญที่ทำได้",
+                "explanationEN": "Correct — these are ways to share the reward."
+              },
+              {
+                "textTH": "ทำไม่ได้ถ้าท่านไม่ได้มาด้วย",
+                "textEN": "Not possible if they did not come.",
+                "explanationTH": "การทำความดีแทนท่านทำได้แม้ท่านไม่ได้มา",
+                "explanationEN": "You can act on their behalf even if they are absent."
+              }
+            ],
+            "correctIndex": 1
+          },
+          {
+            "questionTH": "ถ้าพ่อแม่ยังมีชีวิตอยู่ ข้อใดเป็นการทำความดีที่ง่ายและสำคัญ",
+            "questionEN": "If your parents are alive, which act is simple and important?",
+            "options": [
+              {
+                "textTH": "รอให้กลับบ้านแล้วค่อยเล่า",
+                "textEN": "Wait until you are home to tell them.",
+                "explanationTH": "การบอกให้ท่านทราบว่าปลอดภัยช่วยให้ท่านสบายใจ",
+                "explanationEN": "Letting them know you are safe puts their mind at ease."
+              },
+              {
+                "textTH": "ไม่ต้องติดต่อเพื่อไม่ให้เป็นห่วง",
+                "textEN": "Stay out of contact so they do not worry.",
+                "explanationTH": "การขาดการติดต่อมักทำให้เป็นห่วงมากกว่า",
+                "explanationEN": "No contact usually causes more worry."
+              },
+              {
+                "textTH": "โทรสั้น ๆ เพื่อบอกว่าปลอดภัย",
+                "textEN": "Call briefly to say you are safe.",
+                "explanationTH": "ถูกต้อง เป็นการทำความดีที่ง่ายและสำคัญ",
+                "explanationEN": "Correct — a simple and important good deed."
+              }
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-parents-dua.svg"
+    },
+    {
+      "id": "lesson-phone-presence",
+      "titleTH": "มือถือในที่ศักดิ์สิทธิ์",
+      "titleEN": "A phone in a sacred place",
+      "summaryTH": "การใช้มือถือระหว่างการงานทำได้ แต่ควรใช้อย่างที่ไม่รบกวนผู้อื่นและไม่แย่งช่วงเวลาของตัวเอง",
+      "estimatedMinutes": 2,
+      "bodyTH": [
+        "มือถือกลายเป็นส่วนหนึ่งของการเดินทาง ใช้ติดต่อกับครอบครัว ถ่ายรูป และหาทาง แต่ในสถานที่ที่มีคนแออัดและมีการงานอยู่รอบตัว การใช้จึงต้องมีขอบเขต",
+        "การถ่ายรูปในเขตฏอวาฟหรือที่ที่ผู้คนกำลังละหมาดอาจกีดขวางหรือรบกวนผู้อื่น โดยทั่วไปควรถ่ายเฉพาะที่ที่ไม่ขวางทาง",
+        "ไม่ควรใช้เสียงหรือเปิดวิดีโอในที่ที่ผู้คนกำลังภาวนา ถ้าจำเป็นต้องคุยโทรศัพท์ ให้หาที่ห่างจากฝูงชนและพูดสั้น ๆ",
+        "การวางมือถือลงชั่วขณะหนึ่งไม่ใช่การปฏิเสธเทคโนโลยี แต่เป็นการคืนช่วงเวลาให้กับการงานตรงหน้า"
+      ],
+      "bodyEN": [
+        "A phone is part of the journey: you use it to reach family, take photos and find your way. But where crowds are dense and rites are happening all around, its use needs limits.",
+        "Photographing inside the tawaf area or where people are praying can block or disturb them. Generally, take photos only where they do not obstruct others.",
+        "Avoid sound and video where people are absorbed in prayer. If you must take a call, move away from the crowd and keep it brief.",
+        "Putting the phone down for a while is not a rejection of technology; it is returning the moment to the work in front of you."
+      ],
+      "reflectionTH": [
+        "มือถือช่วยหรือขัดขวางการมีอยู่กับช่วงเวลาของคุณ",
+        "ช่วงเวลาใดที่คุณจะวางมือถือลงได้ในวันนี้"
+      ],
+      "reflectionEN": [
+        "Does your phone help or hinder your presence in the moment?",
+        "When could you set the phone down today?"
+      ],
+      "quiz": {
+        "questions": [
+          {
+            "questionTH": "การใช้มือถือระหว่างการงานควรเป็นอย่างไร",
+            "questionEN": "How should you use a phone during the rites?",
+            "options": [
+              {
+                "textTH": "ใช้ได้อย่างอิสระทุกที่",
+                "textEN": "Freely, anywhere.",
+                "explanationTH": "การใช้อย่างอิสระอาจรบกวนผู้อื่น",
+                "explanationEN": "Using it freely can disturb others."
+              },
+              {
+                "textTH": "ใช้อย่างมีขอบเขตไม่รบกวนผู้อื่น",
+                "textEN": "With limits, without disturbing others.",
+                "explanationTH": "ถูกต้อง ขอบเขตช่วยให้อยู่ร่วมกันได้",
+                "explanationEN": "Correct — limits let people share the space."
+              },
+              {
+                "textTH": "ห้ามใช้เด็ดขาดตลอดการเดินทาง",
+                "textEN": "Never use it at all during the journey.",
+                "explanationTH": "ไม่มีข้อห้ามเด็ดขาดเช่นนั้น",
+                "explanationEN": "There is no absolute prohibition like that."
+              }
+            ],
+            "correctIndex": 1
+          },
+          {
+            "questionTH": "การถ่ายรูปในเขตฏอวาฟควรคำนึงถึงอะไร",
+            "questionEN": "What should you keep in mind when photographing in the tawaf area?",
+            "options": [
+              {
+                "textTH": "มุมที่สวยที่สุด",
+                "textEN": "The most beautiful angle.",
+                "explanationTH": "มุมสวยไม่สำคัญกว่าความปลอดภัยและทางเดินของผู้อื่น",
+                "explanationEN": "A good angle matters less than safety and others' path."
+              },
+              {
+                "textTH": "การไม่กีดขวางหรือรบกวนผู้อื่น",
+                "textEN": "Not blocking or disturbing others.",
+                "explanationTH": "ถูกต้อง ความปลอดภัยและทางเดินมาก่อน",
+                "explanationEN": "Correct — safety and the path come first."
+              },
+              {
+                "textTH": "จำนวนรูปให้มากที่สุด",
+                "textEN": "Taking as many photos as possible.",
+                "explanationTH": "ปริมาณรูปไม่ใช่เป้าหมาย",
+                "explanationEN": "The number of photos is not the goal."
+              }
+            ],
+            "correctIndex": 1
+          },
+          {
+            "questionTH": "ถ้าต้องคุยโทรศัพท์ในที่ที่มีผู้คนภาวนา ควรทำอย่างไร",
+            "questionEN": "If you must take a call where people are praying, what should you do?",
+            "options": [
+              {
+                "textTH": "พูดเสียงดังเพื่อให้ได้ยินชัด",
+                "textEN": "Speak loudly so you can hear clearly.",
+                "explanationTH": "เสียงดังรบกวนผู้ที่กำลังภาวนา",
+                "explanationEN": "A loud voice disturbs those praying."
+              },
+              {
+                "textTH": "เปิดวิดีโอคอลเพื่อให้เห็นหน้า",
+                "textEN": "Start a video call so you can see each other.",
+                "explanationTH": "วิดีโอคอลอาจรบกวนและละเมิดความเป็นส่วนตัว",
+                "explanationEN": "A video call can disturb others and invade privacy."
+              },
+              {
+                "textTH": "หาที่ห่างจากฝูงชนและพูดสั้น ๆ",
+                "textEN": "Move away from the crowd and keep it brief.",
+                "explanationTH": "ถูกต้อง ลดการรบกวนและรักษาบรรยากาศ",
+                "explanationEN": "Correct — it reduces disturbance and protects the atmosphere."
+              }
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "illustration": "/illustrations/lessons/lesson-phone-presence.svg"
     }
   ]
 }

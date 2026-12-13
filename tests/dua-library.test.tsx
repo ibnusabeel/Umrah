@@ -7,7 +7,6 @@ import { fireEvent, render, screen, waitFor, within } from "@testing-library/rea
 import { I18nProvider } from "@/components/system/I18nProvider";
 import { AudioProvider } from "@/components/audio/AudioProvider";
 import { AudioButton } from "@/components/content/AudioButton";
-import { AudioGapNote } from "@/components/content/AudioGapNote";
 import { DuaCard } from "@/components/dua/DuaCard";
 import { DuaLibrary } from "@/components/dua/DuaLibrary";
 import type { Dua } from "@/lib/schemas";
@@ -91,15 +90,14 @@ describe("S-6 Du'a library", () => {
     expect(screen.getByText("พบ 2 รายการ")).toBeInTheDocument();
   });
 
-  it("keeps Arabic visible and states the limitation once in AR UI (D-010, D-012)", async () => {
+  it("keeps Arabic visible without a screen-level audio notice", async () => {
     renderLibrary("ar");
     await screen.findAllByTestId("dua-card");
     const arabic = screen.getAllByTestId("arabic-text")[0];
     expect(arabic).toHaveAttribute("dir", "rtl");
     expect(arabic.textContent).toMatch(/[؀-ۿ]/);
-    // D-012: the per-card gap is gone; the screen-level C-31 notice is the single statement.
     expect(screen.queryByTestId("audio-gap")).toBeNull();
-    expect(screen.getByTestId("audio-limitation")).toHaveTextContent("لا يتضمّن هذا الإصدار تسجيلات صوتية");
+    expect(screen.queryByTestId("audio-limitation")).toBeNull();
     expect(screen.queryByRole("button", { name: "الصوت غير جاهز" })).toBeNull();
     expect(screen.queryByTestId("dua-quick-play")).toBeNull();
     expect(screen.getByRole("heading", { name: /زمزم/ })).toBeInTheDocument();
@@ -124,24 +122,12 @@ describe("C-30 audio gap binding (B-027, SPEC §C-5; D-012)", () => {
       </I18nProvider>,
     );
 
-  it("renders the gap only when audioRef is null", () => {
-    const { rerender } = withProvider(<AudioGapNote variant="record" audioRef={null} />);
-    expect(screen.getByTestId("audio-gap")).toBeInTheDocument();
-
-    rerender(
-      <I18nProvider lang="th" dir="ltr">
-        <AudioGapNote variant="record" audioRef="dua-fixture" />
-      </I18nProvider>,
-    );
-    expect(screen.queryByTestId("audio-gap")).toBeNull();
-  });
-
   it("does not mount the card gap at all, so the link name stays clean", () => {
     // B-027 kept the gap outside the link; D-012 removed it from the card entirely.
     withProvider(<DuaCard dua={FIXTURE} />);
     expect(screen.queryByTestId("audio-gap")).toBeNull();
     const link = screen.getByRole("link");
-    expect(link).not.toHaveTextContent("เวอร์ชันนี้ยังไม่มีเสียงอ่าน");
+    expect(screen.queryByTestId("audio-gap")).toBeNull();
   });
 
   it("omits the gap for a record with a clip; the v1.1 control renders for that clip", () => {
@@ -149,7 +135,7 @@ describe("C-30 audio gap binding (B-027, SPEC §C-5; D-012)", () => {
     withProvider(<DuaCard dua={withClip} />);
     expect(screen.queryByTestId("audio-gap")).toBeNull();
 
-    // v1.1 tripwire: the same non-null clip is what fills the slot with the C-9 control.
+    // Existing audio links only render for actual audio-capable controls.
     withProvider(<AudioButton src="/audio/dua-fixture.mp3" state="idle" onPlay={() => {}} onPause={() => {}} />);
     expect(screen.getByTestId("audio-button")).toBeInTheDocument();
     expect(screen.queryByTestId("audio-gap")).toBeNull();

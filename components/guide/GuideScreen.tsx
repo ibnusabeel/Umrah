@@ -8,7 +8,6 @@ import { useI18n } from "@/components/system/I18nProvider";
 import { AppBar } from "@/components/system/AppBar";
 import { ProgressBar } from "@/components/system/ProgressBar";
 import { ErrorState } from "@/components/system/ErrorState";
-import { LimitationNotice } from "@/components/content/LimitationNotice";
 import { StepCard } from "@/components/guide/StepCard";
 import { StepPager } from "@/components/guide/StepPager";
 import { useStepSwipe } from "@/components/guide/useStepSwipe";
@@ -156,9 +155,6 @@ export function GuideScreen({ stepParam }: GuideScreenProps) {
       <AppBar titleKey="guide.title" back backHref={routes.home} />
 
       <ProgressBar value={stepsDone.length} max={steps.length} label={t("guide.progress", { n: stepsDone.length })} />
-
-      {/* C-31: screen-level audio limitation, above the step content (D-010). */}
-      <LimitationNotice screen="guide" />
 
       <p role="status" aria-live="polite" className="sr-only">
         {announcement}

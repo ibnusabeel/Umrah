@@ -7,7 +7,6 @@ import { AppBar } from "@/components/system/AppBar";
 import { EmptyState } from "@/components/system/EmptyState";
 import { ErrorState } from "@/components/system/ErrorState";
 import { Skeleton } from "@/components/system/Skeleton";
-import { LimitationNotice } from "@/components/content/LimitationNotice";
 import { DuaCard } from "@/components/dua/DuaCard";
 import { DuaSearch } from "@/components/dua/DuaSearch";
 import { TermText } from "@/components/terms/TermText";
@@ -153,8 +152,6 @@ export function DuaLibrary() {
         <p className="text-bodysm text-brand-ink-soft">{t("scene.dua")}</p>
       </SceneBanner>
 
-      {/* C-31: screen-level audio limitation under the app bar (D-010). */}
-      <LimitationNotice screen="dua" />
 
       <DuaSearch value={input} onChange={setInput} onClear={clearSearch} />
 

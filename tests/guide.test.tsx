@@ -155,13 +155,9 @@ describe("S-3 GuideScreen (US-2 AC 1, 5–9)", () => {
     expect(screen.getByText("ทำแล้ว 0/8")).toBeInTheDocument();
   });
 
-  it("shows the C-31 limitation notice above the step content and no play control", () => {
+  it("does not add a screen-level audio limitation notice", () => {
     renderWithProviders(<GuideScreen stepParam="3" />);
-    const notice = screen.getByTestId("audio-limitation");
-    expect(notice).toHaveAttribute("data-screen", "guide");
-    expect(notice).toHaveTextContent("เวอร์ชันนี้ยังไม่มีเสียงอ่านที่บันทึกไว้");
-    expect(notice).not.toHaveAttribute("role");
-    expect(notice).not.toHaveAttribute("aria-live");
+    expect(screen.queryByTestId("audio-limitation")).toBeNull();
     expect(screen.queryByTestId("audio-button")).toBeNull();
     expect(screen.queryByLabelText(/ฟังเสียง/)).toBeNull();
   });

@@ -5,7 +5,7 @@ import { chromium } from "@playwright/test";
 const PORT = 4189;
 const BASE = "http://127.0.0.1:" + PORT;
 const OUT = "shots/v3";
-const IDS = ["lesson-ihram","lesson-tawaf","lesson-heart-before-feet","lesson-niyyah-witness","lesson-stop-not-end","lesson-clothes-of-simplicity","lesson-haram-gentleness","lesson-forgiveness-not-permission","lesson-return-dua-heart","lesson-crowd-silence","lesson-after-the-deeds","lesson-leave-a-mark"];
+const IDS = ["lesson-ihram","lesson-tawaf","lesson-heart-before-feet","lesson-niyyah-witness","lesson-stop-not-end","lesson-clothes-of-simplicity","lesson-haram-gentleness","lesson-forgiveness-not-permission","lesson-return-dua-heart","lesson-crowd-silence","lesson-after-the-deeds","lesson-leave-a-mark","lesson-first-sight","lesson-talbiyah","lesson-sai","lesson-zamzam","lesson-halal-provision","lesson-body-trust","lesson-waiting","lesson-anger-heat","lesson-parents-dua","lesson-phone-presence"];
 
 const waitForServer = async () => {
   for (let i = 0; i < 120; i += 1) {

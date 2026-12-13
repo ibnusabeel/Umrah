@@ -10,10 +10,9 @@ import { expectNoHorizontalScroll } from "./support/wave1";
  * These are executable Dev wave tests; QA's `us2-guide.spec.ts` / `us4-dua.spec.ts` placeholders
  * stay untouched for QA to replace with the full regression suite.
  *
- * Audio rows assert the D-010 no-audio v1 state: no play control, the C-31 screen notice on
- * Guide/Du'a and the C-30 permanent gap on every record. The transient unavailable/not-ready keys
- * must never render for the no-clip state (SPEC §C-5). The single-element/exclusive-playback
- * contract remains unit-tested in tests/audio.test.tsx for the v1.1 path.
+ * Audio assertions confirm no status notice, no play control, and no per-record gap. The transient
+ * unavailable/not-ready keys must never render for the no-clip state (SPEC §C-5). The
+ * single-element/exclusive-playback contract remains unit-tested in tests/audio.test.tsx for v1.1.
  */
 type StepRecord = { id: string; stepNo: number; titleTH: string };
 type DuaRecord = { id: string; titleTH: string };
@@ -27,7 +26,6 @@ const TH = {
   next: "ถัดไป",
   previous: "ก่อนหน้า",
   done: "ทำแล้ว",
-  limitation: "เวอร์ชันนี้ยังไม่มีเสียงอ่านที่บันทึกไว้",
   progress: (n: number) => `ทำแล้ว ${n}/8`,
   completeTitle: "อุมเราะห์ของคุณเสร็จสมบูรณ์ — อัลฮัมดุลลิลลาห์",
   results: (n: number) => `พบ ${n} รายการ`,
@@ -94,11 +92,11 @@ test.describe("US-2 Step guide", () => {
       // v2: the transliteration is gone; the Thai meaning is always rendered under the Arabic.
       await expect(card.getByTestId("meaning-block").first()).toBeVisible();
       await expect(card.getByText("ถอดเสียง")).toHaveCount(0);
-      // D-012: no per-record audio surface on the step card; the notice below is the one statement.
+      // D-012: no per-record audio surface on the step card.
       await expect(card.getByTestId("audio-gap")).toHaveCount(0);
       await expect(card.getByTestId("audio-button")).toHaveCount(0);
       await expect(card.getByTestId("dua-quick-play")).toHaveCount(0);
-      await expect(page.getByTestId("audio-limitation")).toContainText(TH.limitation);
+      await expect(page.getByTestId("audio-limitation")).toHaveCount(0);
 
       if (stepNo === 5) {
         await expect(card.getByTestId("step-badge")).toContainText("บังคับ");
@@ -228,11 +226,9 @@ test.describe("US-4 Du'a library and detail", () => {
     await expect(firstGroup.getByRole("heading", { level: 2 })).toContainText(/ฏอวาฟ \(\d+\)/);
   });
 
-  test("US4-D010 — the library shows the C-31 notice once and no per-card gap; no play control", async ({ page }) => {
+  test("US4-D010 — the library omits audio status copy and controls", async ({ page }) => {
     await gotoDuaLibrary(page);
-    await expect(page.getByTestId("audio-limitation")).toContainText(TH.limitation);
-    await expect(page.getByTestId("audio-limitation")).toHaveCount(1);
-    await expect(page.getByTestId("audio-limitation")).not.toHaveAttribute("role", /alert/);
+    await expect(page.getByTestId("audio-limitation")).toHaveCount(0);
     await expect(page.getByTestId("audio-gap")).toHaveCount(0);
     await expect(page.getByTestId("dua-quick-play")).toHaveCount(0);
     await expect(page.getByTestId("audio-button")).toHaveCount(0);

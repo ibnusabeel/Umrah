@@ -121,8 +121,6 @@ export const ar: Record<TranslateKey, string> = {
   "guide.audio.pause": "إيقاف مؤقت",
   "guide.audio.loading": "جارٍ تحميل الصوت…",
   "guide.audio.unavailable": "الصوت غير متاح الآن. اقرأ النص العربي أعلاه.",
-  "guide.audio.limitation":
-    "لا يتضمّن هذا الإصدار تسجيلات صوتية. النص العربي والمعنى التايلاندي مكتملة.",
   "guide.dua.openFull": "اقرأ الدعاء كاملًا",
   "guide.dua.backToStep": "عودة إلى الخطوة {n}",
   "guide.empty.recite": "نص الدعاء غير جاهز بعد. استخدم \"اقرأ الدعاء كاملًا\" في مكتبة الأدعية.",
@@ -173,8 +171,6 @@ export const ar: Record<TranslateKey, string> = {
   "dua.source": "المصدر: {source}",
   "dua.audio.unavailable": "الصوت غير متاح. اقرأ النص العربي.",
   "dua.audio.notReady": "الصوت غير جاهز",
-  "dua.audio.limitation":
-    "لا يتضمّن هذا الإصدار تسجيلات صوتية. النص العربي والمعنى التايلاندي مكتملة.",
   "dua.fromPlace.marwa": "دعاء أثناء السعي",
   "dua.bookmark.add": "حفظ",
   "dua.bookmark.saved": "محفوظ",
@@ -343,7 +339,6 @@ export const ar: Record<TranslateKey, string> = {
   "conditions.sectionB": "محظورات الإحرام التسعة",
   "conditions.general": "عادةً…",
   "conditions.ifBroken": "إن حصل خطأ، راجع سؤال وجواب",
-  "conditions.disclaimerAnchor": "اقرأ الإرشاد العام",
   "conditions.error": "تعذّر فتح الشروط. حاول مرة أخرى.",
 
   "sys.offline.notice": "أنت دون إنترنت — كل شيء يعمل كالمعتاد",
@@ -393,11 +388,6 @@ export const ar: Record<TranslateKey, string> = {
   "sys.storage.retry": "جرّب الحفظ مجددًا",
   "sys.audio.unavailable": "الصوت غير متاح. يمكنك قراءة النص.",
 
-  "disclaimer.short": "إرشاد عام — ليس حكمًا شخصيًا",
-  "disclaimer.title": "إرشاد عام",
-  "disclaimer.full":
-    "هذا إرشاد عام مبني على الفتاوى المتواترة، وليس حكمًا على حالة شخصية. يُرجى استشارة عالم عند وجود حالة خاصة.",
-
   "settings.title": "المزيد",
   "settings.section.lang": "اللغة",
   "settings.section.theme": "المظهر",
@@ -419,11 +409,12 @@ export const ar: Record<TranslateKey, string> = {
   "install.popup.ios.note": "إذا لم يظهر الخيار، افتح هذه الصفحة في Safari أولاً.",
   "install.popup.later": "لاحقاً",
   "install.popup.close": "إغلاق",
-  "settings.section.legal": "إرشاد ومعلومات",
+  "settings.section.legal": "حول",
   "settings.section.content": "المحتوى",
   "settings.janazah": "كيفية صلاة الجنازة",
   "settings.janazah.body": "أربع تكبيرات مع رسوم توضيحية والألفاظ المستعملة في الإعلانات",
-  "settings.disclaimer": "الإرشاد العام",
+  "settings.adhkar": "أذكار الصباح والمساء",
+  "settings.adhkar.body": "أذكار يومية مع النقل الصوتي التايلاندي والمعنى وعدد التكرار",
   "settings.about": "حول",
   "settings.about.body": "كل شيء يبقى على جهازك. لا يُرسل شيء لأي مكان.",
   "settings.version": "الإصدار {v}",
@@ -436,6 +427,32 @@ export const ar: Record<TranslateKey, string> = {
   "sys.error.body": "أعد تحميل الصفحة. إن استمر، فارجع إلى الرئيسية.",
   "sys.error.home": "الرئيسية",
 
+
+  // §Adhkar (S-30) — the daily morning/evening checklist.
+  "home.card.adhkar": "أذكار الصباح والمساء",
+  "home.card.adhkar.sub": "١٤ ذكرًا يوميًا مع النقل الصوتي بالتايلاندية والمعنى",
+  "adhkar.title": "أذكار الصباح والمساء",
+  "adhkar.period.morning": "الصباح",
+  "adhkar.period.evening": "المساء",
+  "adhkar.period.switchAria": "اختيار وقت الأذكار",
+  "adhkar.period.morning.window": "بعد الفجر — قبل شروق الشمس",
+  "adhkar.period.evening.window": "بعد العصر — قبل المغرب",
+  "adhkar.count": "{n} ذكرًا",
+  "adhkar.repeat": "تُقال {n} مرات",
+  "adhkar.read": "تمّت القراءة",
+  "adhkar.mark": "تعليم كمقروء",
+  "adhkar.read.aria": "ضع علامة قراءة {title}",
+  "adhkar.unread.aria": "إزالة علامة قراءة {title}",
+  "adhkar.progress": "تمّت قراءة {done}/{total}",
+  "adhkar.progress.aria": "تمّت قراءة {done} من {total}",
+  "adhkar.reset": "مسح العلامات",
+  "adhkar.reset.aria": "مسح كل علامات القراءة لـ{period}",
+  "adhkar.transliteration": "النقل الصوتي",
+  "adhkar.transliteration.note": "النقل التايلاندي يساعد على النطق وليس هو النص — النص العربي هو المتعبَّد به.",
+  "adhkar.meaning": "المعنى",
+  "adhkar.source": "المصدر: {source}",
+  "adhkar.audio.note": "لا يتوفر تسجيل صوتي مرخّص في التطبيق بعد — استخدم النقل الصوتي التايلاندي أعلاه، أو استمع إلى معلّم موثوق.",
+
   // §Scene bands (v3 Noor)
   "scene.dua": "أدعيةٌ مع الترجمة، متاحة دون اتصال.",
   "scene.qa": "أجوبةٌ موجزة مع دليلها من قاعدة المعرفة.",
@@ -443,5 +460,6 @@ export const ar: Record<TranslateKey, string> = {
   "scene.places": "معالمُ في مكة والمدينة مع ما يُفعل فيها.",
   "scene.settings": "اللغة والعرض وما يُحفظ على هذا الجهاز.",
   "scene.janazah": "صلاة الجنازة خطوةً بخطوة مع أدعيتها.",
+  "scene.adhkar": "أذكار الصباح والمساء مع النقل الصوتي التايلاندي والمعنى",
   "scene.rules": "أحكام الطواف وما قبله من محظورات.",
 };

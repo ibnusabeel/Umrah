@@ -120,8 +120,6 @@ export const en: Record<TranslateKey, string> = {
   "guide.audio.pause": "Pause audio",
   "guide.audio.loading": "Loading audio…",
   "guide.audio.unavailable": "Audio isn't available right now. Read the Arabic text above.",
-  "guide.audio.limitation":
-    "This version does not include recorded recitation — the Arabic text and Thai meaning are complete.",
   "guide.dua.openFull": "Read full du'a",
   "guide.dua.backToStep": "Back to step {n}",
   "guide.empty.recite": "Recitation text isn't ready yet. Use \"Read full\" in the du'a library.",
@@ -172,8 +170,6 @@ export const en: Record<TranslateKey, string> = {
   "dua.source": "Source: {source}",
   "dua.audio.unavailable": "Audio unavailable. Read the Arabic text instead.",
   "dua.audio.notReady": "Audio not ready",
-  "dua.audio.limitation":
-    "This version does not include recorded recitation — the Arabic text and Thai meaning are complete.",
   "dua.fromPlace.marwa": "Du'a during sa'i",
   "dua.bookmark.add": "Save",
   "dua.bookmark.saved": "Saved",
@@ -342,7 +338,6 @@ export const en: Record<TranslateKey, string> = {
   "conditions.sectionB": "The 9 ihram prohibitions",
   "conditions.general": "Generally speaking…",
   "conditions.ifBroken": "If this happened, see Q&A ›",
-  "conditions.disclaimerAnchor": "Read the general guidance ›",
   "conditions.error": "Couldn't open conditions. Try again.",
 
   "sys.offline.notice": "You're offline — everything still works",
@@ -392,11 +387,6 @@ export const en: Record<TranslateKey, string> = {
   "sys.storage.retry": "Try saving again",
   "sys.audio.unavailable": "Audio isn't available. You can still read the text.",
 
-  "disclaimer.short": "General guidance — not a personal ruling",
-  "disclaimer.title": "General guidance",
-  "disclaimer.full":
-    "This is general guidance based on widely accepted fatwa guidance, not a personal ruling. Please consult a knowledgeable scholar for your specific case.",
-
   "settings.title": "More",
   "settings.section.lang": "Language",
   "settings.section.theme": "Theme",
@@ -418,11 +408,12 @@ export const en: Record<TranslateKey, string> = {
   "install.popup.ios.note": "If you do not see this option, open this page in Safari first.",
   "install.popup.later": "Maybe later",
   "install.popup.close": "Close",
-  "settings.section.legal": "Guidance & about",
+  "settings.section.legal": "About",
   "settings.section.content": "Content",
   "settings.janazah": "How to pray janazah",
   "settings.janazah.body": "Four takbirs, diagrams, and the words used in mosque announcements",
-  "settings.disclaimer": "General guidance",
+  "settings.adhkar": "Morning & evening adhkar",
+  "settings.adhkar.body": "Daily remembrances with a Thai reading aid, meaning and counts",
   "settings.about": "About",
   "settings.about.body": "Everything stays on your device. Nothing is sent anywhere.",
   "settings.version": "Version {v}",
@@ -435,6 +426,32 @@ export const en: Record<TranslateKey, string> = {
   "sys.error.body": "Reload this page. If it persists, go to Home.",
   "sys.error.home": "Go home",
 
+
+  // §Adhkar (S-30) — the daily morning/evening checklist.
+  "home.card.adhkar": "Morning & evening adhkar",
+  "home.card.adhkar.sub": "14 daily remembrances with a Thai reading aid and meaning",
+  "adhkar.title": "Morning & evening adhkar",
+  "adhkar.period.morning": "Morning",
+  "adhkar.period.evening": "Evening",
+  "adhkar.period.switchAria": "Choose a time of day",
+  "adhkar.period.morning.window": "After Fajr — before sunrise",
+  "adhkar.period.evening.window": "After Asr — before Maghrib",
+  "adhkar.count": "{n} readings",
+  "adhkar.repeat": "Recite {n} times",
+  "adhkar.read": "Read",
+  "adhkar.mark": "Mark read",
+  "adhkar.read.aria": "Mark {title} as read",
+  "adhkar.unread.aria": "Unmark {title}",
+  "adhkar.progress": "Read {done}/{total}",
+  "adhkar.progress.aria": "Read {done} of {total}",
+  "adhkar.reset": "Clear marks",
+  "adhkar.reset.aria": "Clear every read mark for {period}",
+  "adhkar.transliteration": "Thai reading aid",
+  "adhkar.transliteration.note": "The Thai line is a pronunciation aid, not the text itself — the reward is in the Arabic.",
+  "adhkar.meaning": "Meaning",
+  "adhkar.source": "Source: {source}",
+  "adhkar.audio.note": "No licensed recording is available in this app yet — use the Thai reading aid above, or listen to a trusted teacher.",
+
   // §Scene bands (v3 Noor) — one line per secondary screen, never a second title.
   "scene.dua": "Du'as with a Thai reading aid and translation — available offline.",
   "scene.qa": "Short answers, each with its evidence from the knowledge deck.",
@@ -442,5 +459,6 @@ export const en: Record<TranslateKey, string> = {
   "scene.places": "Key places in Makkah and Madinah, with what to do there.",
   "scene.settings": "Language, display and what this device keeps stored.",
   "scene.janazah": "The janazah prayer step by step, with the du'as it uses.",
+  "scene.adhkar": "Morning and evening dhikr with a Thai reading aid and meaning",
   "scene.rules": "The rules and prohibitions before tawaf.",
 };

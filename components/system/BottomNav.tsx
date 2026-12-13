@@ -123,7 +123,6 @@ export function NavRail() {
           );
         })}
       </ul>
-      <p className="mt-auto px-3 text-caption leading-relaxed text-brand-ink-muted">{t("disclaimer.short")}</p>
     </nav>
   );
 }

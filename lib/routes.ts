@@ -31,6 +31,8 @@ export const routes = {
   place: (id: string) => withSlash(`/places/${encodeURIComponent(id)}`),
   rules: "/rules/",
   janazah: "/janazah/",
+  /** Morning/evening adhkar — a daily practice, not a journey step. */
+  adhkar: "/adhkar/",
   dua: "/dua/",
   /** Read-only OCR transcription of the printed Du'a Mustajab book (S-6 companion). */
   mustajab: "/dua/mustajab/",

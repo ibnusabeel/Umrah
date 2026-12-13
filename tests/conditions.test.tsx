@@ -1,7 +1,7 @@
 /**
  * T-034 conditions S-14 (SPEC US-8 AC 1–5 + edge cases; DESIGN S-14).
- * Section A, exactly nine Section B cards, single-open expansion, the in-line disclaimer block,
- * the Q&A deep link and the 1/2-column RTL-safe grid.
+ * Section A, exactly nine Section B cards, single-open expansion, the Q&A deep link and the
+ * 1/2-column RTL-safe grid.
  */
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { fireEvent, render, screen, within } from "@testing-library/react";
@@ -51,14 +51,10 @@ describe("S-14 conditions & prohibitions", () => {
     expect(screen.getAllByTestId("prohibition-card")).toHaveLength(9);
   });
 
-  it("shows the C-3 disclaimer in-line at Section B with a link to S-15", async () => {
+  it("does not render the removed disclaimer block in Section B", async () => {
     renderRules();
-    const block = await screen.findByTestId("disclaimer-block");
-    expect(block).toHaveTextContent("คำแนะนำทั่วไป — ไม่ใช่วินิจฉัยเฉพาะบุคคล");
-    expect(within(block).getByRole("link", { name: "ดูคำแนะนำทั่วไป ›" })).toHaveAttribute(
-      "href",
-      "/more/about/disclaimer/",
-    );
+    await screen.findByText("ข้อห้าม 9 ประการของอิห์รอม");
+    expect(screen.queryByTestId("disclaimer-block")).toBeNull();
   });
 
   it("expands one card at a time and shows general + if-broken guidance", async () => {
@@ -102,11 +98,11 @@ describe("S-14 conditions & prohibitions", () => {
     expect(title).toHaveClass("break-words");
   });
 
-  it("renders Arabic headings and disclaimer in AR UI without arrow glyphs", async () => {
+  it("renders Arabic headings without extra disclaimer wording", async () => {
     renderRules("ar");
     await screen.findByText("محظورات الإحرام التسعة");
     expect(screen.getByText("ما يُشترط قبل الطواف")).toBeInTheDocument();
-    expect(screen.getByTestId("disclaimer-block")).toHaveTextContent("إرشاد عام — ليس حكمًا شخصيًا");
+    expect(document.body.textContent).not.toContain("إرشاد عام — ليس حكمًا شخصيًا");
     expect(document.body.textContent).not.toContain("›");
   });
 });

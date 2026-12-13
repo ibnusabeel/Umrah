@@ -7,7 +7,6 @@ import { AppBar } from "@/components/system/AppBar";
 import { EmptyState } from "@/components/system/EmptyState";
 import { ErrorState } from "@/components/system/ErrorState";
 import { Skeleton } from "@/components/system/Skeleton";
-import { DisclaimerChip } from "@/components/system/DisclaimerChip";
 import { CategoryChips, QA_CATEGORY_LABEL, type CategoryFilter } from "@/components/qa/CategoryChips";
 import { QaSearch } from "@/components/qa/QaSearch";
 import { TermText } from "@/components/terms/TermText";
@@ -137,8 +136,6 @@ function QaScreen({ catParam, qParam }: { catParam: string | null; qParam: strin
       <SceneBanner preset="star" arabic="سُؤَال">
         <p className="text-bodysm text-brand-ink-soft">{t("scene.qa")}</p>
       </SceneBanner>
-
-      <DisclaimerChip />
 
       <QaSearch value={input} onChange={setInput} onClear={() => setInput("")} />
       <CategoryChips categories={qa.categories} value={category} onChange={changeCategory} />

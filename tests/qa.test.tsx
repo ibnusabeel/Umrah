@@ -140,12 +140,10 @@ describe("S-7 Q&A", () => {
     expect(second).toHaveAttribute("aria-expanded", "false");
   });
 
-  it("shows the disclaimer chip one tap from S-15", async () => {
+  it("does not render the removed disclaimer chip", async () => {
     renderQa();
     await screen.findByTestId("qa-accordion");
-    const chip = screen.getByTestId("disclaimer-chip");
-    expect(chip).toHaveAttribute("href", "/more/about/disclaimer/");
-    expect(chip).toHaveTextContent("คำแนะนำทั่วไป — ไม่ใช่วินิจฉัยเฉพาะบุคคล");
+    expect(screen.queryByTestId("disclaimer-chip")).toBeNull();
   });
 
   it("follows an answer's compensation link by switching category and opening the target", async () => {
@@ -191,6 +189,6 @@ describe("S-7 Q&A", () => {
     await screen.findByTestId("qa-accordion");
     expect(screen.getByRole("button", { name: "أسئلة النساء" })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "الفدية والتعويض" })).toBeInTheDocument();
-    expect(screen.getByTestId("disclaimer-chip")).toHaveTextContent("إرشاد عام — ليس حكمًا شخصيًا");
+    expect(document.body.textContent).not.toContain("إرشاد عام — ليس حكمًا شخصيًا");
   });
 });
