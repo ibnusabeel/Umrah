@@ -267,11 +267,13 @@
     "/learn/lesson-phone-presence/result/",
     "/more/",
     "/settings/",
+    "/notes/",
     "/more/offline/",
     "/more/offline/prepare/",
     "/more/offline-firstrun/",
     "/more/about/disclaimer/",
     "/janazah/",
+    "/adhkar/",
     "/dua/mustajab/",
     "/offline/"
   ],
@@ -284,7 +286,8 @@
     "/data/conditions.json",
     "/data/terms.json",
     "/data/audio-manifest.json",
-    "/data/janazah.json"
+    "/data/janazah.json",
+    "/data/adhkar.json"
   ],
   "extra": [
     "/manifest.webmanifest"
@@ -292,7 +295,11 @@
   "public": [
     {
       "url": "/audio/CREDITS.md",
-      "revision": "fc01234e5de53192795d8d841c7439a8"
+      "revision": "da8b04fcbb9ee464e62da9fece0ed3cc"
+    },
+    {
+      "url": "/data/adhkar.json",
+      "revision": "cb2f3e196e3d33432c3f8ff557106ad7"
     },
     {
       "url": "/data/audio-manifest.json",
@@ -304,7 +311,7 @@
     },
     {
       "url": "/data/duas.json",
-      "revision": "5412ffe5bc6fa981796883bf14fbab77"
+      "revision": "bde48b9ee0bb64f45c6199509f27619a"
     },
     {
       "url": "/data/janazah.json",
@@ -312,7 +319,7 @@
     },
     {
       "url": "/data/lessons.json",
-      "revision": "af045084fb289fbc20de35cb913dbe6a"
+      "revision": "115477616ea827d2cc4eab9d14b82ca4"
     },
     {
       "url": "/data/places.json",

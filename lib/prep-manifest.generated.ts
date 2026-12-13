@@ -572,6 +572,7 @@ export const SW_ROUTE_PATHS: readonly string[] = [
   "/learn/lesson-phone-presence/result/",
   "/more/",
   "/settings/",
+  "/notes/",
   "/more/offline/",
   "/more/offline/prepare/",
   "/more/offline-firstrun/",

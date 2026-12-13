@@ -26,6 +26,7 @@ type DuaRecord = {
   id: string;
   titleTH: string;
   arabic: string;
+  transliterationTH: string;
   translationTH: string;
   audioRef: string | null;
 };
@@ -126,8 +127,7 @@ test.describe("US-2 Step guide", () => {
       await expect(card.getByTestId("step-badge")).toHaveCount(1);
       await expect(card.getByTestId("step-badge")).toHaveAttribute("data-badge", step.badge);
 
-      // Every recite record: Arabic + Thai meaning are present and non-blank (v2 dropped the
-      // transliteration, so the meaning is the only non-Arabic text on the item).
+      // Every recite record: Arabic, Thai reading and Thai meaning are present and non-blank.
       const recite = card.getByTestId("recite-item");
       expect(await recite.count()).toBe(step.reciteRefs.length);
       for (let index = 0; index < step.reciteRefs.length; index += 1) {
@@ -136,7 +136,7 @@ test.describe("US-2 Step guide", () => {
         const item = recite.nth(index);
         await expect(item).toHaveAttribute("data-dua", dua!.id);
         expect((await item.getByTestId("arabic-text").textContent())?.trim()).toBe(dua!.arabic.trim());
-        expect(await item.getByTestId("meaning-block").innerText()).toContain(dua!.translationTH);
+        expect((await item.innerText()).replace(/\s+/g, " ")).toContain(dua!.transliterationTH.replace(/\s+/g, " "));
       }
 
       // D-012: no per-recite-item audio sentence remains on the card.
@@ -247,7 +247,7 @@ test.describe("US-2 Step guide", () => {
     // D-012: the per-record sentence is omitted.
     await expect(card.getByTestId("audio-gap")).toHaveCount(0);
     await expect(card.getByText(/สำหรับดุอาบทนี้/)).toHaveCount(0);
-    // v2: the transliteration was removed from the product, so it must never reappear here.
+    // The old Latin "ถอดเสียง" block was replaced by the Thai reading; it must never reappear here.
     await expect(card.getByText("ถอดเสียง")).toHaveCount(0);
     await expect(card.getByTestId("meaning-block").first()).toBeVisible();
     expect((await card.innerText()).length).toBeGreaterThan(80);

@@ -57,13 +57,14 @@ afterEach(() => {
 });
 
 describe("C-7 StepCard (US-2 AC 2–4)", () => {
-  it("renders title, summary, Arabic + Thai meaning (no transliteration), one badge and the done toggle", () => {
+  it("renders title, summary, Arabic + Thai reading + Thai meaning, one badge and the done toggle", () => {
     renderCard(3);
     expect(screen.getByRole("heading", { name: "ตัลบิยะห์" })).toBeInTheDocument();
     expect(screen.getAllByTestId("recite-item")).toHaveLength(1);
     expect(screen.getAllByTestId("arabic-text")[0].textContent).toMatch(/[؀-ۿ]/);
-    // v2: the transliteration is removed from the recite block; the meaning stays.
-    expect(screen.queryByText("ถอดเสียง")).toBeNull();
+    // The Thai reading sits under the Arabic as a pronunciation aid; the meaning stays.
+    expect(screen.getByText("คำอ่าน")).toBeInTheDocument();
+    expect(screen.getByText(/^ลับไบกั้ลลาฮุมมะ ลับไบก/)).toBeInTheDocument();
     expect(screen.getByText("ความหมาย")).toBeInTheDocument();
     expect(screen.getAllByTestId("step-badge")).toHaveLength(1);
     expect(screen.getByTestId("step-badge")).toHaveTextContent("สุนัต");

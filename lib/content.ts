@@ -122,6 +122,12 @@ export const adhkarTranslation = (a: AdhkarItem, lang: ContentLang) => pick(a, "
 /** Invariant Thai phonetic reading of the Arabic — never localised, never swapped for a translation. */
 export const adhkarTransliteration = (a: AdhkarItem): string => a.transliterationTH;
 
+/**
+ * Invariant Thai phonetic reading of a du'a's Arabic — a pronunciation aid only, never localised and
+ * never swapped for the translation. Empty string when the record has no reading.
+ */
+export const duaTransliteration = (d: Dua): string => d.transliterationTH ?? "";
+
 /** UI language (`th|en|ar`) → content language (`TH|EN|AR`). */
 export const toContentLang = (lang: "th" | "en" | "ar"): ContentLang => lang.toUpperCase() as ContentLang;
 

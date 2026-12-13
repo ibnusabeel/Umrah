@@ -89,9 +89,9 @@ test.describe("US-2 Step guide", () => {
       await expect(card.getByTestId("step-done")).toHaveAttribute("aria-pressed", "false");
       expect(await card.getByTestId("arabic-text").count()).toBeGreaterThanOrEqual(1);
       expect(await card.getByTestId("arabic-text").first().textContent()).toMatch(/[؀-ۿ]/);
-      // v2: the transliteration is gone; the Thai meaning is always rendered under the Arabic.
+      // The Thai reading sits under the Arabic as a pronunciation aid; the meaning follows.
       await expect(card.getByTestId("meaning-block").first()).toBeVisible();
-      await expect(card.getByText("ถอดเสียง")).toHaveCount(0);
+      await expect(card.getByText("คำอ่าน").first()).toBeVisible();
       // D-012: no per-record audio surface on the step card.
       await expect(card.getByTestId("audio-gap")).toHaveCount(0);
       await expect(card.getByTestId("audio-button")).toHaveCount(0);
@@ -160,7 +160,7 @@ test.describe("US-2 Step guide", () => {
     await expect(card.getByTestId("audio-gap")).toHaveCount(0);
     await expect(card.getByTestId("audio-button")).toHaveCount(0);
     await expect(card.getByTestId("dua-quick-play")).toHaveCount(0);
-    // v2: no transliteration on the card at all.
+    // The reading line is the Thai pronunciation aid; the old Latin "ถอดเสียง" block must not return.
     await expect(card.getByText("ถอดเสียง")).toHaveCount(0);
     // The transient keys must not render for the no-clip state (SPEC §C-5).
     await expect(page.getByText(/เสียงยังใช้ไม่ได้/)).toHaveCount(0);
@@ -236,7 +236,7 @@ test.describe("US-4 Du'a library and detail", () => {
     await expect(page.getByText("เสียงยังไม่พร้อม")).toHaveCount(0);
   });
 
-  test("US4-AC2/AC8/E2 — every du'a detail has Arabic and a Thai meaning, no transliteration, no audio copy", async ({
+  test("US4-AC2/AC8/E2 — every du'a detail has Arabic, a Thai reading and a Thai meaning, no audio copy", async ({
     page,
   }) => {
     // Walks every record's detail page (28 after T-037), which exceeds the 60s default budget.
@@ -248,8 +248,10 @@ test.describe("US-4 Du'a library and detail", () => {
       await expect(arabic).toHaveAttribute("lang", "ar");
       expect(await arabic.textContent()).toMatch(/[؀-ۿ]/);
 
-      // v2: the transliteration block is gone and the meaning is always on screen (no toggle).
-      await expect(page.getByTestId("dua-transliteration")).toHaveCount(0);
+      // The Thai reading is always on screen under the Arabic (no toggle); the meaning follows.
+      const reading = page.getByTestId("dua-transliteration");
+      await expect(reading).toBeVisible();
+      expect((await reading.innerText()).trim().length).toBeGreaterThan(3);
       const meaning = page.getByTestId("dua-meaning");
       await expect(meaning).toBeVisible();
       expect((await meaning.innerText()).trim().length).toBeGreaterThan(10);

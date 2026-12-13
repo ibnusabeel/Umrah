@@ -7,7 +7,7 @@ import { useI18n } from "@/components/system/I18nProvider";
 import { ArabicText } from "@/components/dua/ArabicText";
 import { DuaBookmarkButton } from "@/components/dua/DuaBookmarkButton";
 import { SITUATION_LABEL } from "@/components/dua/SituationChips";
-import { duaTitle, duaTranslation, pendingLangNameKey, toContentLang } from "@/lib/content";
+import { duaTitle, duaTranslation, duaTransliteration, pendingLangNameKey, toContentLang } from "@/lib/content";
 import { highlightSegments, normalizeQuery } from "@/lib/search";
 import type { Dua } from "@/lib/schemas";
 import { routes } from "@/lib/routes";
@@ -42,6 +42,7 @@ export function DuaCard({ dua, query = "", className }: DuaCardProps) {
   const contentLang = toContentLang(lang);
   const title = duaTitle(dua, contentLang);
   const translation = duaTranslation(dua, contentLang);
+  const transliteration = duaTransliteration(dua);
   const pendingKey = pendingLangNameKey(contentLang);
   const [expanded, setExpanded] = useState(false);
 
@@ -75,6 +76,11 @@ export function DuaCard({ dua, query = "", className }: DuaCardProps) {
         </p>
         <div className="mt-3 rounded-sm border border-primary/10 bg-[linear-gradient(120deg,var(--c-primary-soft)_0%,var(--c-surface-tint)_72%,transparent_100%)] px-4 py-3">
           <ArabicText className={expanded ? "overflow-hidden" : "line-clamp-2 overflow-hidden"}>{dua.arabic}</ArabicText>
+          {transliteration ? (
+            <p lang="th" className="mt-2 border-t border-line/60 pt-2 text-bodysm text-text-soft text-pretty">
+              {transliteration}
+            </p>
+          ) : null}
         </div>
         {title.pending && pendingKey ? (
           <p className="mt-2 text-caption text-text-muted">{t("sys.content.pending", { lang: t(pendingKey) })}</p>

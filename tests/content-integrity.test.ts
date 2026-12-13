@@ -61,6 +61,13 @@ describe("content integrity (SPEC NFR-7)", () => {
     for (const id of TERM_ID) expect(termIds.has(id), id).toBe(true);
   });
 
+  it("gives every du'a a Thai reading for its Arabic (the reading aid is never blank)", () => {
+    for (const dua of duas) {
+      expect(dua.transliterationTH?.trim(), dua.id).toBeTruthy();
+      expect(dua.transliterationTH, `${dua.id} reading must be Thai script`).toMatch(/\p{Script=Thai}/u);
+    }
+  });
+
   it("keeps exactly 9 prohibitions and 4 Q&A categories", () => {
     expect(prohibitions).toHaveLength(9);
     expect(qa.categories.map((c) => c.id)).toEqual(["cat-women", "cat-crowd", "cat-ihram", "cat-compensation"]);

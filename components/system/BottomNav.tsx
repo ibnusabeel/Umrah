@@ -32,6 +32,7 @@ export function activeTab(pathname: string | null | undefined): NavKey | null {
     pathname.startsWith("/places") ||
     pathname.startsWith("/rules") ||
     pathname.startsWith("/janazah") ||
+    pathname.startsWith("/notes") ||
     pathname.startsWith("/dua")
   ) {
     return "more";

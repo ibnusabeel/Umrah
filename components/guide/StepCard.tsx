@@ -8,7 +8,7 @@ import { ArabicText } from "@/components/dua/ArabicText";
 import { DuaBookmarkButton } from "@/components/dua/DuaBookmarkButton";
 import { MeaningBlock } from "@/components/dua/MeaningBlock";
 import { TermText } from "@/components/terms/TermText";
-import { duaTitle, duaTranslation, pendingLangNameKey, stepCaution, stepSummary, stepTitle, toContentLang } from "@/lib/content";
+import { duaTitle, duaTranslation, duaTransliteration, pendingLangNameKey, stepCaution, stepSummary, stepTitle, toContentLang } from "@/lib/content";
 import { duasById } from "@/lib/data";
 import type { Step } from "@/lib/schemas";
 import { routes } from "@/lib/routes";
@@ -95,6 +95,16 @@ export function StepCard({ step, total = 8, done, onToggleDone, rulesLink = step
                     </p>
                     <div className="mt-2 rounded-md border border-line bg-surface-tint px-4 py-4">
                       <ArabicText>{dua.arabic}</ArabicText>
+                      {duaTransliteration(dua) ? (
+                        <>
+                          <h4 className="mt-3 border-t border-line/60 pt-3 text-caption font-strong uppercase tracking-label text-text-muted">
+                            {t("dua.transliteration")}
+                          </h4>
+                          <p lang="th" className="mt-1 max-w-[var(--measure-body)] text-bodysm text-text-soft text-pretty">
+                            {duaTransliteration(dua)}
+                          </p>
+                        </>
+                      ) : null}
                     </div>
                     <MeaningBlock className="mt-2" label={t("dua.meaning")} text={translation.value} textLang={lang} />
                     {translation.pending && pendingKey ? (

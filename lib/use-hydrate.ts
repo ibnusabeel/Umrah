@@ -6,6 +6,7 @@ import { usePrefsStore } from "@/stores/prefs";
 import { usePrepStore } from "@/stores/prep";
 import { useBookmarksStore } from "@/stores/bookmarks";
 import { useAdhkarStore } from "@/stores/adhkar";
+import { useNotesStore } from "@/stores/notes";
 
 /**
  * With `skipHydration: true`, nothing restores until a client component asks for it (ARCH §Data flow 1).
@@ -18,6 +19,7 @@ export function useHydrateStores(): void {
     if (!useProgressStore.getState().hydrated) void useProgressStore.persist.rehydrate();
     if (!useBookmarksStore.getState().hydrated) void useBookmarksStore.persist.rehydrate();
     if (!useAdhkarStore.getState().hydrated) void useAdhkarStore.persist.rehydrate();
+    if (!useNotesStore.getState().hydrated) void useNotesStore.persist.rehydrate();
     void usePrepStore.persist.rehydrate();
   }, []);
 }

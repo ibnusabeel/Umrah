@@ -6,7 +6,7 @@ import { ErrorState } from "@/components/system/ErrorState";
 import { ArabicText } from "@/components/dua/ArabicText";
 import { DuaBookmarkButton } from "@/components/dua/DuaBookmarkButton";
 import { MeaningBlock } from "@/components/dua/MeaningBlock";
-import { duaTitle, duaTranslation, pendingLangNameKey, toContentLang } from "@/lib/content";
+import { duaTitle, duaTranslation, duaTransliteration, pendingLangNameKey, toContentLang } from "@/lib/content";
 import { duasById } from "@/lib/data";
 import { routes } from "@/lib/routes";
 
@@ -15,8 +15,9 @@ import { routes } from "@/lib/routes";
  *
  * - Arabic block is full width, Scheherazade New (D-012), RTL, on the primary tint, and is NEVER
  *   hidden in any UI language.
- * - v2: Arabic + meaning only. The transliteration segment control is gone (the reader recites from
- *   the Arabic), so there is no tab state and nothing to hide behind a tap.
+ * - v2: Arabic + meaning. A Thai phonetic reading sits under the Arabic as a pronunciation aid
+ *   (label `dua.transliteration`); it is not the recitation and never replaces it. There is no tab
+ *   state and nothing to hide behind a tap.
  * - `?from=step:N` turns the back control into `guide.dua.backToStep` → `/guide/?step=N`.
  * - Missing EN/AR content falls back to Thai with `sys.content.pending`, never a blank block.
  * - v2.1: the per-record audio slot renders NOTHING when the clip is absent — the repeated
@@ -45,6 +46,7 @@ export function DuaDetailClient({ id, fromStep }: DuaDetailClientProps) {
   const contentLang = toContentLang(lang);
   const title = duaTitle(dua, contentLang);
   const translation = duaTranslation(dua, contentLang);
+  const transliteration = duaTransliteration(dua);
   const pendingKey = pendingLangNameKey(contentLang);
   const backHref = fromStep ? routes.guide(fromStep) : routes.dua;
   const backLabel = fromStep ? t("guide.dua.backToStep", { n: fromStep }) : t("action.back");
@@ -69,6 +71,14 @@ export function DuaDetailClient({ id, fromStep }: DuaDetailClientProps) {
       <div className="relative overflow-hidden rounded-lg border border-line bg-primary-soft px-5 py-7 shadow-card">
         <span aria-hidden className="absolute inset-x-5 top-0 h-px bg-[linear-gradient(90deg,transparent,var(--c-gold),transparent)] opacity-70" />
         <ArabicText size="detail">{dua.arabic}</ArabicText>
+        {transliteration ? (
+          <div data-testid="dua-transliteration" className="mt-5 border-t border-line/60 pt-4">
+            <h3 className="text-caption font-strong uppercase tracking-label text-text-muted">{t("dua.transliteration")}</h3>
+            <p lang="th" className="mt-1 max-w-[var(--measure-body)] text-body text-text text-pretty">
+              {transliteration}
+            </p>
+          </div>
+        ) : null}
       </div>
 
       <div data-testid="dua-meaning" className="flex flex-col gap-1 border-s-2 border-gold ps-4">

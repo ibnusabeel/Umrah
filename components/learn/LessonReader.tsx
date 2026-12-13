@@ -53,6 +53,12 @@ export function LessonReader({ id }: { id: string }) {
   return (
     <div className="flex flex-col gap-4 pt-2">
       <AppBar title={title.value} back backHref={routes.learn} />
+      {lesson.titleAR && lesson.titleTransliterationTH ? (
+        <div className="max-w-prose">
+          <p lang="ar" dir="rtl" className="text-body text-text">{lesson.titleAR}</p>
+          <p className="mt-1 text-bodysm text-text-muted">{lesson.titleTransliterationTH}</p>
+        </div>
+      ) : null}
 
       <IllustrationFrame
         src={lesson.illustration}

@@ -100,6 +100,9 @@ describe("S-6 Du'a library", () => {
     expect(screen.queryByTestId("audio-limitation")).toBeNull();
     expect(screen.queryByRole("button", { name: "الصوت غير جاهز" })).toBeNull();
     expect(screen.queryByTestId("dua-quick-play")).toBeNull();
+    // The Thai reading is a pronunciation aid: present in AR UI too, under the Arabic.
+    expect(screen.getByText("النقل الصوتي")).toBeInTheDocument();
+    expect(screen.getAllByTestId("dua-card")[0]).toHaveTextContent(/^[\s\S]*لَبَّيْكَ[\s\S]*ลับไบกั้ลลาฮุมมะ/);
     expect(screen.getByRole("heading", { name: /زمزم/ })).toBeInTheDocument();
   });
 });
@@ -126,6 +129,8 @@ describe("C-30 audio gap binding (B-027, SPEC §C-5; D-012)", () => {
     // B-027 kept the gap outside the link; D-012 removed it from the card entirely.
     withProvider(<DuaCard dua={FIXTURE} />);
     expect(screen.queryByTestId("audio-gap")).toBeNull();
+    // A record without a reading renders no reading line and no empty label.
+    expect(screen.queryByText("คำอ่าน")).toBeNull();
     const link = screen.getByRole("link");
     expect(screen.queryByTestId("audio-gap")).toBeNull();
   });

@@ -73,6 +73,7 @@ export const duaSchema = z
     titleEN: optionalText,
     titleAR: optionalText,
     arabic: requiredText,
+    transliterationTH: optionalText,
     translationTH: requiredText,
     translationEN: optionalText,
     translationAR: optionalText,
@@ -171,6 +172,7 @@ export const lessonSchema = z
     titleTH: requiredText,
     titleEN: optionalText,
     titleAR: optionalText,
+    titleTransliterationTH: optionalText,
     summaryTH: requiredText,
     summaryEN: optionalText,
     summaryAR: optionalText,
@@ -514,4 +516,3 @@ export const adhkarFileSchema = z
     }
   });
 export type AdhkarFile = z.infer<typeof adhkarFileSchema>;
-

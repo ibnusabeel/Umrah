@@ -16,6 +16,8 @@ export const routes = {
   offlineFirstRun: "/more/offline-firstrun/",
   disclaimer: "/more/about/disclaimer/",
   settings: "/settings/",
+  /** Personal notes — the pilgrim's own reminders; survives "reset all progress". */
+  notes: "/notes/",
   qa: (params?: { cat?: string; q?: string }) => {
     const search = new URLSearchParams();
     if (params?.cat) search.set("cat", params.cat);

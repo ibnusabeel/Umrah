@@ -30,15 +30,17 @@ beforeEach(() => {
 });
 
 describe("S-6b Du'a detail", () => {
-  it("renders the Arabic block and the Thai meaning, with no transliteration and no tab control", () => {
+  it("renders the Arabic block, the Thai reading and the Thai meaning, with no tab control", () => {
     renderDetail("th");
     const arabic = screen.getByTestId("arabic-text");
     expect(arabic).toHaveAttribute("dir", "rtl");
     expect(arabic).toHaveAttribute("lang", "ar");
     expect(arabic.textContent).toMatch(/[؀-ۿ]/);
 
-    // v2: the transliteration is gone from the UI and the meaning is always visible beside the
-    // Arabic — there is no segment control left to hide it behind.
+    // The Thai reading is a pronunciation aid under the Arabic; the meaning is always visible —
+    // there is no segment control left to hide anything behind.
+    expect(screen.getByTestId("dua-transliteration")).toHaveTextContent(/^ลับไบกั้ลลาฮุมมะ ลับไบก/);
+    expect(screen.getByText("คำอ่าน")).toBeInTheDocument();
     expect(screen.queryByText("ถอดเสียง")).toBeNull();
     expect(screen.queryByRole("group")).toBeNull();
     expect(screen.getByTestId("dua-meaning")).toHaveTextContent(/ข้าพเจ้าขอตอบรับคำเรียกของพระองค์/);
@@ -60,6 +62,9 @@ describe("S-6b Du'a detail", () => {
     renderDetail("ar");
     expect(screen.getByTestId("arabic-text").textContent).toMatch(/[؀-ۿ]/);
     expect(screen.queryByText("النقل الحرفي")).toBeNull();
+    // The reading aid is Thai in every UI language and carries the Arabic label.
+    expect(screen.getByText("النقل الصوتي")).toBeInTheDocument();
+    expect(screen.getByTestId("dua-transliteration")).toHaveTextContent(/^ลับไบกั้ลลาฮุมมะ/);
     expect(screen.getByTestId("dua-meaning")).toHaveTextContent("المعنى");
   });
 

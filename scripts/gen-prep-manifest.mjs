@@ -70,6 +70,7 @@ const R = {
   result: (id) => `/learn/${encodeURIComponent(id)}/result/`,
   more: "/more/",
   settings: "/settings/",
+  notes: "/notes/",
   offline: "/more/offline/",
   prepare: "/more/offline/prepare/",
   offlineFirstRun: "/more/offline-firstrun/",
@@ -130,6 +131,9 @@ const allRoutes = [
   ...contentEntries.map(([, url]) => url),
   R.more,
   R.settings,
+  // Personal notes: precached chrome route; its payload lives in localStorage (ub.notes.v1),
+  // so it has no /data artifact and is not a prepare-walk section.
+  R.notes,
   R.offline,
   R.prepare,
   R.offlineFirstRun,

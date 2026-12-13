@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ChevronRight, Download, ScrollText, SunMoon, Trash2 } from "lucide-react";
+import { ChevronRight, Download, NotebookPen, ScrollText, SunMoon, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import { useI18n } from "@/components/system/I18nProvider";
 import { AppBar } from "@/components/system/AppBar";
@@ -148,6 +148,16 @@ export function SettingsScreen() {
           <span className="min-w-0 flex-1">
             <span className="block">{t("settings.adhkar")}</span>
             <span className="mt-1 block text-caption text-text-muted">{t("settings.adhkar.body")}</span>
+          </span>
+          <ChevronRight aria-hidden className="size-4 shrink-0 text-text-muted transition-transform duration-fast group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
+        </Link>
+        {/* S-31: the pilgrim's own notes — a personal record, so it lives beside the other
+            device-local content and is not part of the journey progress. */}
+        <Link href={routes.notes} data-testid="settings-notes" className="group flex min-h-touch items-center gap-3 py-1 text-label text-text">
+          <NotebookPen aria-hidden className="size-5 shrink-0 text-primary" />
+          <span className="min-w-0 flex-1">
+            <span className="block">{t("settings.notes")}</span>
+            <span className="mt-1 block text-caption text-text-muted">{t("settings.notes.body")}</span>
           </span>
           <ChevronRight aria-hidden className="size-4 shrink-0 text-text-muted transition-transform duration-fast group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" />
         </Link>

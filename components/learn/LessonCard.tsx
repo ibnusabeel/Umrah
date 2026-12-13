@@ -37,6 +37,12 @@ export function LessonCard({ lesson }: { lesson: Lesson }) {
               {t("lessons.minutes", { n: lesson.estimatedMinutes })} · {t("lessons.questions")}
             </p>
             <h3 className="mt-1.5 text-balance text-label font-strong text-text">{title.value}</h3>
+            {lesson.titleAR && lesson.titleTransliterationTH ? (
+              <>
+                <p lang="ar" dir="rtl" className="mt-1 text-bodysm text-text">{lesson.titleAR}</p>
+                <p className="text-caption text-text-muted">{lesson.titleTransliterationTH}</p>
+              </>
+            ) : null}
             <p className="mt-1 line-clamp-2 text-bodysm text-text-soft">{summary.value}</p>
             {pending && pendingKey ? (
               <p className="mt-1 text-caption text-text-muted">{t("sys.content.pending", { lang: t(pendingKey) })}</p>

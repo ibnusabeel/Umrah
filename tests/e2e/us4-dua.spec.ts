@@ -17,6 +17,7 @@ type DuaRecord = {
   situations: string[];
   titleTH: string;
   arabic: string;
+  transliterationTH: string;
   translationTH: string;
   audioRef: string | null;
 };
@@ -124,7 +125,8 @@ test.describe("US-4 Du'a library", () => {
       await gotoDetail(page, dua.id);
       const arabic = page.getByTestId("arabic-text");
       expect((await arabic.textContent())?.trim()).toBe(dua.arabic.trim());
-      // v2: the transliteration toggle is gone — the meaning is always visible, no segment control.
+      // The Thai reading sits under the Arabic; the meaning is always visible, no segment control.
+      expect(await page.getByTestId("dua-transliteration").textContent()).toContain(dua.transliterationTH);
       await expect(page.getByTestId("dua-meaning")).toBeVisible();
       expect((await page.getByTestId("dua-meaning").innerText()).trim().length).toBeGreaterThan(10);
       // `textContent` preserves the exact data string; `innerText` normalizes whitespace and can
@@ -144,6 +146,8 @@ test.describe("US-4 Du'a library", () => {
     for (const dua of DUAS) {
       expect(dua.arabic.trim(), `${dua.id} arabic`).not.toBe("");
       expect(dua.translationTH.trim(), `${dua.id} translationTH`).not.toBe("");
+      // Every record carries a Thai reading for its Arabic (the user reads it aloud from the aid).
+      expect(dua.transliterationTH.trim(), `${dua.id} transliterationTH`).not.toBe("");
       expect(dua.arabic, `${dua.id} must be Arabic script`).toMatch(/[؀-ۿ]/);
     }
     expect(STEPS).toHaveLength(8);
@@ -248,7 +252,9 @@ test.describe("US-4 Du'a library", () => {
     await gotoDetail(page, "dua-talbiyah", { lang: "ar" });
     await expect(page.getByTestId("arabic-text")).toBeVisible();
     await expect(page.getByTestId("arabic-text")).toHaveAttribute("dir", "rtl");
-    // v2: the transliteration label is gone with the transliteration itself.
+    // The reading aid stays Thai in the AR UI, under its Arabic label.
+    await expect(page.getByTestId("dua-transliteration")).toBeVisible();
+    await expect(page.getByText("النقل الصوتي")).toBeVisible();
     await expect(page.getByTestId("dua-meaning")).toBeVisible();
     await expect(page.getByTestId("audio-gap")).toHaveCount(0);
   });

@@ -90,6 +90,37 @@ export function salvagePrep(persisted: unknown): PersistedPrep {
   return out;
 }
 
+export type PersistedNotes = { notes: { id: string; createdAt: string; updatedAt: string; text: string }[] };
+
+const NOTE_ID = /^note-[a-z0-9]+(-[a-z0-9]+)*$/;
+
+/**
+ * Notes salvage — a note is the user's own words, so keep every entry whose text survives and
+ * repair the rest: a missing/bad id gets a fresh one, an unreadable timestamp falls back to the
+ * other one (or now), the text is clamped to NOTE_MAX_LENGTH. Never throws.
+ */
+export function salvageNotes(persisted: unknown): Partial<PersistedNotes> {
+  if (!persisted || typeof persisted !== "object") return {};
+  const raw = persisted as Record<string, unknown>;
+  if (!Array.isArray(raw.notes)) return {};
+  const nowIso = new Date().toISOString();
+  const seen = new Set<string>();
+  const notes: PersistedNotes["notes"] = [];
+  for (const entry of raw.notes) {
+    if (!entry || typeof entry !== "object") continue;
+    const n = entry as Record<string, unknown>;
+    const text = typeof n.text === "string" ? n.text.trim().slice(0, 2000) : "";
+    if (!text) continue;
+    const stamp = (v: unknown): string | null => (typeof v === "string" && Number.isFinite(Date.parse(v)) ? v : null);
+    let id = typeof n.id === "string" && NOTE_ID.test(n.id) ? n.id : "";
+    if (!id || seen.has(id)) id = `note-salvaged-${notes.length}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+    seen.add(id);
+    notes.push({ id, createdAt: stamp(n.createdAt) ?? stamp(n.updatedAt) ?? nowIso, updatedAt: stamp(n.updatedAt) ?? stamp(n.createdAt) ?? nowIso, text });
+  }
+  notes.sort((a, b) => Date.parse(b.createdAt) - Date.parse(a.createdAt));
+  return { notes };
+}
+
 const knownDuaIds = new Set<string>([
   ...rawDuas.items.map((item) => item.id),
   ...mustajabLibraryDuas.map((item) => item.id),
