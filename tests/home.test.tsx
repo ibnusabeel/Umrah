@@ -67,6 +67,11 @@ describe("S-1 Home routing (US-1 AC 1, 6; WC-1)", () => {
     expect(screen.getByRole("link", { name: /สถานที่สำคัญ/ })).toBeInTheDocument();
   });
 
+  it("links personal notes from home in one tap", () => {
+    renderHome();
+    expect(screen.getByRole("link", { name: /โน้ตส่วนตัว/ })).toHaveAttribute("href", "/notes/");
+  });
+
   it("routes Counter in one tap with no interstitial (WC-1)", () => {
     renderHome();
     expect(screen.getByRole("link", { name: /ตัวนับรอบ/ })).toHaveAttribute("href", "/counter/");

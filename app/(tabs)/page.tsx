@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { BookOpen, HeartHandshake, MapPin, MessageCircle, PlusCircle, ScrollText, Settings, Sparkles, SunMoon, X } from "lucide-react";
+import { BookOpen, HeartHandshake, MapPin, MessageCircle, NotebookPen, PlusCircle, ScrollText, Settings, Sparkles, SunMoon, X } from "lucide-react";
 import { useI18n } from "@/components/system/I18nProvider";
 import { BrandMark } from "@/components/system/BrandMark";
 import { Skeleton } from "@/components/system/Skeleton";
@@ -169,6 +169,14 @@ export default function HomePage() {
           icon={SunMoon}
           href={routes.adhkar}
           emphasis="wide-alt"
+        />
+        {/* Personal notes: kept on this device and never cleared by "reset all progress". */}
+        <BigActionCard
+          title={t("home.card.notes")}
+          subtitle={t("home.card.notes.sub")}
+          icon={NotebookPen}
+          href={routes.notes}
+          emphasis="wide"
         />
       </div>
 

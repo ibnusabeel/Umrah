@@ -469,6 +469,8 @@ export const th = {
   // §Adhkar (S-30) — the daily morning/evening checklist.
   "home.card.adhkar": "อัซการ์ เช้า–เย็น",
   "home.card.adhkar.sub": "ซิกร์ 14 บท พร้อมคำอ่านไทยและความหมาย",
+  "home.card.notes": "โน้ตส่วนตัว",
+  "home.card.notes.sub": "จดสิ่งที่อยากจำ เก็บไว้ในเครื่องนี้",
   "adhkar.title": "อัซการ์ เช้า–เย็น",
   "adhkar.period.morning": "ยามเช้า",
   "adhkar.period.evening": "ยามเย็น",

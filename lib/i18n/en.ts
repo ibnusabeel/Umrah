@@ -458,6 +458,8 @@ export const en: Record<TranslateKey, string> = {
   // §Adhkar (S-30) — the daily morning/evening checklist.
   "home.card.adhkar": "Morning & evening adhkar",
   "home.card.adhkar.sub": "14 daily remembrances with a Thai reading aid and meaning",
+  "home.card.notes": "My notes",
+  "home.card.notes.sub": "Jot down what you want to remember, kept only on this device",
   "adhkar.title": "Morning & evening adhkar",
   "adhkar.period.morning": "Morning",
   "adhkar.period.evening": "Evening",

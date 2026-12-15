@@ -459,6 +459,8 @@ export const ar: Record<TranslateKey, string> = {
   // §Adhkar (S-30) — the daily morning/evening checklist.
   "home.card.adhkar": "أذكار الصباح والمساء",
   "home.card.adhkar.sub": "١٤ ذكرًا يوميًا مع النقل الصوتي بالتايلاندية والمعنى",
+  "home.card.notes": "ملاحظاتي",
+  "home.card.notes.sub": "دوّن ما تريد تذكّره، يبقى على هذا الجهاز فقط",
   "adhkar.title": "أذكار الصباح والمساء",
   "adhkar.period.morning": "الصباح",
   "adhkar.period.evening": "المساء",
