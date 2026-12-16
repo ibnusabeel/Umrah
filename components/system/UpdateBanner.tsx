@@ -12,7 +12,6 @@ import {
   initServiceWorker,
   isHomeRoute,
   markReloadOnHome,
-  maybeApplyOnHome,
   subscribeSw,
   whenActivated,
   type ApplyOutcome,
@@ -25,13 +24,13 @@ import { cn } from "@/lib/utils";
  * - Non-blocking banner above the bottom nav, safe-area aware.
  * - Appears only when a new SW is actually waiting (`registration.waiting !== null`), at most once
  *   per waiting SW per session (handled by lib/sw-client).
- * - "Update now" on any route other than Home shows `sys.update.deferred`; the banner persists and
- *   the update is posted only when the user returns Home. A reload therefore never interrupts a
- *   count or a quiz answer (progress survives in localStorage regardless).
- * - On Home the reload follows ACTIVATION of the new SW, not `controllerchange`: `clientsClaim()`
- *   is forbidden (B-018), so an activated SW never takes over this page and `controllerchange`
- *   never fires here. Waiting for it left the banner in "updating" until it turned into "failed"
- *   although the update had activated — the button looked dead.
+ * - "Update now" posts `SKIP_WAITING` immediately on whatever route the user is on; it is never
+ *   deferred to a navigation (posting while Home was opening raced the browser restarting the
+ *   idle old worker and hung skipWaiting). The reload is still Home-only: a reload never
+ *   interrupts a count or a quiz answer. Off Home the banner shows `sys.update.done` and the
+ *   reload happens on the next visit to Home.
+ * - The reload follows ACTIVATION of the new SW, not `controllerchange`: `clientsClaim()`
+ *   is forbidden (B-018); `whenActivated` observes the waiting worker's statechange directly.
  * - States: available | updating | done | failed.
  */
 type Phase = "hidden" | "available" | "updating" | "done" | "failed";
@@ -43,7 +42,6 @@ export function UpdateBanner() {
   const { t } = useI18n();
   const pathname = usePathname();
   const [phase, setPhase] = useState<Phase>("hidden");
-  const [deferred, setDeferred] = useState(false);
 
   /** Home only (every caller guarantees it): confirm, then reload into the new build. */
   const finish = () => {
@@ -52,12 +50,16 @@ export function UpdateBanner() {
     window.setTimeout(() => window.location.reload(), RELOAD_DELAY_MS);
   };
 
-  const apply = async (outcome: ApplyOutcome) => {
-    if (outcome === "deferred") {
-      setDeferred(true);
-      return;
+  /** The new SW is active: reload now on Home, otherwise on the next visit to Home. */
+  const activatedNow = () => {
+    if (isHomeRoute(window.location.pathname)) finish();
+    else {
+      markReloadOnHome();
+      setPhase("done");
     }
-    setDeferred(false);
+  };
+
+  const apply = async (outcome: ApplyOutcome) => {
     if (outcome === "unavailable") {
       setPhase("failed");
       return;
@@ -65,12 +67,12 @@ export function UpdateBanner() {
     // Nothing is waiting because the new SW already activated (an earlier tap, or another tab
     // asked first). There is nothing left to wait for: the reload IS the update.
     if (outcome === "activated") {
-      finish();
+      activatedNow();
       return;
     }
     setPhase("updating");
     const activated = await whenActivated(UPDATE_TIMEOUT_MS);
-    if (activated) finish();
+    if (activated) activatedNow();
     else setPhase("failed");
   };
 
@@ -78,7 +80,6 @@ export function UpdateBanner() {
     initServiceWorker();
     return subscribeSw((event) => {
       if (event.type === "waiting") {
-        setDeferred(false);
         setPhase((current) => (current === "hidden" ? "available" : current));
       } else if (event.type === "controlling") {
         if (isHomeRoute(window.location.pathname)) {
@@ -94,19 +95,16 @@ export function UpdateBanner() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [t]);
 
-  // Route change: apply a deferred update on Home, or perform a pending reload on Home.
+  // Route change: perform a pending reload once the user is back on Home.
   useEffect(() => {
     if (consumeReloadOnHome(pathname)) {
       window.location.reload();
-      return;
     }
-    const outcome = maybeApplyOnHome(pathname);
-    if (outcome) void apply(outcome);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pathname]);
 
   const updateNow = () => {
-    void apply(applyUpdate(pathname));
+    void apply(applyUpdate());
   };
 
   const later = () => {
@@ -140,13 +138,13 @@ export function UpdateBanner() {
               {t("sys.update.failed")}
             </p>
           ) : null}
-          {deferred ? (
-            <p data-testid="update-deferred" className="mt-2 text-bodysm text-gold-ink">
-              {t("sys.update.deferred")}
+          {phase === "done" ? (
+            <p data-testid="update-done" className="mt-2 text-bodysm font-strong text-primary">
+              {t("sys.update.done")}
             </p>
           ) : null}
 
-          <div className="mt-3 flex flex-wrap gap-2">
+          <div className={cn("mt-3 flex flex-wrap gap-2", phase === "done" && "hidden")}>
             <button
               type="button"
               data-testid="update-now"

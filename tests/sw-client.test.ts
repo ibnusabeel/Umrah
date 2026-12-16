@@ -1,9 +1,9 @@
 /**
  * S-18 update flow (lib/sw-client). The page must reload once the new SW has ACTIVATED — it can
- * never wait for `controllerchange`, because `clientsClaim()` is forbidden (B-018) and an
- * activated SW does not take over an open page. These tests drive the real module with a fake
- * ServiceWorkerRegistration; the bug was "updating" → "failed" while the update had in fact
- * activated, and every further tap did nothing.
+ * never wait for `controllerchange` alone, because `clientsClaim()` is forbidden (B-018). The
+ * update is posted the moment the user taps Update on any route: deferring the post until the
+ * user navigated Home raced the browser restarting the idle old worker and hung skipWaiting.
+ * These tests drive the real module with a fake ServiceWorkerRegistration.
  */
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
@@ -92,7 +92,7 @@ describe("sw-client: the update reload follows activation, not controllerchange"
     const waiting = new FakeSW("async");
     const client = await boot(waiting);
 
-    expect(client.applyUpdate("/")).toBe("posted");
+    expect(client.applyUpdate()).toBe("posted");
     expect(waiting.posted).toEqual([{ type: "SKIP_WAITING" }]);
     await expect(client.whenActivated(1_000)).resolves.toBe(true);
   });
@@ -101,9 +101,9 @@ describe("sw-client: the update reload follows activation, not controllerchange"
     const waiting = new FakeSW("never");
     const client = await boot(waiting);
 
-    client.applyUpdate("/");
+    client.applyUpdate();
     const first = client.whenActivated(1_000);
-    expect(client.applyUpdate("/")).toBe("posted");
+    expect(client.applyUpdate()).toBe("posted");
     expect(waiting.posted).toEqual([{ type: "SKIP_WAITING" }, { type: "SKIP_WAITING" }]);
     void first;
   });
@@ -111,14 +111,14 @@ describe("sw-client: the update reload follows activation, not controllerchange"
   it("Home: resolves false after the timeout when the SW never activates", async () => {
     const client = await boot(new FakeSW("never"));
 
-    expect(client.applyUpdate("/")).toBe("posted");
+    expect(client.applyUpdate()).toBe("posted");
     await expect(client.whenActivated(50)).resolves.toBe(false);
   });
 
   it("Home: resolves false at once when the new SW is discarded as redundant", async () => {
     const waiting = new FakeSW("never");
     const client = await boot(waiting);
-    client.applyUpdate("/");
+    client.applyUpdate();
 
     const pending = client.whenActivated(10_000);
     waiting.discard();
@@ -128,46 +128,38 @@ describe("sw-client: the update reload follows activation, not controllerchange"
   it("Home: nothing waiting because the update already activated → 'activated', never 'failed'", async () => {
     const client = await boot(null);
 
-    expect(client.applyUpdate("/")).toBe("activated");
+    expect(client.applyUpdate()).toBe("activated");
   });
 
-  it("off Home: defers, then posts SKIP_WAITING only once the user is back on Home", async () => {
+  it("off Home: posts SKIP_WAITING immediately (route-independent) so no navigation races it", async () => {
     const waiting = new FakeSW("async");
     const client = await boot(waiting);
 
-    expect(client.applyUpdate("/counter/")).toBe("deferred");
-    expect(waiting.posted).toEqual([]);
-    expect(client.maybeApplyOnHome("/guide/")).toBeNull();
-    expect(waiting.posted).toEqual([]);
-
-    expect(client.maybeApplyOnHome("/")).toBe("posted");
+    expect(client.applyUpdate()).toBe("posted");
     expect(waiting.posted).toEqual([{ type: "SKIP_WAITING" }]);
     await expect(client.whenActivated(1_000)).resolves.toBe(true);
-    // The intent was consumed: a later visit to Home does not post again.
-    expect(client.maybeApplyOnHome("/")).toBeNull();
   });
 
-  it("'Later' drops a deferred update: returning Home posts nothing", async () => {
+  it("'Later' hides the banner without posting anything; an explicit Update tap still posts", async () => {
     const waiting = new FakeSW("async");
     const client = await boot(waiting);
 
-    expect(client.applyUpdate("/counter/")).toBe("deferred");
     client.dismissWaiting();
-    expect(client.maybeApplyOnHome("/")).toBeNull();
     expect(waiting.posted).toEqual([]);
+    expect(client.applyUpdate()).toBe("posted");
+    expect(waiting.posted).toEqual([{ type: "SKIP_WAITING" }]);
   });
 
-  it("off Home with the update already activated: defers, then Home reports 'activated'", async () => {
+  it("off Home with the update already activated: reports 'activated' so the banner reloads on Home", async () => {
     const client = await boot(null);
 
-    expect(client.applyUpdate("/counter/")).toBe("deferred");
-    expect(client.maybeApplyOnHome("/")).toBe("activated");
+    expect(client.applyUpdate()).toBe("activated");
   });
 
   it("no registration at all → 'unavailable' (the banner's failed state is honest)", async () => {
     const client = await boot(null, null);
 
-    expect(client.applyUpdate("/")).toBe("unavailable");
+    expect(client.applyUpdate()).toBe("unavailable");
     await expect(client.whenActivated(1_000)).resolves.toBe(false);
   });
 
