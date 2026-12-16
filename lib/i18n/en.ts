@@ -399,6 +399,7 @@ export const en: Record<TranslateKey, string> = {
   "sys.update.updating": "Updating…",
   "sys.update.done": "Updated — you're all set",
   "sys.update.failed": "The update didn't finish — try again",
+  "sys.update.deferred": "We'll update when you leave this screen — your count is safe",
   "sys.storage.unavailable":
     "Progress can't be saved on this device (private mode?). The app still works, but the count resets when you close it.",
   "sys.storage.retry": "Try saving again",

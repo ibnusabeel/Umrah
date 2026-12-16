@@ -400,6 +400,7 @@ export const ar: Record<TranslateKey, string> = {
   "sys.update.updating": "جارٍ التحديث…",
   "sys.update.done": "تم التحديث — كل شيء جاهز",
   "sys.update.failed": "لم يكتمل التحديث — حاول مرة أخرى",
+  "sys.update.deferred": "سنحدّث عند مغادرة هذه الشاشة — عدّك آمن",
   "sys.storage.unavailable":
     "لا يمكن حفظ التقدم على هذا الجهاز (ربما وضع خاص). التطبيق يعمل، لكن العدد يُعاد عند الإغلاق.",
   "sys.storage.retry": "جرّب الحفظ مجددًا",
