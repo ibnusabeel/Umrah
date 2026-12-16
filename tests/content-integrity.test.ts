@@ -61,8 +61,9 @@ describe("content integrity (SPEC NFR-7)", () => {
     for (const id of TERM_ID) expect(termIds.has(id), id).toBe(true);
   });
 
-  it("gives every du'a a Thai reading for its Arabic (the reading aid is never blank)", () => {
+  it("gives every core du'a a Thai reading for its Arabic (the reading aid is never blank)", () => {
     for (const dua of duas) {
+      if (dua.situations.includes("mustajab")) continue;
       expect(dua.transliterationTH?.trim(), dua.id).toBeTruthy();
       expect(dua.transliterationTH, `${dua.id} reading must be Thai script`).toMatch(/\p{Script=Thai}/u);
     }

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <defs>
+    <linearGradient id="bg-zz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF6E9"/>
+      <stop offset="100%" stop-color="#EFE4CA"/>
+    </linearGradient>
+    <radialGradient id="halo-zz" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#DBE9EF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#DBE9EF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water-zz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6F4F9"/>
+      <stop offset="100%" stop-color="#7BB5CC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="200" fill="url(#bg-zz)"/>
+  <circle cx="160" cy="100" r="88" fill="url(#halo-zz)"/>
+
+  <!-- Pointed sanctuary alcove arch -->
+  <path d="M88 166 V84 C88 46 130 26 160 20 C190 26 232 46 232 84 V166 Z" fill="#FFFDF6" stroke="#D5C4A1" stroke-width="2.2"/>
+  <path d="M98 166 V87 C98 54 134 36 160 30 C186 36 222 54 222 87 V166" fill="none" stroke="#E8DCC2" stroke-width="1.6"/>
+
+  <!-- Side decorative arches -->
+  <g fill="none" stroke="#DFCFAF" stroke-width="1.5">
+    <path d="M24 166 V104 Q50 76 76 104 V166"/>
+    <path d="M244 166 V104 Q270 76 296 104 V166"/>
+  </g>
+
+  <!-- Marble floor & water ripple basin -->
+  <rect x="0" y="166" width="320" height="34" fill="#F6EFE0"/>
+  <line x1="0" y1="166" x2="320" y2="166" stroke="#C8B692" stroke-width="2"/>
+
+  <!-- Luminous blessed water droplet emblem at top of arch -->
+  <path d="M160 40 C168 52 173 59 173 66 A13 13 0 0 1 147 66 C147 59 152 52 160 40 Z" fill="url(#water-zz)" stroke="#1E4C63" stroke-width="2"/>
+  <path d="M155 62 A6 6 0 0 0 160 71" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Classic Masjid al-Haram Zamzam dispenser urn & stand -->
+  <!-- Stand pedestal -->
+  <rect x="120" y="148" width="80" height="18" rx="3" fill="#E6D9BF" stroke="#9B8763" stroke-width="1.8"/>
+  <!-- Cylindrical cream & gold Zamzam cooler -->
+  <rect x="122" y="88" width="54" height="58" rx="6" fill="#F5ECD7" stroke="#17251F" stroke-width="2"/>
+  <rect x="119" y="83" width="60" height="9" rx="3" fill="#0F5B46" stroke="#17251F" stroke-width="1.8"/>
+  <rect x="139" y="77" width="20" height="6" rx="2" fill="#C69225" stroke="#17251F" stroke-width="1.5"/>
+  <!-- Decorative band on urn -->
+  <rect x="122" y="102" width="54" height="8" fill="#D2EAD9"/>
+  <line x1="122" y1="102" x2="176" y2="102" stroke="#0F5B46" stroke-width="1.5"/>
+  <line x1="122" y1="110" x2="176" y2="110" stroke="#0F5B46" stroke-width="1.5"/>
+
+  <!-- Brass tap & flowing Zamzam stream into cup -->
+  <path d="M176 120 H190 V126" fill="none" stroke="#B5851F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="184" y="114" width="8" height="4" rx="1.5" fill="#0F5B46"/>
+  <line x1="190" y1="127" x2="190" y2="140" stroke="#4D94B3" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Drinking cup on tray -->
+  <polygon points="181,134 199,134 196,148 184,148" fill="#FFFFFF" stroke="#1E4C63" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="183" y1="139" x2="197" y2="139" stroke="#7BB5CC" stroke-width="2"/>
+
+  <!-- Concentric water ripples in foreground -->
+  <ellipse cx="160" cy="182" rx="54" ry="7" fill="none" stroke="#7BB5CC" stroke-width="1.8"/>
+  <ellipse cx="160" cy="182" rx="32" ry="4" fill="none" stroke="#1E4C63" stroke-width="1.5" opacity="0.7"/>
+</svg>

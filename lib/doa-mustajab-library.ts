@@ -1,4 +1,6 @@
 import { manualPages } from "@/lib/doa-book-manual";
+import { transliterateArabicToThai } from "@/lib/arabic-transliteration";
+import { mustajabCatalog } from "@/lib/doa-mustajab-catalog";
 import { duaTitle as bookDuaTitle } from "@/lib/doa-mustajab-names";
 import type { Dua } from "@/lib/schemas";
 
@@ -154,15 +156,20 @@ function buildEntries(): Dua[] {
     const { text, source } = cleanThaiAndSources(thaiEntries[index] ?? "");
     if (!arabic || !text) continue;
 
+    const catalog = mustajabCatalog[number];
     const namedTitle = bookDuaTitle(number);
-    const title = namedTitle ?? summarizeOpening(text);
+    const title = catalog?.titleTH ?? namedTitle ?? summarizeOpening(text);
+    const titleEN = catalog?.titleEN ?? `Du'a Mustajab #${number}`;
     items.push({
       id: `dua-mustajab-${number}`,
       situations: ["mustajab"],
       titleTH: `${title} · ${number}`,
-      titleEN: `Du'a Mustajab #${number}`,
+      titleEN,
       arabic,
+      transliterationTH: transliterateArabicToThai(arabic),
       translationTH: text,
+      attributionTH: catalog?.speakerTH ?? "ดุอามุสตาญาบ",
+      attributionEN: catalog?.speakerEN ?? "Du'a Mustajab",
       audioRef: null,
       sourceRef: source ? `${source} (ดุอามุสตาญาบ บทที่ ${number})` : `หนังสือดุอามุสตาญาบ บทที่ ${number}`,
     });

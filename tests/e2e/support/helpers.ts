@@ -116,6 +116,8 @@ export async function seedPrefs(page: Page, lang: Lang = "th", theme: Theme = "s
       if (window.sessionStorage.getItem("__ub_seeded_prefs__") === "1") return;
       window.sessionStorage.setItem("__ub_seeded_prefs__", "1");
       window.localStorage.setItem("ub.prefs.v1", JSON.stringify({ state: { lang: l, theme: t }, version: 1 }));
+      // Prevent the first-run install popup from overlaying interactive E2E assertions after 1.8s.
+      window.localStorage.setItem("umrah-install-popup-dismissed-v1", "1");
     },
     { lang, theme },
   );

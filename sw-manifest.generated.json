@@ -1,5 +1,5 @@
 {
-  "revision": "0.1.0",
+  "revision": "d702519",
   "routes": [
     "/",
     "/guide/",
@@ -19,6 +19,7 @@
     "/dua/dua-zamzam/",
     "/dua/dua-enter-masjid/",
     "/dua/dua-travel/",
+    "/dua/dua-visit-grave/",
     "/dua/dua-after-umrah/",
     "/dua/dua-sayyid-al-istighfar/",
     "/dua/dua-istighfar-short/",
@@ -295,7 +296,7 @@
   "public": [
     {
       "url": "/audio/CREDITS.md",
-      "revision": "da8b04fcbb9ee464e62da9fece0ed3cc"
+      "revision": "22b2614a8b486f91cf05a587aab97731"
     },
     {
       "url": "/data/adhkar.json",
@@ -311,7 +312,7 @@
     },
     {
       "url": "/data/duas.json",
-      "revision": "bde48b9ee0bb64f45c6199509f27619a"
+      "revision": "ef2b4c2d43775d97904b4c6f491d94ec"
     },
     {
       "url": "/data/janazah.json",
@@ -323,7 +324,7 @@
     },
     {
       "url": "/data/places.json",
-      "revision": "b48e7cc59095ea5618b1882b7eec9fe6"
+      "revision": "ec89d95008b7c4bac14ba04cfa47beb3"
     },
     {
       "url": "/data/qa.json",
@@ -504,6 +505,46 @@
     {
       "url": "/illustrations/lessons/lesson-zamzam.svg",
       "revision": "76681bba6d9aa519a8407da6c3795bb9"
+    },
+    {
+      "url": "/illustrations/places/place-baqi.svg",
+      "revision": "eee76810f79b14e0a0636eabe41a07f4"
+    },
+    {
+      "url": "/illustrations/places/place-black-stone.svg",
+      "revision": "3900b863a10810304aeb457d57e626a3"
+    },
+    {
+      "url": "/illustrations/places/place-kaaba.svg",
+      "revision": "0890fa4904791e29343e33d5be036d50"
+    },
+    {
+      "url": "/illustrations/places/place-maqam.svg",
+      "revision": "9a8e3c19d7f0d4feb97d8b8c3daba16d"
+    },
+    {
+      "url": "/illustrations/places/place-marwa.svg",
+      "revision": "a906fffddf8e4fcc27e9a6ade02a3f78"
+    },
+    {
+      "url": "/illustrations/places/place-masjid-haram.svg",
+      "revision": "03ddf4da0ae8b47557323177c20faddb"
+    },
+    {
+      "url": "/illustrations/places/place-rawdah.svg",
+      "revision": "6706044b9cd9166895db86027d072961"
+    },
+    {
+      "url": "/illustrations/places/place-rukn-yamani.svg",
+      "revision": "2e87cbf42977e0896e511e53665270a0"
+    },
+    {
+      "url": "/illustrations/places/place-safa.svg",
+      "revision": "86decc79d99c1061061d8ca517e432f5"
+    },
+    {
+      "url": "/illustrations/places/place-zamzam.svg",
+      "revision": "39e9452f828aba89e18de9730c49452a"
     },
     {
       "url": "/theme-boot.js",

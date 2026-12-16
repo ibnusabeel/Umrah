@@ -128,6 +128,16 @@ export const adhkarTransliteration = (a: AdhkarItem): string => a.transliteratio
  */
 export const duaTransliteration = (d: Dua): string => d.transliterationTH ?? "";
 
+/**
+ * Optional origin / speaker attribution shown beneath the du'a (e.g. "ดุอาอ์ของนบีอิบรอฮีม").
+ * Falls back silently to Thai when EN/AR is unset so an optional caption never triggers a extra pending notice.
+ */
+export const duaAttribution = (d: Dua, lang: ContentLang): string => {
+  if (lang === "EN") return d.attributionEN ?? d.attributionTH ?? "";
+  if (lang === "AR") return d.attributionAR ?? d.attributionTH ?? "";
+  return d.attributionTH ?? "";
+};
+
 /** UI language (`th|en|ar`) → content language (`TH|EN|AR`). */
 export const toContentLang = (lang: "th" | "en" | "ar"): ContentLang => lang.toUpperCase() as ContentLang;
 

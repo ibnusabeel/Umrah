@@ -7,7 +7,7 @@ import { useI18n } from "@/components/system/I18nProvider";
 import { ArabicText } from "@/components/dua/ArabicText";
 import { DuaBookmarkButton } from "@/components/dua/DuaBookmarkButton";
 import { SITUATION_LABEL } from "@/components/dua/SituationChips";
-import { duaTitle, duaTranslation, duaTransliteration, pendingLangNameKey, toContentLang } from "@/lib/content";
+import { duaAttribution, duaTitle, duaTranslation, duaTransliteration, pendingLangNameKey, toContentLang } from "@/lib/content";
 import { highlightSegments, normalizeQuery } from "@/lib/search";
 import type { Dua } from "@/lib/schemas";
 import { routes } from "@/lib/routes";
@@ -43,6 +43,7 @@ export function DuaCard({ dua, query = "", className }: DuaCardProps) {
   const title = duaTitle(dua, contentLang);
   const translation = duaTranslation(dua, contentLang);
   const transliteration = duaTransliteration(dua);
+  const attribution = duaAttribution(dua, contentLang);
   const pendingKey = pendingLangNameKey(contentLang);
   const [expanded, setExpanded] = useState(false);
 
@@ -77,11 +78,21 @@ export function DuaCard({ dua, query = "", className }: DuaCardProps) {
         <div className="mt-3 rounded-sm border border-primary/10 bg-[linear-gradient(120deg,var(--c-primary-soft)_0%,var(--c-surface-tint)_72%,transparent_100%)] px-4 py-3">
           <ArabicText className={expanded ? "overflow-hidden" : "line-clamp-2 overflow-hidden"}>{dua.arabic}</ArabicText>
           {transliteration ? (
-            <p lang="th" className="mt-2 border-t border-line/60 pt-2 text-bodysm text-text-soft text-pretty">
-              {transliteration}
-            </p>
+            <>
+              <h4 className="mt-2 border-t border-line/60 pt-2 text-caption font-strong uppercase tracking-label text-text-muted">
+                {t("dua.transliteration")}
+              </h4>
+              <p data-testid="dua-transliteration" lang="th" className="mt-1 text-bodysm text-text-soft text-pretty">
+                {transliteration}
+              </p>
+            </>
           ) : null}
         </div>
+        {attribution ? (
+          <p data-testid="dua-attribution" className="mt-2 text-caption text-text-muted">
+            <Marked text={attribution} query={query} />
+          </p>
+        ) : null}
         {title.pending && pendingKey ? (
           <p className="mt-2 text-caption text-text-muted">{t("sys.content.pending", { lang: t(pendingKey) })}</p>
         ) : null}

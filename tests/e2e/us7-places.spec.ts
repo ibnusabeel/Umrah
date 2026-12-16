@@ -92,14 +92,23 @@ test.describe("US-7 Places", () => {
     // Requires the service worker + prepare walk; no SW is registered in this wave.
   });
 
-  test("US7-AC5 — an unavailable image shows a labelled fallback panel, never a broken icon", async ({ page }) => {
+  test("US7-AC5 — renders 2D illustrations + Google Maps action, and falls back cleanly when an image is unavailable", async ({
+    page,
+  }) => {
     for (const place of PLACES) {
       await open(page, `/places/${place.id}/`);
-      const fallback = page.getByTestId("illustration-fallback");
-      await expect(fallback).toBeVisible();
-      await expect(fallback).toContainText("ภาพสถานที่");
-      await expect(fallback.locator("img")).toHaveCount(0);
+      const art = page.getByTestId("illustration-frame").getByRole("img");
+      await expect(art).toBeVisible();
+      await expect.poll(() => art.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0);
+      await expect(page.getByTestId("place-map-button")).toBeVisible();
     }
+
+    await page.route("**/illustrations/places/**", (route) => route.abort());
+    await open(page, `/places/${PLACES[0].id}/`);
+    const fallback = page.getByTestId("illustration-fallback");
+    await expect(fallback).toBeVisible();
+    await expect(fallback).toContainText("ภาพสถานที่");
+    await expect(fallback.locator("img")).toHaveCount(0);
     await open(page, "/places/");
     await expect(page.getByTestId("place-card").first().getByTestId("illustration-fallback")).toBeVisible();
   });

@@ -343,7 +343,20 @@ export const adhkarById = byId(adhkarItems);
 export const searchIndex = {
   duas: duas.map((d) => ({
     id: d.id,
-    haystack: [d.titleTH, d.titleEN, d.titleAR, d.arabic, d.translationTH, d.translationEN, d.translationAR, d.situations.join(" ")]
+    haystack: [
+      d.titleTH,
+      d.titleEN,
+      d.titleAR,
+      d.arabic,
+      d.transliterationTH,
+      d.translationTH,
+      d.translationEN,
+      d.translationAR,
+      d.attributionTH,
+      d.attributionEN,
+      d.attributionAR,
+      d.situations.join(" "),
+    ]
       .filter(Boolean)
       .join(" ")
       .toLowerCase(),

@@ -18,6 +18,7 @@
     "/dua/dua-zamzam/",
     "/dua/dua-enter-masjid/",
     "/dua/dua-travel/",
+    "/dua/dua-visit-grave/",
     "/dua/dua-after-umrah/",
     "/dua/dua-sayyid-al-istighfar/",
     "/dua/dua-istighfar-short/",
@@ -289,7 +290,7 @@
     "/data/adhkar.json"
   ],
   "counts": {
-    "duas": 180,
+    "duas": 181,
     "places": 10,
     "lessons": 22
   }

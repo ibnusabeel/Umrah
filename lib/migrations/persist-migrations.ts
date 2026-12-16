@@ -117,7 +117,6 @@ export function salvageNotes(persisted: unknown): Partial<PersistedNotes> {
     seen.add(id);
     notes.push({ id, createdAt: stamp(n.createdAt) ?? stamp(n.updatedAt) ?? nowIso, updatedAt: stamp(n.updatedAt) ?? stamp(n.createdAt) ?? nowIso, text });
   }
-  notes.sort((a, b) => Date.parse(b.createdAt) - Date.parse(a.createdAt));
   return { notes };
 }
 

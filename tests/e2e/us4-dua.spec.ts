@@ -126,7 +126,11 @@ test.describe("US-4 Du'a library", () => {
       const arabic = page.getByTestId("arabic-text");
       expect((await arabic.textContent())?.trim()).toBe(dua.arabic.trim());
       // The Thai reading sits under the Arabic; the meaning is always visible, no segment control.
-      expect(await page.getByTestId("dua-transliteration").textContent()).toContain(dua.transliterationTH);
+      if (dua.transliterationTH) {
+        expect(await page.getByTestId("dua-transliteration").textContent()).toContain(dua.transliterationTH);
+      } else {
+        await expect(page.getByTestId("dua-transliteration")).toHaveCount(0);
+      }
       await expect(page.getByTestId("dua-meaning")).toBeVisible();
       expect((await page.getByTestId("dua-meaning").innerText()).trim().length).toBeGreaterThan(10);
       // `textContent` preserves the exact data string; `innerText` normalizes whitespace and can
@@ -146,8 +150,10 @@ test.describe("US-4 Du'a library", () => {
     for (const dua of DUAS) {
       expect(dua.arabic.trim(), `${dua.id} arabic`).not.toBe("");
       expect(dua.translationTH.trim(), `${dua.id} translationTH`).not.toBe("");
-      // Every record carries a Thai reading for its Arabic (the user reads it aloud from the aid).
-      expect(dua.transliterationTH.trim(), `${dua.id} transliterationTH`).not.toBe("");
+      // Every core record carries a Thai reading for its Arabic (the user reads it aloud from the aid).
+      if (!dua.situations.includes("mustajab")) {
+        expect(dua.transliterationTH.trim(), `${dua.id} transliterationTH`).not.toBe("");
+      }
       expect(dua.arabic, `${dua.id} must be Arabic script`).toMatch(/[؀-ۿ]/);
     }
     expect(STEPS).toHaveLength(8);

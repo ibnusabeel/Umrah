@@ -64,7 +64,11 @@ export function DuaLibrary() {
     [bySituation, matchedIds],
   );
   const mustajabGroup = useMemo(
-    () => results.filter((dua) => dua.situations.includes("mustajab")),
+    () => results.filter((dua) => dua.situations.includes("mustajab") && dua.id !== "dua-visit-grave"),
+    [results],
+  );
+  const graveGroup = useMemo(
+    () => results.filter((dua) => dua.id === "dua-visit-grave"),
     [results],
   );
 
@@ -211,6 +215,19 @@ export function DuaLibrary() {
         </div>
       ) : grouped ? (
         <div className="flex flex-col gap-5">
+          {graveGroup.length > 0 ? (
+            <section data-testid="dua-group" data-situation="grave">
+              <h2 className="mb-2 flex items-center gap-2 text-label font-strong text-text">
+                <span aria-hidden className="h-px w-4 shrink-0 bg-gold/60" />
+                <TermText as="heading" text={`${t("dua.situation.grave")} (${graveGroup.length})`} />
+              </h2>
+              <div className="flex flex-col gap-3">
+                {graveGroup.map((dua) => (
+                  <DuaCard key={`grave-${dua.id}`} dua={dua} />
+                ))}
+              </div>
+            </section>
+          ) : null}
           {mustajabGroup.length > 0 ? (
             <section data-testid="dua-group" data-situation="mustajab">
               <h2 className="mb-2 flex items-center gap-2 text-label font-strong text-text">
@@ -225,7 +242,9 @@ export function DuaLibrary() {
             </section>
           ) : null}
           {SITUATION.filter((entry) => entry !== "mustajab").map((entry) => {
-            const group = results.filter((dua) => dua.situations.includes(entry));
+            const group = entry === "forgiveness"
+              ? results.filter((dua) => dua.situations.includes(entry) && dua.id !== "dua-visit-grave")
+              : results.filter((dua) => dua.situations.includes(entry));
             if (group.length === 0) return null;
             return (
               <section key={entry} data-testid="dua-group" data-situation={entry}>

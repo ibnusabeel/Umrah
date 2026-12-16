@@ -180,7 +180,7 @@ export const PLACE_PLAN: Record<PlaceId, string | null> = {
   "place-rukn-yamani": "dua-between-corners",
   "place-zamzam": "dua-zamzam",
   "place-masjid-haram": "dua-enter-masjid",
-  "place-baqi": null,
+  "place-baqi": "dua-visit-grave",
 };
 
 /**

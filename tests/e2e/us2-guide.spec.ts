@@ -94,7 +94,7 @@ test.describe("US-2 Step guide", () => {
     await expect(page.getByRole("button", { name: TH.next })).toBeDisabled();
   });
 
-  test("US2-AC2 — every step renders title, explanation, recite text, done toggle and one badge"}, async ({
+  test("US2-AC2 — every step renders title, explanation, recite text, done toggle and one badge", async ({
     page,
   }) => {
     await gotoGuide(page, 1);

@@ -26,4 +26,10 @@ describe("doa-mustajab library extraction (/dua/)", () => {
   it("keeps the offline prep manifest synchronized with the full du'a library", () => {
     expect([...PREP_DUA_IDS]).toEqual(allDuas.map((dua) => dua.id));
   });
+
+  it("gives du'a #24 the family-righteousness purpose title and keeps nabi Ibrahim as its attribution", () => {
+    const dua24 = mustajabDuas.find((dua) => dua.id === "dua-mustajab-24");
+    expect(dua24?.titleTH).toContain("ดุอาอ์ขอให้ครอบครัวเราเป็นคนดี");
+    expect(dua24?.attributionTH).toContain("ดุอาอ์ของนบีอิบรอฮีม");
+  });
 });

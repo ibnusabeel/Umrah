@@ -6,7 +6,7 @@ import { ErrorState } from "@/components/system/ErrorState";
 import { ArabicText } from "@/components/dua/ArabicText";
 import { DuaBookmarkButton } from "@/components/dua/DuaBookmarkButton";
 import { MeaningBlock } from "@/components/dua/MeaningBlock";
-import { duaTitle, duaTranslation, duaTransliteration, pendingLangNameKey, toContentLang } from "@/lib/content";
+import { duaAttribution, duaTitle, duaTranslation, duaTransliteration, pendingLangNameKey, toContentLang } from "@/lib/content";
 import { duasById } from "@/lib/data";
 import { routes } from "@/lib/routes";
 
@@ -47,6 +47,7 @@ export function DuaDetailClient({ id, fromStep }: DuaDetailClientProps) {
   const title = duaTitle(dua, contentLang);
   const translation = duaTranslation(dua, contentLang);
   const transliteration = duaTransliteration(dua);
+  const attribution = duaAttribution(dua, contentLang);
   const pendingKey = pendingLangNameKey(contentLang);
   const backHref = fromStep ? routes.guide(fromStep) : routes.dua;
   const backLabel = fromStep ? t("guide.dua.backToStep", { n: fromStep }) : t("action.back");
@@ -72,14 +73,23 @@ export function DuaDetailClient({ id, fromStep }: DuaDetailClientProps) {
         <span aria-hidden className="absolute inset-x-5 top-0 h-px bg-[linear-gradient(90deg,transparent,var(--c-gold),transparent)] opacity-70" />
         <ArabicText size="detail">{dua.arabic}</ArabicText>
         {transliteration ? (
-          <div data-testid="dua-transliteration" className="mt-5 border-t border-line/60 pt-4">
+          <div className="mt-5 border-t border-line/60 pt-4">
             <h3 className="text-caption font-strong uppercase tracking-label text-text-muted">{t("dua.transliteration")}</h3>
-            <p lang="th" className="mt-1 max-w-[var(--measure-body)] text-body text-text text-pretty">
+            <p data-testid="dua-transliteration" lang="th" className="mt-1 max-w-[var(--measure-body)] text-body text-text text-pretty">
               {transliteration}
             </p>
           </div>
         ) : null}
       </div>
+
+      {attribution ? (
+        <div className="flex flex-col gap-1 border-s-2 border-primary/40 ps-4">
+          <p className="text-caption font-strong text-text-muted">{t("dua.attribution")}</p>
+          <p data-testid="dua-attribution" className="text-body font-strong text-text-soft">
+            {attribution}
+          </p>
+        </div>
+      ) : null}
 
       <div data-testid="dua-meaning" className="flex flex-col gap-1 border-s-2 border-gold ps-4">
         <MeaningBlock label={t("dua.meaning")} text={translation.value} textLang={lang} />

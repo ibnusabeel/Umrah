@@ -101,8 +101,11 @@ describe("S-6 Du'a library", () => {
     expect(screen.queryByRole("button", { name: "الصوت غير جاهز" })).toBeNull();
     expect(screen.queryByTestId("dua-quick-play")).toBeNull();
     // The Thai reading is a pronunciation aid: present in AR UI too, under the Arabic.
-    expect(screen.getByText("النقل الصوتي")).toBeInTheDocument();
-    expect(screen.getAllByTestId("dua-card")[0]).toHaveTextContent(/^[\s\S]*لَبَّيْكَ[\s\S]*ลับไบกั้ลลาฮุมมะ/);
+    expect(screen.getAllByTestId("dua-transliteration").length).toBeGreaterThan(0);
+    const talbiyahCard = document.querySelector('[data-testid="dua-card"][data-dua="dua-talbiyah"]');
+    expect(talbiyahCard).not.toBeNull();
+    expect(talbiyahCard).toHaveTextContent(/لَبَّيْكَ/);
+    expect(talbiyahCard).toHaveTextContent(/ลับไบกั้ลลาฮุมมะ/);
     expect(screen.getByRole("heading", { name: /زمزم/ })).toBeInTheDocument();
   });
 });

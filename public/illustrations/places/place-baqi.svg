@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <defs>
+    <linearGradient id="sky-bq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF5E4"/>
+      <stop offset="65%" stop-color="#F5E4BE"/>
+      <stop offset="100%" stop-color="#EAD3A3"/>
+    </linearGradient>
+    <linearGradient id="sand-bq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFE2C6"/>
+      <stop offset="100%" stop-color="#DFCCA6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="200" fill="url(#sky-bq)"/>
+
+  <!-- Peaceful morning sun glow -->
+  <circle cx="204" cy="48" r="24" fill="#FFFDF6" opacity="0.65"/>
+  <circle cx="204" cy="48" r="14" fill="#F7E3AE" stroke="#D9A738" stroke-width="1.5"/>
+
+  <!-- Distant Madinah skyline: Prophet's Mosque Green Dome & minaret on horizon -->
+  <g opacity="0.9">
+    <rect x="96" y="44" width="9" height="52" fill="#FFFDF6" stroke="#B7A37E" stroke-width="1.4"/>
+    <path d="M96 44 Q100.5 32 105 44 Z" fill="#0F5B46"/>
+    <line x1="100.5" y1="26" x2="100.5" y2="34" stroke="#B5851F" stroke-width="1.5"/>
+    <path d="M114 96 C114 72 130 60 144 56 C158 60 174 72 174 96 Z" fill="#0F5B46" stroke="#093F2F" stroke-width="1.6"/>
+    <line x1="144" y1="47" x2="144" y2="56" stroke="#B5851F" stroke-width="1.8"/>
+  </g>
+
+  <!-- Sandstone perimeter wall of Jannat al-Baqi -->
+  <rect x="0" y="92" width="320" height="22" fill="#F5ECD7" stroke="#B7A37E" stroke-width="1.8"/>
+  <g fill="#E5D5B5" stroke="#B7A37E" stroke-width="1.2">
+    <rect x="18" y="97" width="22" height="12" rx="6"/>
+    <rect x="54" y="97" width="22" height="12" rx="6"/>
+    <rect x="90" y="97" width="22" height="12" rx="6"/>
+    <rect x="126" y="97" width="22" height="12" rx="6"/>
+    <rect x="162" y="97" width="22" height="12" rx="6"/>
+    <rect x="198" y="97" width="22" height="12" rx="6"/>
+    <rect x="234" y="97" width="22" height="12" rx="6"/>
+    <rect x="270" y="97" width="22" height="12" rx="6"/>
+  </g>
+
+  <!-- Calm sandy earth grounds & central walkway -->
+  <rect x="0" y="114" width="320" height="86" fill="url(#sand-bq)"/>
+  <polygon points="146,114 174,114 206,200 114,200" fill="#F8F1E1" stroke="#D3C3A1" stroke-width="1.5"/>
+
+  <!-- Humble uncarved stone markers resting quietly in rows (authentic sunnah simplicity of Baqi) -->
+  <g fill="#C6B38E" stroke="#7D6C4E" stroke-width="1.6">
+    <!-- Left field rows -->
+    <path d="M82 136 Q87 125 92 136 Z"/>
+    <path d="M108 136 Q113 126 118 136 Z"/>
+    <path d="M130 136 Q134 127 138 136 Z"/>
+
+    <path d="M72 158 Q78 145 84 158 Z"/>
+    <path d="M98 158 Q104 146 110 158 Z"/>
+    <path d="M122 158 Q127 147 132 158 Z"/>
+
+    <path d="M64 182 Q71 167 78 182 Z"/>
+    <path d="M92 182 Q98 168 104 182 Z"/>
+
+    <!-- Right field rows -->
+    <path d="M182 136 Q186 127 190 136 Z"/>
+    <path d="M202 136 Q207 125 212 136 Z"/>
+    <path d="M228 136 Q233 126 238 136 Z"/>
+
+    <path d="M188 158 Q193 147 198 158 Z"/>
+    <path d="M212 158 Q218 145 224 158 Z"/>
+    <path d="M238 158 Q244 146 250 158 Z"/>
+
+    <path d="M216 182 Q222 168 228 182 Z"/>
+    <path d="M244 182 Q251 167 258 182 Z"/>
+  </g>
+
+  <!-- Gentle earth mound ridges under stones -->
+  <g stroke="#B7A37E" stroke-width="1.6" stroke-linecap="round">
+    <line x1="78" y1="137" x2="140" y2="137"/>
+    <line x1="68" y1="159" x2="134" y2="159"/>
+    <line x1="60" y1="183" x2="108" y2="183"/>
+    <line x1="180" y1="137" x2="242" y2="137"/>
+    <line x1="186" y1="159" x2="254" y2="159"/>
+    <line x1="212" y1="183" x2="262" y2="183"/>
+  </g>
+</svg>

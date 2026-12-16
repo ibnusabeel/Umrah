@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <defs>
+    <linearGradient id="bg-sf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF6E9"/>
+      <stop offset="100%" stop-color="#EFE4CA"/>
+    </linearGradient>
+    <linearGradient id="rock-sf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6F7E74"/>
+      <stop offset="100%" stop-color="#3E4E45"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="200" fill="url(#bg-sf)"/>
+
+  <!-- Domed Masa'a ceiling ribs -->
+  <path d="M56 164 V86 A104 82 0 0 1 264 86 V164" fill="#F5ECD7" stroke="#DFCFAF" stroke-width="2"/>
+  <path d="M84 164 V92 A76 62 0 0 1 236 92 V164" fill="#FBF6E9" stroke="#E6D9BF" stroke-width="1.8"/>
+
+  <!-- Background columns & arches of Safa rotunda -->
+  <g fill="#EFE3C8" stroke="#C8B692" stroke-width="1.8">
+    <rect x="46" y="86" width="14" height="78" rx="2"/>
+    <rect x="260" y="86" width="14" height="78" rx="2"/>
+    <rect x="82" y="96" width="11" height="68" rx="2"/>
+    <rect x="227" y="96" width="11" height="68" rx="2"/>
+  </g>
+  <rect x="43" y="82" width="20" height="6" rx="1.5" fill="#B5851F"/>
+  <rect x="257" y="82" width="20" height="6" rx="1.5" fill="#B5851F"/>
+
+  <!-- Emerald Sa'i start banner arch -->
+  <path d="M108 66 Q160 40 212 66" fill="none" stroke="#0F5B46" stroke-width="5" stroke-linecap="round"/>
+  <path d="M114 67 Q160 44 206 67" fill="none" stroke="#D2EAD9" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="160" cy="40" r="8" fill="#F7E3AE" stroke="#B5851F" stroke-width="2"/>
+  <circle cx="160" cy="40" r="3" fill="#0F5B46"/>
+
+  <!-- Polished marble floor -->
+  <rect x="0" y="162" width="320" height="38" fill="#FFFDF6"/>
+  <line x1="0" y1="162" x2="320" y2="162" stroke="#D3C3A1" stroke-width="2"/>
+
+  <!-- Mount Safa natural terraced stone hillock -->
+  <path d="M74 162 L96 126 L122 114 L148 92 L176 96 L202 116 L232 132 L248 162 Z" fill="url(#rock-sf)" stroke="#26332C" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Layered rock facets & highlights -->
+  <path d="M122 114 L144 130 L166 118 L186 134 L202 116" fill="none" stroke="#93A398" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98 144 L126 134 L154 148 L192 138 L224 150" fill="none" stroke="#26332C" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="148,92 165,108 176,96" fill="#88998E" opacity="0.65"/>
+
+  <!-- Protective low marble terrace ring around rock base -->
+  <path d="M66 164 Q160 174 254 164" fill="none" stroke="#C8B692" stroke-width="5" stroke-linecap="round"/>
+  <path d="M66 163 Q160 173 254 163" fill="none" stroke="#FFFDF6" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Sa'i departure path indicator pointing forward -->
+  <g transform="translate(160, 183)">
+    <line x1="-44" y1="0" x2="36" y2="0" stroke="#0F5B46" stroke-width="2.4" stroke-dasharray="5 5" stroke-linecap="round"/>
+    <polygon points="44,0 32,-6 32,6" fill="#B5851F" stroke="#17251F" stroke-width="1.2"/>
+    <circle cx="-44" cy="0" r="4.5" fill="#0F5B46" stroke="#FFFDF6" stroke-width="1.5"/>
+  </g>
+</svg>

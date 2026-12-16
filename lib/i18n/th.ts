@@ -154,6 +154,7 @@ export const th = {
   "dua.situation.talbiyah": "ตัลบิยะห์",
   "dua.situation.afterUmrah": "หลังอุมเราะห์",
   "dua.situation.travel": "เดินทาง",
+  "dua.situation.grave": "เยี่ยมกุโบร์",
   "dua.situation.mustajab": "มุสตะญาบ",
   "dua.situation.heart": "จิตใจ",
   "dua.situation.forgiveness": "ขออภัยโทษ",
@@ -170,6 +171,7 @@ export const th = {
   "dua.arabic": "อาหรับ",
   "dua.meaning": "ความหมาย",
   "dua.transliteration": "คำอ่าน",
+  "dua.attribution": "ที่มา / ผู้กล่าวดุอาอ์",
   "dua.expand": "อ่านเต็ม",
   "dua.collapse": "ย่อ",
   "dua.source": "แหล่งอ้างอิง: {source}",
@@ -339,6 +341,8 @@ export const th = {
   "place.noDua": "ไม่มีดุอาเฉพาะสำหรับที่นี่ — ทำตามคำแนะนำด้านบนได้เลย",
   "place.noDua.link": "คำถามที่พบบ่อยเกี่ยวกับที่นี่ ›",
   "place.image.fallback": "ภาพสถานที่",
+  "place.map.open": "เปิดใน Google Maps",
+  "place.map.aria": "เปิดแผนที่ {place} ใน Google Maps",
   "place.error": "เปิดข้อมูลสถานที่ไม่ได้ — ลองอีกครั้ง",
 
   // §Conditions & prohibitions (S-14)

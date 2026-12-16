@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <defs>
+    <linearGradient id="bg-bs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF6E9"/>
+      <stop offset="100%" stop-color="#EFE4CA"/>
+    </linearGradient>
+    <radialGradient id="halo-bs" cx="50%" cy="54%" r="44%">
+      <stop offset="0%" stop-color="#F7E3AE" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F7E3AE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silver-bs" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7FAF8"/>
+      <stop offset="45%" stop-color="#CEDAD5"/>
+      <stop offset="100%" stop-color="#8FA19A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="200" fill="url(#bg-bs)"/>
+  <circle cx="160" cy="108" r="88" fill="url(#halo-bs)"/>
+
+  <!-- Background sanctuary arches -->
+  <g fill="none" stroke="#E2D3B3" stroke-width="1.5">
+    <path d="M18 176 V92 Q42 64 66 92 V176"/>
+    <path d="M254 176 V92 Q278 64 302 92 V176"/>
+  </g>
+
+  <!-- Mataf marble floor perspective -->
+  <path d="M0 166 H320 V200 H0 Z" fill="#FFFDF6"/>
+  <path d="M0 166 H320" stroke="#D3C3A1" stroke-width="2"/>
+  <ellipse cx="160" cy="176" rx="118" ry="13" fill="none" stroke="#D2EAD9" stroke-width="4"/>
+  <path d="M84 182 Q160 194 236 182" fill="none" stroke="#0F5B46" stroke-width="2" stroke-dasharray="5 6"/>
+
+  <!-- Kaaba eastern corner walls (2-plane isometric corner) -->
+  <!-- Left wall plane -->
+  <polygon points="82,22 160,34 160,164 82,152" fill="#1B2B24" stroke="#17251F" stroke-width="2"/>
+  <!-- Right wall plane -->
+  <polygon points="160,34 238,22 238,152 160,164" fill="#121E19" stroke="#17251F" stroke-width="2"/>
+
+  <!-- Marble Shadharwan base skirt -->
+  <polygon points="76,152 160,166 160,156 82,144" fill="#F3E9D4" stroke="#C5B38E" stroke-width="1.6"/>
+  <polygon points="160,166 244,152 238,144 160,156" fill="#E6D9BF" stroke="#C5B38E" stroke-width="1.6"/>
+
+  <!-- Golden Hizam embroidered band across top -->
+  <polygon points="82,42 160,54 160,72 82,60" fill="#B5851F"/>
+  <polygon points="160,54 238,42 238,60 160,72" fill="#9A6F16"/>
+  <path d="M88 51 L154 61 M94 56 L148 64" stroke="#F7E3AE" stroke-width="2" stroke-linecap="round"/>
+  <path d="M166 61 L232 51 M172 64 L226 56" stroke="#F7E3AE" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Vertical corner seam & gold medallion -->
+  <line x1="160" y1="34" x2="160" y2="156" stroke="#2D4239" stroke-width="2"/>
+  <circle cx="132" cy="84" r="7" fill="#17251F" stroke="#B5851F" stroke-width="2"/>
+  <circle cx="188" cy="84" r="7" fill="#121E19" stroke="#B5851F" stroke-width="2"/>
+
+  <!-- Silver bezel frame of Al-Hajar al-Aswad at the corner -->
+  <ellipse cx="160" cy="118" rx="25" ry="30" fill="#0A1511" opacity="0.28"/>
+  <ellipse cx="160" cy="115" rx="23" ry="28" fill="url(#silver-bs)" stroke="#5A6B60" stroke-width="2.2"/>
+  <ellipse cx="160" cy="115" rx="18" ry="22.5" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <ellipse cx="160" cy="116" rx="13.5" ry="17" fill="#231815" stroke="#4F5E57" stroke-width="1.5"/>
+  <!-- Sacred stone fragments & sheen inside bezel -->
+  <ellipse cx="160" cy="117" rx="10" ry="13" fill="#0E0B0A"/>
+  <g fill="#3C2822">
+    <circle cx="157" cy="112" r="2.3"/>
+    <circle cx="163" cy="115" r="2"/>
+    <circle cx="158" cy="121" r="2.2"/>
+    <circle cx="163" cy="122" r="1.6"/>
+  </g>
+  <path d="M148 101 Q154 95 164 96" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Tawaf start alignment marker on floor -->
+  <circle cx="160" cy="176" r="4.5" fill="#0F5B46" stroke="#FFFDF6" stroke-width="1.8"/>
+</svg>

@@ -54,7 +54,7 @@ beforeEach(() => {
 });
 
 describe("S-12 places list", () => {
-  it("renders every curated place with Thai and Arabic names and a labelled fallback", async () => {
+  it("renders every curated place with Thai and Arabic names, a 2D illustration and Google Maps button", async () => {
     renderWithLang(<PlacesPage />);
     const cards = await screen.findAllByTestId("place-card");
     expect(cards).toHaveLength(10);
@@ -78,7 +78,12 @@ describe("S-12 places list", () => {
     expect(cards[4]).toHaveTextContent("กะอ์บะฮ์");
     expect(cards[8]).toHaveTextContent("เราฎอฮ์");
     expect(cards[9]).toHaveTextContent("ญันนะตุลบะกีอ์");
-    for (const card of cards) expect(card).toHaveTextContent("ภาพสถานที่");
+    for (const card of cards) {
+      expect(within(card).getByTestId("illustration-frame")).toBeInTheDocument();
+      const src = decodeURIComponent(within(card).getByRole("img").getAttribute("src") ?? "");
+      expect(src).toMatch(/\/illustrations\/places\/place-[a-z-]+\.svg/);
+      expect(within(card).getByTestId("place-card-map")).toHaveTextContent("เปิดใน Google Maps");
+    }
   });
 
   it("uses the Arabic deck names as the primary names in AR UI", async () => {
@@ -185,8 +190,35 @@ describe("S-13 place detail", () => {
     expect(hoisted.push).toHaveBeenCalledWith("/places/");
   });
 
-  it("renders the labelled illustration fallback instead of a broken image", () => {
+  it("renders the 2D illustration and falls back to the labelled placeholder on image error", () => {
     renderWithLang(<PlaceDetail id="place-safa" />);
+    expect(screen.getByTestId("illustration-frame")).toBeInTheDocument();
+    const img = screen.getByRole("img");
+    expect(decodeURIComponent(img.getAttribute("src") ?? "")).toContain("/illustrations/places/place-safa.svg");
+    fireEvent.error(img);
     expect(screen.getByTestId("illustration-fallback")).toHaveTextContent("ภาพสถานที่");
+  });
+
+  it("opens Google Maps in a new tab from both card and detail buttons", async () => {
+    const openSpy = vi.spyOn(window, "open").mockImplementation(() => null);
+    const list = renderWithLang(<PlacesPage />);
+    const cards = await screen.findAllByTestId("place-card");
+    fireEvent.click(within(cards[0]).getByTestId("place-card-map"));
+    expect(openSpy).toHaveBeenCalledWith(
+      "https://www.google.com/maps/search/?api=1&query=21.422478,39.826256",
+      "_blank",
+      "noopener,noreferrer",
+    );
+    list.unmount();
+
+    openSpy.mockClear();
+    renderWithLang(<PlaceDetail id="place-safa" />);
+    fireEvent.click(screen.getByTestId("place-map-button"));
+    expect(openSpy).toHaveBeenCalledWith(
+      "https://www.google.com/maps/search/?api=1&query=21.421944,39.827306",
+      "_blank",
+      "noopener,noreferrer",
+    );
+    openSpy.mockRestore();
   });
 });

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <defs>
+    <linearGradient id="bg-mh" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF5E6"/>
+      <stop offset="100%" stop-color="#EDE0C4"/>
+    </linearGradient>
+    <radialGradient id="halo-mh" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#F7E3AE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F7E3AE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="320" height="200" fill="url(#bg-mh)"/>
+  <circle cx="160" cy="108" r="96" fill="url(#halo-mh)"/>
+
+  <!-- Soft Makkah mountain silhouettes -->
+  <path d="M0 132 Q46 102 96 124 Q160 98 226 124 Q276 100 320 130 V160 H0 Z" fill="#E6D8BA" opacity="0.65"/>
+
+  <!-- Twin Haram Minarets (within x=78..242 so both stay visible in 1:1 card crop too!) -->
+  <!-- Left Minaret -->
+  <g stroke="#8C7A5B" stroke-width="1.6">
+    <rect x="82" y="54" width="16" height="84" fill="#FFFDF6"/>
+    <rect x="79" y="78" width="22" height="6" rx="1.5" fill="#D2EAD9" stroke="#0F5B46"/>
+    <rect x="80" y="50" width="20" height="6" rx="1.5" fill="#C69225" stroke="#6E4C08"/>
+    <rect x="85" y="34" width="10" height="16" fill="#F5ECD7"/>
+    <path d="M85 34 Q90 22 95 34 Z" fill="#0F5B46" stroke="#17251F"/>
+    <line x1="90" y1="16" x2="90" y2="25" stroke="#B5851F" stroke-width="1.8"/>
+    <circle cx="90" cy="15" r="2.2" fill="#B5851F" stroke="none"/>
+  </g>
+
+  <!-- Right Minaret -->
+  <g stroke="#8C7A5B" stroke-width="1.6">
+    <rect x="222" y="54" width="16" height="84" fill="#FFFDF6"/>
+    <rect x="219" y="78" width="22" height="6" rx="1.5" fill="#D2EAD9" stroke="#0F5B46"/>
+    <rect x="220" y="50" width="20" height="6" rx="1.5" fill="#C69225" stroke="#6E4C08"/>
+    <rect x="225" y="34" width="10" height="16" fill="#F5ECD7"/>
+    <path d="M225 34 Q230 22 235 34 Z" fill="#0F5B46" stroke="#17251F"/>
+    <line x1="230" y1="16" x2="230" y2="25" stroke="#B5851F" stroke-width="1.8"/>
+    <circle cx="230" cy="15" r="2.2" fill="#B5851F" stroke="none"/>
+  </g>
+
+  <!-- Outer wing arcades -->
+  <rect x="14" y="106" width="66" height="36" fill="#F5ECD7" stroke="#B7A37E" stroke-width="1.6"/>
+  <rect x="240" y="106" width="66" height="36" fill="#F5ECD7" stroke="#B7A37E" stroke-width="1.6"/>
+  <g fill="#E3D4B4">
+    <path d="M24 142 V120 Q32 112 40 120 V142 Z"/>
+    <path d="M50 142 V120 Q58 112 66 120 V142 Z"/>
+    <path d="M254 142 V120 Q262 112 270 120 V142 Z"/>
+    <path d="M280 142 V120 Q288 112 296 120 V142 Z"/>
+  </g>
+
+  <!-- Central Masjid al-Haram courtyard colonnade & domes -->
+  <g fill="#F3E9D4" stroke="#B7A37E" stroke-width="1.5">
+    <path d="M104 98 Q115 86 126 98 Z"/>
+    <path d="M128 98 Q139 86 150 98 Z"/>
+    <path d="M170 98 Q181 86 192 98 Z"/>
+    <path d="M194 98 Q205 86 216 98 Z"/>
+  </g>
+  <rect x="98" y="98" width="124" height="44" fill="#FFFDF6" stroke="#9B8763" stroke-width="1.8"/>
+  <!-- Crenellations & emerald frieze -->
+  <rect x="98" y="102" width="124" height="5" fill="#D2EAD9"/>
+  <g fill="#EFE3C8" stroke="#B7A37E" stroke-width="1.3">
+    <path d="M106 142 V118 Q115 109 124 118 V142 Z"/>
+    <path d="M196 142 V118 Q205 109 214 118 V142 Z"/>
+  </g>
+
+  <!-- White marble plaza & Mataf rings -->
+  <rect x="0" y="142" width="320" height="58" fill="#FFFDF6"/>
+  <line x1="0" y1="142" x2="320" y2="142" stroke="#C8B692" stroke-width="2"/>
+  <ellipse cx="160" cy="164" rx="88" ry="18" fill="none" stroke="#D2EAD9" stroke-width="5"/>
+  <ellipse cx="160" cy="164" rx="64" ry="12" fill="none" stroke="#0F5B46" stroke-width="1.6" stroke-dasharray="4 5"/>
+
+  <!-- The Kaaba at the heart of the sanctuary -->
+  <rect x="142" y="114" width="36" height="38" rx="1.5" fill="#17251F" stroke="#0A1511" stroke-width="1.8"/>
+  <rect x="142" y="123" width="36" height="5" fill="#C69225"/>
+  <rect x="163" y="133" width="7" height="13" fill="#E8C060"/>
+</svg>

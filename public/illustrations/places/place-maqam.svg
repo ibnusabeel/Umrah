@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <defs>
+    <linearGradient id="bg-mq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF6E9"/>
+      <stop offset="100%" stop-color="#EFE3C8"/>
+    </linearGradient>
+    <radialGradient id="halo-mq" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#F7E3AE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F7E3AE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold-mq" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3D078"/>
+      <stop offset="55%" stop-color="#C69225"/>
+      <stop offset="100%" stop-color="#8F6511"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="200" fill="url(#bg-mq)"/>
+  <circle cx="160" cy="96" r="88" fill="url(#halo-mq)"/>
+
+  <!-- Soft Masjid arcade silhouette in background -->
+  <g fill="none" stroke="#DFCFAF" stroke-width="1.6">
+    <path d="M20 166 V98 Q46 68 72 98 V166"/>
+    <path d="M72 166 V98 Q98 68 124 98 V166"/>
+    <path d="M196 166 V98 Q222 68 248 98 V166"/>
+    <path d="M248 166 V98 Q274 68 300 98 V166"/>
+  </g>
+
+  <!-- Marble courtyard floor -->
+  <rect x="0" y="166" width="320" height="34" fill="#FFFDF6"/>
+  <line x1="0" y1="166" x2="320" y2="166" stroke="#D3C3A1" stroke-width="2"/>
+  <ellipse cx="160" cy="176" rx="74" ry="9" fill="#E6D9BF" opacity="0.55"/>
+
+  <!-- Marble octagonal pedestal base -->
+  <polygon points="108,160 212,160 220,173 100,173" fill="#F3E9D4" stroke="#B7A37E" stroke-width="2"/>
+  <rect x="116" y="144" width="88" height="16" rx="2" fill="#FFFDF6" stroke="#B7A37E" stroke-width="2"/>
+  <rect x="122" y="136" width="76" height="8" fill="url(#gold-mq)" stroke="#6E4C08" stroke-width="1.6"/>
+
+  <!-- Crystal glass & golden lattice cage -->
+  <polygon points="124,78 196,78 192,136 128,136" fill="#E6F2F5" stroke="#8F6511" stroke-width="2"/>
+  <!-- Sacred stone & footprint glow inside crystal -->
+  <rect x="145" y="114" width="30" height="18" rx="5" fill="#DFCFAF" stroke="#9B8763" stroke-width="1.5"/>
+  <ellipse cx="155" cy="121" rx="3.4" ry="5.5" fill="#B5851F" opacity="0.7"/>
+  <ellipse cx="165" cy="121" rx="3.4" ry="5.5" fill="#B5851F" opacity="0.7"/>
+
+  <!-- Ornate golden vertical columns & lattice arches -->
+  <rect x="124" y="78" width="7" height="58" fill="url(#gold-mq)" stroke="#6E4C08" stroke-width="1.4"/>
+  <rect x="156.5" y="78" width="7" height="58" fill="url(#gold-mq)" stroke="#6E4C08" stroke-width="1.4"/>
+  <rect x="189" y="78" width="7" height="58" fill="url(#gold-mq)" stroke="#6E4C08" stroke-width="1.4"/>
+  <path d="M131 94 Q143.75 82 156.5 94" fill="none" stroke="#8F6511" stroke-width="2"/>
+  <path d="M163.5 94 Q176.25 82 189 94" fill="none" stroke="#8F6511" stroke-width="2"/>
+  <line x1="143.75" y1="87" x2="143.75" y2="136" stroke="#B5851F" stroke-width="1.4" opacity="0.8"/>
+  <line x1="176.25" y1="87" x2="176.25" y2="136" stroke="#B5851F" stroke-width="1.4" opacity="0.8"/>
+
+  <!-- Entablature & calligraphy frieze -->
+  <polygon points="118,66 202,66 198,78 122,78" fill="url(#gold-mq)" stroke="#6E4C08" stroke-width="1.8"/>
+  <line x1="128" y1="72" x2="192" y2="72" stroke="#FFF8DF" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- Ribbed golden dome -->
+  <path d="M124 66 C124 38 144 28 160 24 C176 28 196 38 196 66 Z" fill="url(#gold-mq)" stroke="#6E4C08" stroke-width="2"/>
+  <path d="M143 66 C144 44 152 32 160 25" fill="none" stroke="#FFF4CC" stroke-width="1.5" opacity="0.75"/>
+  <path d="M177 66 C176 44 168 32 160 25" fill="none" stroke="#7A540B" stroke-width="1.5" opacity="0.65"/>
+
+  <!-- Finial spire & crescent -->
+  <line x1="160" y1="12" x2="160" y2="24" stroke="#6E4C08" stroke-width="2.2"/>
+  <circle cx="160" cy="19" r="2.6" fill="#F7E3AE" stroke="#6E4C08" stroke-width="1.2"/>
+  <path d="M155 11 A5.5 5.5 0 1 0 165 11 A4.2 4.2 0 1 1 155 11 Z" fill="#B5851F" stroke="#6E4C08" stroke-width="1"/>
+</svg>

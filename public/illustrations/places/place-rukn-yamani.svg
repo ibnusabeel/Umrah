@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <defs>
+    <linearGradient id="bg-ry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF6E9"/>
+      <stop offset="100%" stop-color="#EFE3C7"/>
+    </linearGradient>
+    <radialGradient id="halo-ry" cx="50%" cy="56%" r="44%">
+      <stop offset="0%" stop-color="#D2EAD9" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#D2EAD9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="320" height="200" fill="url(#bg-ry)"/>
+  <circle cx="160" cy="112" r="88" fill="url(#halo-ry)"/>
+
+  <!-- Background sanctuary arches -->
+  <g fill="none" stroke="#E2D3B3" stroke-width="1.5">
+    <path d="M22 168 V96 Q46 68 70 96 V168"/>
+    <path d="M250 168 V96 Q274 68 298 96 V168"/>
+  </g>
+
+  <!-- Mataf marble floor & arc leading from Rukn Yamani toward Black Stone -->
+  <rect x="0" y="164" width="320" height="36" fill="#FFFDF6"/>
+  <line x1="0" y1="164" x2="320" y2="164" stroke="#D3C3A1" stroke-width="2"/>
+  <path d="M92 178 Q160 194 236 176" fill="none" stroke="#D2EAD9" stroke-width="7" stroke-linecap="round"/>
+  <path d="M96 178 Q160 194 230 177" fill="none" stroke="#0F5B46" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round"/>
+  <polygon points="240,175 228,172 231,183" fill="#B5851F" stroke="#17251F" stroke-width="1.2"/>
+
+  <!-- Kaaba southern corner (Rukn Yamani) -->
+  <!-- Left Kiswah plane -->
+  <polygon points="86,24 160,36 160,158 86,146" fill="#1C2C25" stroke="#14201B" stroke-width="2"/>
+  <!-- Right Kiswah plane -->
+  <polygon points="160,36 234,24 234,146 160,158" fill="#14201B" stroke="#14201B" stroke-width="2"/>
+
+  <!-- Golden Hizam belt -->
+  <polygon points="86,44 160,56 160,72 86,60" fill="#C69225"/>
+  <polygon points="160,56 234,44 234,60 160,72" fill="#A37617"/>
+  <line x1="94" y1="53" x2="152" y2="62.5" stroke="#F7E3AE" stroke-width="2" stroke-dasharray="7 4"/>
+  <line x1="168" y1="62.5" x2="226" y2="53" stroke="#F7E3AE" stroke-width="2" stroke-dasharray="7 4"/>
+
+  <!-- Exposed sacred Yemeni corner stone block & Shadharwan marble skirt -->
+  <polygon points="80,148 160,164 160,152 86,138" fill="#F3E9D4" stroke="#B7A37E" stroke-width="1.6"/>
+  <polygon points="160,164 240,148 234,138 160,152" fill="#E6D9BF" stroke="#B7A37E" stroke-width="1.6"/>
+
+  <!-- Exposed stone corner joint at Rukn Yamani (unadorned ancient granite block) -->
+  <polygon points="148,108 160,111 160,152 148,149" fill="#5C5346" stroke="#2D2822" stroke-width="1.6"/>
+  <polygon points="160,111 172,108 172,149 160,152" fill="#463E34" stroke="#2D2822" stroke-width="1.6"/>
+  <line x1="148" y1="122" x2="160" y2="125" stroke="#857968" stroke-width="1.4"/>
+  <line x1="160" y1="125" x2="172" y2="122" stroke="#706556" stroke-width="1.4"/>
+  <line x1="148" y1="136" x2="160" y2="139" stroke="#857968" stroke-width="1.4"/>
+  <line x1="160" y1="139" x2="172" y2="136" stroke="#706556" stroke-width="1.4"/>
+
+  <!-- Gold corner trim above the stone -->
+  <line x1="160" y1="36" x2="160" y2="111" stroke="#C69225" stroke-width="2.4" stroke-dasharray="4 4"/>
+  <!-- Soft touch highlight ring -->
+  <circle cx="160" cy="129" r="17" fill="none" stroke="#F7E3AE" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>

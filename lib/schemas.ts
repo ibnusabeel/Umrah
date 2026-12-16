@@ -77,6 +77,9 @@ export const duaSchema = z
     translationTH: requiredText,
     translationEN: optionalText,
     translationAR: optionalText,
+    attributionTH: optionalText,
+    attributionEN: optionalText,
+    attributionAR: optionalText,
     /** Clip id (v1: == du'a id) or null when no clip is sourced (K-002 / US-4 edge case). */
     audioRef: z.string().regex(/^[a-z0-9-]+$/).nullable(),
     durationSec: z.number().int().min(1).optional(),
@@ -123,6 +126,7 @@ export const placeSchema = z
     guidanceAR: optionalText,
     noDuaQaRef: z.enum(QA_CATEGORY).nullable(),
     illustration: assetPath.optional(),
+    mapUrl: z.string().url().startsWith("https://www.google.com/maps/").optional(),
   })
   .strict()
   .superRefine((p, ctx) => {

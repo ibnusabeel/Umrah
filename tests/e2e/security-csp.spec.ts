@@ -51,6 +51,9 @@ test.describe("CSP & hydration", () => {
     const origin = new URL(process.env.PW_BASE_URL ?? "http://127.0.0.1:4173").origin;
     const requests: string[] = [];
     page.on("request", (request) => requests.push(request.url()));
+    await page.addInitScript(() => {
+      window.localStorage.setItem("umrah-install-popup-dismissed-v1", "1");
+    });
 
     await page.goto("/");
     await waitForHydrated(page);

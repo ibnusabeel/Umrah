@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <defs>
+    <linearGradient id="bg-mw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF6E9"/>
+      <stop offset="100%" stop-color="#EFE3C8"/>
+    </linearGradient>
+    <linearGradient id="stone-mw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="55%" stop-color="#EDE0C5"/>
+      <stop offset="100%" stop-color="#CEBC98"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="200" fill="url(#bg-mw)"/>
+
+  <!-- Masa'a twin-corridor colonnade arches receding -->
+  <g fill="#F5ECD7" stroke="#D5C4A1" stroke-width="1.8">
+    <path d="M22 162 V88 Q50 58 78 88 V162 Z"/>
+    <path d="M88 162 V80 Q124 46 160 80 V162 Z"/>
+    <path d="M160 162 V80 Q196 46 232 80 V162 Z"/>
+    <path d="M242 162 V88 Q270 58 298 88 V162 Z"/>
+  </g>
+
+  <!-- Green Mildayn light accent band along arcade -->
+  <rect x="88" y="64" width="144" height="6" rx="3" fill="#D2EAD9" stroke="#0F5B46" stroke-width="1.4"/>
+
+  <!-- Hanging golden sanctuary lantern & 7th-trip emblem -->
+  <line x1="160" y1="16" x2="160" y2="34" stroke="#B5851F" stroke-width="2"/>
+  <polygon points="152,34 168,34 172,46 160,56 148,46" fill="#F7E3AE" stroke="#B5851F" stroke-width="2"/>
+  <circle cx="160" cy="44" r="3.5" fill="#B5851F"/>
+
+  <!-- Marble columns -->
+  <g fill="#FFFDF6" stroke="#C5B38E" stroke-width="1.8">
+    <rect x="82" y="82" width="12" height="80" rx="2"/>
+    <rect x="154" y="82" width="12" height="46" rx="2"/>
+    <rect x="226" y="82" width="12" height="80" rx="2"/>
+  </g>
+  <g fill="#B5851F">
+    <rect x="80" y="78" width="16" height="5" rx="1"/>
+    <rect x="152" y="78" width="16" height="5" rx="1"/>
+    <rect x="224" y="78" width="16" height="5" rx="1"/>
+  </g>
+
+  <!-- Marble floor -->
+  <rect x="0" y="162" width="320" height="38" fill="#FFFDF6"/>
+  <line x1="0" y1="162" x2="320" y2="162" stroke="#D3C3A1" stroke-width="2"/>
+
+  <!-- Mount Marwa smooth pale limestone/marble outcrop -->
+  <path d="M76 162 C88 134 112 112 142 106 C158 103 176 104 196 114 C218 125 234 142 244 162 Z" fill="url(#stone-mw)" stroke="#9B8763" stroke-width="2.2"/>
+  <path d="M104 146 Q138 124 176 128 Q204 132 222 148" fill="none" stroke="#C5B38E" stroke-width="2" stroke-linecap="round"/>
+  <path d="M126 118 Q156 110 184 118" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Seven-lap completion dots along the foreground marble border -->
+  <g transform="translate(160, 181)">
+    <line x1="-54" y1="0" x2="54" y2="0" stroke="#D2EAD9" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="-54" cy="0" r="3.2" fill="#0F5B46"/>
+    <circle cx="-36" cy="0" r="3.2" fill="#0F5B46"/>
+    <circle cx="-18" cy="0" r="3.2" fill="#0F5B46"/>
+    <circle cx="0" cy="0" r="3.2" fill="#0F5B46"/>
+    <circle cx="18" cy="0" r="3.2" fill="#0F5B46"/>
+    <circle cx="36" cy="0" r="3.2" fill="#0F5B46"/>
+    <circle cx="54" cy="0" r="5" fill="#B5851F" stroke="#17251F" stroke-width="1.4"/>
+  </g>
+</svg>
