@@ -20,8 +20,10 @@ import rawTerms from "@/data/terms.json";
 import rawAudio from "@/data/audio-manifest.json";
 import rawJanazah from "@/data/janazah.json";
 import rawAdhkar from "@/data/adhkar.json";
+import rawArticles from "@/data/articles.json";
 import {
   adhkarFileSchema,
+  articlesFileSchema,
   audioManifestFileSchema,
   conditionsFileSchema,
   duasFileSchema,
@@ -33,6 +35,8 @@ import {
   termsFileSchema,
   type AdhkarFile,
   type AdhkarItem,
+  type Article,
+  type ArticlesFile,
   type AudioManifestItem,
   type Condition,
   type Dua,
@@ -62,6 +66,8 @@ import {
 export type {
   AdhkarFile,
   AdhkarItem,
+  Article,
+  ArticlesFile,
   AudioManifestItem,
   Condition,
   Dua,
@@ -244,6 +250,7 @@ export function validateAll(): ValidationResult {
   const audio = parseWith("audio-manifest.json", audioManifestFileSchema, rawAudio);
   const janazah = parseWith("janazah.json", janazahFileSchema, rawJanazah);
   const adhkar = parseWith("adhkar.json", adhkarFileSchema, rawAdhkar);
+  const articles = parseWith("articles.json", articlesFileSchema, rawArticles);
 
   const violations = [
     ...steps.violations,
@@ -256,6 +263,7 @@ export function validateAll(): ValidationResult {
     ...audio.violations,
     ...janazah.violations,
     ...adhkar.violations,
+    ...articles.violations,
   ];
   // Cross-file rules need shape-valid records in the strictest sense; run them regardless so one
   // run lists content AND reference problems (they only read well-typed fields).
@@ -290,6 +298,7 @@ export function draftViolations(): string[] {
     ["audio-manifest.json", rawAudio],
     ["janazah.json", rawJanazah],
     ["adhkar.json", rawAdhkar],
+    ["articles.json", rawArticles],
   ].flatMap(([file, data]) => draftSentinelViolations(data).map((v) => `${file} ${v}`));
 }
 
@@ -338,6 +347,9 @@ export const audioById = byId(audioManifest);
 export const janazahStepById = byId(janazahSteps);
 export const janazahAnnouncementById = byId(janazahAnnouncements);
 export const adhkarById = byId(adhkarItems);
+/** Long-form reflective articles shown on /learn. */
+export const articles: Article[] = rawArticles.items as Article[];
+export const articlesById = byId(articles);
 
 /** Search haystacks: lowercase TH + EN (+ AR for Q&A) built once (AP-4/AP-6). */
 export const searchIndex = {
@@ -376,8 +388,8 @@ export const searchIndex = {
 export const duaIds = (): { id: string }[] => duas.map((d) => ({ id: d.id }));
 export const placeIds = (): { id: PlaceId }[] => places.map((p) => ({ id: p.id }));
 export const lessonIds = (): { id: string }[] => lessons.map((l) => ({ id: l.id }));
+export const articleIds = (): { id: string }[] => articles.map((a) => ({ id: a.id }));
 
 export const getStep = (stepNo: number): Step | undefined => steps.find((s) => s.stepNo === stepNo);
-
 
 

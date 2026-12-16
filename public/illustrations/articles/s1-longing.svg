@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img">
+<title>จุดไฟแห่งความคิดถึง</title>
+<rect width="200" height="150" fill="#F8F2E1"/>
+<rect x="1" y="1" width="198" height="148" fill="none" stroke="#E6D9BF" stroke-width="2"/>
+<path d="M0 128 H200" stroke="#D3C3A1" stroke-width="2"/>
+<path d="M112 150 L128 128 H168 L184 150 Z" fill="#F3E9D4"/>
+<rect x="156" y="94" width="22" height="30" fill="#17251F"/>
+<rect x="156" y="101" width="22" height="4" fill="#B5851F"/>
+<rect x="163" y="109" width="7" height="11" fill="#B5851F"/>
+<circle cx="82" cy="84" r="38" fill="#F7E3AE" opacity="0.5"/>
+<path d="M82 126 C46 100 40 64 64 54 C74 50 80 58 82 66 C84 58 90 50 100 54 C124 64 118 100 82 126 Z" fill="#DFA78D"/>
+<path d="M82 110 C70 98 68 84 76 76 C79 82 81 84 82 88 C84 82 88 78 90 74 C96 84 94 98 82 110 Z" fill="#B5851F"/>
+<path d="M82 104 C76 98 76 90 81 84 C84 90 86 94 82 104 Z" fill="#F7E3AE"/>
+<path d="M26 34 V24" stroke="#B5851F" stroke-width="2"/>
+<rect x="21" y="24" width="10" height="14" rx="2" fill="#0F5B46"/>
+<circle cx="26" cy="31" r="3" fill="#F7E3AE"/>
+<circle cx="26" cy="31" r="10" fill="#F7E3AE" opacity="0.4"/>
+<path d="M120 62 h4 M122 60 v4 M138 44 h3 M139.5 42.5 v3" stroke="#B5851F" stroke-width="1.5"/>
+</svg>

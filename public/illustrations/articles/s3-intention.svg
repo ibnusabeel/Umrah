@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img">
+<title>เหนียตที่ยิ่งใหญ่เพื่อการกลับคืน</title>
+<rect width="200" height="150" fill="#F8F2E1"/>
+<rect x="1" y="1" width="198" height="148" fill="none" stroke="#E6D9BF" stroke-width="2"/>
+<path d="M100 132 C70 110 58 96 58 112 L36 128 V138 H164 V128 L142 112 C142 96 130 110 100 132 Z" fill="#0F5B46"/>
+<path d="M100 128 C76 104 60 98 56 112 L40 124 H160 L144 112 C140 98 124 104 100 128 Z" fill="#FFFDF6" stroke="#D3C3A1" stroke-width="2"/>
+<path d="M56 112 L40 124 V132 L56 120 Z" fill="#F3E9D4"/>
+<path d="M144 112 L160 124 V132 L144 120 Z" fill="#F3E9D4"/>
+<path d="M100 112 V128" stroke="#D3C3A1" stroke-width="2"/>
+<path d="M66 114 H88 M66 120 H92 M110 114 H134 M110 120 H128" stroke="#D3C3A1" stroke-width="2" stroke-linecap="round"/>
+<path d="M138 62 L162 54 L156 60 L164 62 L140 70 Z" fill="#B5851F"/>
+<circle cx="100" cy="46" r="22" fill="#F7E3AE" opacity="0.5"/>
+<path d="M100 62 C86 52 86 38 94 35 C98 34 100 38 100 42 C100 38 102 34 106 35 C114 38 114 52 100 62 Z" fill="#DFA78D"/>
+<path d="M60 50 h3 M61.5 48.5 v3 M146 40 h3 M147.5 38.5 v3 M120 80 h3 M121.5 78.5 v3" stroke="#B5851F" stroke-width="1.5"/>
+</svg>

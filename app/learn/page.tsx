@@ -8,7 +8,8 @@ import { EmptyState } from "@/components/system/EmptyState";
 import { ErrorState } from "@/components/system/ErrorState";
 import { Skeleton } from "@/components/system/Skeleton";
 import { LessonCard } from "@/components/learn/LessonCard";
-import { lessons } from "@/lib/data";
+import { ArticleCard } from "@/components/learn/ArticleCard";
+import { articles, lessons } from "@/lib/data";
 import { routes } from "@/lib/routes";
 import { SceneBanner } from "@/components/ui/SceneBanner";
 
@@ -36,6 +37,12 @@ export default function LearnPage() {
         <p className="text-bodysm text-brand-ink-soft">{t("scene.learn")}</p>
       </SceneBanner>
 
+      {articles.length > 0 ? (
+        <section aria-label={t("articles.featured")} className="flex flex-col gap-2">
+          <ArticleCard article={articles[0]} />
+        </section>
+      ) : null}
+
       {failed ? (
         <ErrorState
           title={t("lessons.error")}
@@ -60,4 +67,3 @@ export default function LearnPage() {
     </div>
   );
 }
-

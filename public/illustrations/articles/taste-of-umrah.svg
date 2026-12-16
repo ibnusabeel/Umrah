@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" role="img">
+<title>เพื่อให้อุมเราะฮฺของท่านมีรสชาติ</title>
+<rect width="400" height="225" fill="#F8F2E1"/>
+<rect x="1" y="1" width="398" height="223" fill="none" stroke="#E6D9BF" stroke-width="2"/>
+<circle cx="318" cy="52" r="24" fill="#F7E3AE"/>
+<circle cx="318" cy="52" r="34" fill="#F7E3AE" opacity="0.35"/>
+<path d="M0 176 Q70 146 140 170 T280 160 T400 150 V225 H0 Z" fill="#D2EAD9"/>
+<path d="M0 196 Q90 178 190 192 T400 180 V225 H0 Z" fill="#F3E9D4"/>
+<path d="M30 225 C80 196 140 198 200 178 C240 164 280 160 320 154 L336 164 C292 170 256 176 220 190 C168 210 120 214 84 225 Z" fill="#F7E3AE" opacity="0.85"/>
+<path d="M20 166 V96 H92 V166 Z" fill="#FFFDF6"/>
+<path d="M14 96 L56 64 L98 96 Z" fill="#DFA78D"/>
+<rect x="40" y="114" width="22" height="22" fill="#F7E3AE" stroke="#B5851F" stroke-width="2"/>
+<path d="M51 114 V136 M40 125 H62" stroke="#B5851F" stroke-width="2"/>
+<rect x="70" y="136" width="14" height="30" fill="#0F5B46"/>
+<path d="M104 108 V92" stroke="#B5851F" stroke-width="2"/>
+<rect x="99" y="92" width="10" height="14" rx="2" fill="#B5851F"/>
+<circle cx="104" cy="99" r="3" fill="#F7E3AE"/>
+<circle cx="104" cy="86" r="11" fill="#F7E3AE" opacity="0.45"/>
+<rect x="286" y="112" width="56" height="66" fill="#17251F"/>
+<rect x="286" y="126" width="56" height="8" fill="#B5851F"/>
+<rect x="306" y="146" width="16" height="24" fill="#B5851F"/>
+<path d="M286 112 H342" stroke="#3E5147" stroke-width="2"/>
+<path d="M352 178 V108" stroke="#0F5B46" stroke-width="3"/>
+<path d="M352 108 C338 96 330 98 322 104 M352 108 C336 108 330 116 326 124 M352 108 C366 96 374 98 382 104 M352 108 C368 108 374 116 378 124" fill="none" stroke="#0F5B46" stroke-width="3" stroke-linecap="round"/>
+<circle cx="150" cy="58" r="3" fill="#B5851F"/>
+<circle cx="178" cy="40" r="2" fill="#B5851F"/>
+<circle cx="242" cy="66" r="2.5" fill="#B5851F"/>
+<path d="M148 58 h4 M150 56 v4 M176 40 h4 M178 38 v4 M240 66 h4 M242 64 v4" stroke="#F7E3AE" stroke-width="1.5"/>
+<path d="M356 150 v-14 M356 144 h-6 M356 138 h-5" stroke="#F7E3AE" stroke-width="2" stroke-linecap="round"/>
+<path d="M348 150 v14 M348 156 h6 M348 162 h5" stroke="#F7E3AE" stroke-width="2" stroke-linecap="round"/>
+</svg>

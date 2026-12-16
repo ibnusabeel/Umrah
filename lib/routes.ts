@@ -29,6 +29,8 @@ export const routes = {
   lesson: (id: string) => withSlash(`/learn/${encodeURIComponent(id)}`),
   quiz: (id: string) => `/learn/${encodeURIComponent(id)}/quiz/`,
   result: (id: string) => `/learn/${encodeURIComponent(id)}/result/`,
+  /** Long-form reflective article — a static page, not part of the quiz flow. */
+  article: (id: string) => withSlash(`/learn/article/${encodeURIComponent(id)}`),
   places: "/places/",
   place: (id: string) => withSlash(`/places/${encodeURIComponent(id)}`),
   rules: "/rules/",

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img">
+<title>ทุกย่างก้าวคือเส้นทางสู่อาคิเราะฮฺ</title>
+<rect width="200" height="150" fill="#F8F2E1"/>
+<rect x="1" y="1" width="198" height="148" fill="none" stroke="#E6D9BF" stroke-width="2"/>
+<path d="M0 122 H200" stroke="#D3C3A1" stroke-width="2"/>
+<circle cx="100" cy="92" r="26" fill="#F7E3AE"/>
+<path d="M0 122 L42 88 L76 110 L112 86 L150 108 L200 78 V122 Z" fill="#DBE9EF"/>
+<path d="M0 122 H200 V150 H0 Z" fill="#D2EAD9"/>
+<path d="M78 150 L96 92 H104 L122 150 Z" fill="#F3E9D4" stroke="#D3C3A1" stroke-width="2"/>
+<path d="M96 92 L78 150 M104 92 L122 150" stroke="#D3C3A1" stroke-width="2"/>
+<ellipse cx="101" cy="112" rx="3" ry="5" fill="#17251F" opacity="0.55"/>
+<ellipse cx="99" cy="130" rx="4" ry="7" fill="#17251F" opacity="0.45"/>
+<path d="M146 44 L168 36 L160 48 L154 46 L146 44 Z" fill="#1E4C63"/>
+<path d="M146 44 L156 40" stroke="#DBE9EF" stroke-width="1.5"/>
+<circle cx="62" cy="40" r="3" fill="#F7E3AE"/>
+<path d="M176 58 C170 54 168 50 172 48 C174 47 176 50 176 52 C176 50 178 47 180 48 C184 50 182 54 176 58 Z" fill="#DFA78D"/>
+</svg>

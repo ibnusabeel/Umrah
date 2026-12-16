@@ -126,7 +126,6 @@ export const placeSchema = z
     guidanceAR: optionalText,
     noDuaQaRef: z.enum(QA_CATEGORY).nullable(),
     illustration: assetPath.optional(),
-    mapUrl: z.string().url().startsWith("https://www.google.com/maps/").optional(),
   })
   .strict()
   .superRefine((p, ctx) => {
@@ -520,3 +519,88 @@ export const adhkarFileSchema = z
     }
   });
 export type AdhkarFile = z.infer<typeof adhkarFileSchema>;
+
+// ---------------------------------------------------------------------------------------------
+// 3.10 articles.json — long-form reflective reading on /learn.
+// One file per article; sections carry a title, a 4:3 illustration and an ordered block list.
+// ---------------------------------------------------------------------------------------------
+export const articleParagraphBlockSchema = z
+  .object({
+    type: z.literal("p"),
+    textTH: requiredText,
+  })
+  .strict();
+
+export const articleQuoteBlockSchema = z
+  .object({
+    type: z.literal("quote"),
+    labelTH: requiredText,
+    arabic: requiredText,
+    transliterationTH: optionalText,
+    translationTH: requiredText,
+    referenceTH: optionalText,
+  })
+  .strict()
+  .superRefine((block, ctx) => {
+    if (!arabicScript.test(block.arabic)) {
+      ctx.addIssue({ code: "custom", path: ["arabic"], message: "arabic must contain Arabic script" });
+    }
+    if (!thaiScript.test(block.translationTH)) {
+      ctx.addIssue({ code: "custom", path: ["translationTH"], message: "translationTH must contain Thai script" });
+    }
+  });
+
+export const articleBlockSchema = z.union([articleParagraphBlockSchema, articleQuoteBlockSchema]);
+export type ArticleBlock = z.infer<typeof articleBlockSchema>;
+
+export const articleSectionSchema = z
+  .object({
+    id: z.string().regex(/^s[0-9]+-[a-z0-9-]+$/),
+    order: z.number().int().min(1),
+    titleTH: requiredText,
+    illustration: assetPath,
+    blocks: z.array(articleBlockSchema).min(1),
+  })
+  .strict();
+export type ArticleSection = z.infer<typeof articleSectionSchema>;
+
+export const articleSchema = z
+  .object({
+    id: z.string().regex(/^article-[a-z0-9-]+$/),
+    titleTH: requiredText,
+    titleEN: optionalText,
+    titleAR: optionalText,
+    subtitleTH: requiredText,
+    subtitleEN: optionalText,
+    subtitleAR: optionalText,
+    estimatedMinutes: z.number().int().min(1).max(60),
+    hero: assetPath,
+    sourceTH: requiredText,
+    sections: z.array(articleSectionSchema).min(1),
+  })
+  .strict()
+  .superRefine((article, ctx) => {
+    const ids = article.sections.map((section) => section.id);
+    if (new Set(ids).size !== ids.length) {
+      ctx.addIssue({ code: "custom", path: ["sections"], message: "section ids must be unique" });
+    }
+    const orders = article.sections.map((section) => section.order);
+    if (new Set(orders).size !== orders.length) {
+      ctx.addIssue({ code: "custom", path: ["sections"], message: "section order values must be unique" });
+    }
+  });
+export type Article = z.infer<typeof articleSchema>;
+
+export const articlesFileSchema = z
+  .object({
+    schema: schemaVersion,
+    items: z.array(articleSchema).min(1),
+  })
+  .strict()
+  .superRefine((file, ctx) => {
+    const ids = file.items.map((item) => item.id);
+    if (new Set(ids).size !== ids.length) {
+      ctx.addIssue({ code: "custom", path: ["items"], message: "article ids must be unique" });
+    }
+  });
+export type ArticlesFile = z.infer<typeof articlesFileSchema>;

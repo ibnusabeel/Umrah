@@ -48,6 +48,7 @@ const duas = [
 ];
 const places = read("places.json").items.map((item) => item.id);
 const lessons = read("lessons.json").items.map((item) => item.id);
+const articles = read("articles.json").items.map((item) => item.id);
 
 // Mirrors lib/routes.ts. `tests/prep-manifest.test.ts` asserts equality with the real helper.
 const withSlash = (path) => (path.endsWith("/") ? path : `${path}/`);
@@ -68,6 +69,7 @@ const R = {
   lesson: (id) => withSlash(`/learn/${encodeURIComponent(id)}`),
   quiz: (id) => `/learn/${encodeURIComponent(id)}/quiz/`,
   result: (id) => `/learn/${encodeURIComponent(id)}/result/`,
+  article: (id) => withSlash(`/learn/article/${encodeURIComponent(id)}`),
   more: "/more/",
   settings: "/settings/",
   notes: "/notes/",
@@ -89,6 +91,7 @@ const DATA_FILES = [
   "audio-manifest.json",
   "janazah.json",
   "adhkar.json",
+  "articles.json",
 ];
 
 // lib/routes.ts exposes some sections as functions (guide/counter/qa) and some as strings.
@@ -122,6 +125,7 @@ const contentEntries = [
     ["lessons", R.quiz(id)],
     ["lessons", R.result(id)],
   ]),
+  ...articles.map((id) => ["lessons", R.article(id)]),
 ];
 
 const dataEntries = DATA_FILES.map((file) => ["assets", `/data/${file}`]);
@@ -166,6 +170,7 @@ import { routes } from "./routes";
 export const PREP_DUA_IDS = ${list(duas)} as const;
 export const PREP_PLACE_IDS = ${list(places)} as const;
 export const PREP_LESSON_IDS = ${list(lessons)} as const;
+export const PREP_ARTICLE_IDS = ${list(articles)} as const;
 
 export type PrepSection = "home" | "guide" | "counter" | "dua" | "qa" | "lessons" | "places" | "rules" | "assets";
 export type PrepEntry = {
@@ -186,6 +191,7 @@ ${places.map((id) => `  { section: "places", url: routes.place(${JSON.stringify(
 ${lessons.map((id) => `  { section: "lessons", url: routes.lesson(${JSON.stringify(id)}), counted: true, kind: "route" },`).join("\n")}
 ${lessons.map((id) => `  { section: "lessons", url: routes.quiz(${JSON.stringify(id)}), counted: true, kind: "route" },`).join("\n")}
 ${lessons.map((id) => `  { section: "lessons", url: routes.result(${JSON.stringify(id)}), counted: true, kind: "route" },`).join("\n")}
+${articles.map((id) => `  { section: "lessons", url: routes.article(${JSON.stringify(id)}), counted: true, kind: "route" },`).join("\n")}
 ${DATA_FILES.map((file) => `  { section: "assets", url: ${JSON.stringify("/data/" + file)}, counted: false, kind: "data" },`).join("\n")}
 ];
 
@@ -196,6 +202,7 @@ export const PREP_COUNTS = {
   duas: PREP_DUA_IDS.length,
   places: PREP_PLACE_IDS.length,
   lessons: PREP_LESSON_IDS.length,
+  articles: PREP_ARTICLE_IDS.length,
 } as const;
 
 /** Every HTML route the service worker must precache (content + chrome + the S-17 fallback). */
@@ -209,7 +216,7 @@ writeFileSync(join(root, "lib", "prep-manifest.generated.ts"), ts);
 const sidecar = {
   routes: allRoutes,
   data: dataEntries.map(([, url]) => url),
-  counts: { duas: duas.length, places: places.length, lessons: lessons.length },
+  counts: { duas: duas.length, places: places.length, lessons: lessons.length, articles: articles.length },
 };
 writeFileSync(join(root, "lib", "prep-manifest.generated.urls.json"), `${JSON.stringify(sidecar, null, 2)}\n`);
 

@@ -265,6 +265,7 @@
     "/learn/lesson-phone-presence/",
     "/learn/lesson-phone-presence/quiz/",
     "/learn/lesson-phone-presence/result/",
+    "/learn/article/article-taste-of-umrah/",
     "/more/",
     "/settings/",
     "/notes/",
@@ -287,11 +288,13 @@
     "/data/terms.json",
     "/data/audio-manifest.json",
     "/data/janazah.json",
-    "/data/adhkar.json"
+    "/data/adhkar.json",
+    "/data/articles.json"
   ],
   "counts": {
     "duas": 181,
     "places": 10,
-    "lessons": 22
+    "lessons": 22,
+    "articles": 1
   }
 }

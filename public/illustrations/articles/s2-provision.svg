@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img">
+<title>เตรียมเสบียงแห่งศรัทธา</title>
+<rect width="200" height="150" fill="#F8F2E1"/>
+<rect x="1" y="1" width="198" height="148" fill="none" stroke="#E6D9BF" stroke-width="2"/>
+<path d="M0 132 H200" stroke="#D3C3A1" stroke-width="2"/>
+<rect x="58" y="74" width="84" height="58" rx="10" fill="#0F5B46"/>
+<rect x="58" y="74" width="84" height="14" rx="7" fill="#B5851F"/>
+<rect x="88" y="64" width="24" height="14" rx="6" fill="#D2EAD9" stroke="#0F5B46" stroke-width="2"/>
+<rect x="72" y="100" width="30" height="22" rx="4" fill="#D2EAD9"/>
+<path d="M76 108 H98 M76 114 H98" stroke="#0F5B46" stroke-width="2" stroke-linecap="round"/>
+<rect x="116" y="98" width="16" height="26" rx="6" fill="#DBE9EF" stroke="#1E4C63" stroke-width="2"/>
+<rect x="119" y="93" width="10" height="6" rx="2" fill="#1E4C63"/>
+<path d="M124 104 V118" stroke="#1E4C63" stroke-width="2" stroke-linecap="round"/>
+<circle cx="48" cy="58" r="5" fill="#F7E3AE" stroke="#B5851F" stroke-width="2"/>
+<circle cx="62" cy="46" r="3" fill="#DFA78D"/>
+<circle cx="78" cy="40" r="4" fill="#B5851F"/>
+<path d="M48 58 H34" stroke="#B5851F" stroke-width="1.5"/>
+<path d="M112 38 C104 32 104 24 110 22 C114 21 116 25 116 28 C116 25 118 21 122 22 C128 24 128 32 120 38 C118 40 114 40 112 38 Z" fill="#DFA78D"/>
+<rect x="154" y="96" width="22" height="30" fill="#F3E9D4" stroke="#D3C3A1" stroke-width="2"/>
+<path d="M158 104 H172 M158 110 H172 M158 116 H168" stroke="#B5851F" stroke-width="2" stroke-linecap="round"/>
+</svg>
