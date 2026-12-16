@@ -2,12 +2,11 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ChevronRight, ExternalLink, MapPin } from "lucide-react";
+import { ChevronRight, MapPin } from "lucide-react";
 import { useI18n } from "@/components/system/I18nProvider";
 import { AppBar } from "@/components/system/AppBar";
 import { ErrorState } from "@/components/system/ErrorState";
 import { IllustrationFrame } from "@/components/content/IllustrationFrame";
-import { Button } from "@/components/ui/button";
 import { ArabicText } from "@/components/dua/ArabicText";
 import { DuaBookmarkButton } from "@/components/dua/DuaBookmarkButton";
 import { MeaningBlock } from "@/components/dua/MeaningBlock";
@@ -23,7 +22,7 @@ import {
 } from "@/lib/content";
 import { duasById, placesById } from "@/lib/data";
 import { routes } from "@/lib/routes";
-import { PLACE_LABEL, openPlaceMap, placeArabicName } from "@/components/places/PlaceCard";
+import { PLACE_LABEL, placeArabicName } from "@/components/places/PlaceCard";
 
 /**
  * S-13 place detail (T-033; SPEC US-7 AC 2–5 + edge cases; DESIGN rev9 S-13).
@@ -83,29 +82,10 @@ export function PlaceDetail({ id }: { id: string }) {
         fallbackLabelKey="place.image.fallback"
       />
 
-      {place.mapUrl || lang !== "ar" ? (
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          {place.mapUrl ? (
-            <Button
-              type="button"
-              variant="outline"
-              size="sm"
-              data-testid="place-map-button"
-              aria-label={t("place.map.aria", { place: name.value })}
-              onClick={() => openPlaceMap(place.mapUrl!)}
-              className="gap-2 px-4"
-            >
-              <MapPin aria-hidden className="size-4 shrink-0 text-primary" />
-              <span>{t("place.map.open")}</span>
-              <ExternalLink aria-hidden className="size-4 shrink-0 text-text-muted rtl:-scale-x-100" />
-            </Button>
-          ) : null}
-          {lang !== "ar" ? (
-            <p lang="ar" dir="rtl" className="arabic ms-auto text-bodysm text-text-muted">
-              {arabicName}
-            </p>
-          ) : null}
-        </div>
+      {lang !== "ar" ? (
+        <p lang="ar" dir="rtl" className="arabic text-bodysm text-text-muted">
+          {arabicName}
+        </p>
       ) : null}
 
       <section aria-labelledby="place-do-here" className="flex flex-col gap-2">

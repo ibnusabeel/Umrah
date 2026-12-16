@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUpRight, ExternalLink, MapPin } from "lucide-react";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import { useI18n } from "@/components/system/I18nProvider";
 import { IllustrationFrame } from "@/components/content/IllustrationFrame";
 import { pendingLangNameKey, placeName, placeTeaser, toContentLang } from "@/lib/content";
@@ -27,11 +27,6 @@ export function placeArabicName(place: Place): string {
   return place.nameAR ?? dictionaries.ar[PLACE_LABEL[place.id]];
 }
 
-export function openPlaceMap(mapUrl: string): void {
-  if (typeof window === "undefined") return;
-  window.open(mapUrl, "_blank", "noopener,noreferrer");
-}
-
 export function PlaceCard({ place }: { place: Place }) {
   const { t, lang } = useI18n();
   const contentLang = toContentLang(lang);
@@ -45,9 +40,9 @@ export function PlaceCard({ place }: { place: Place }) {
     <article
       data-testid="place-card"
       data-place={place.id}
-      className="group flex flex-col overflow-hidden rounded-lg border border-line bg-surface shadow-card card-lift"
+      className="group overflow-hidden rounded-lg border border-line bg-surface shadow-card card-lift"
     >
-      <Link href={routes.place(place.id)} className="flex flex-1 items-stretch gap-4 p-3.5">
+      <Link href={routes.place(place.id)} className="flex items-stretch gap-4 p-3.5">
         <IllustrationFrame
           src={place.illustration}
           altKey={PLACE_LABEL[place.id]}
@@ -70,23 +65,6 @@ export function PlaceCard({ place }: { place: Place }) {
           <ArrowUpRight aria-hidden className="mt-1 size-4 shrink-0 text-text-muted transition-transform duration-fast group-hover:-translate-y-0.5 group-hover:translate-x-0.5 rtl:-scale-x-100" />
         </div>
       </Link>
-      {place.mapUrl ? (
-        <div className="border-t border-line bg-surface-tint/45 px-3.5 py-1">
-          <button
-            type="button"
-            data-testid="place-card-map"
-            aria-label={t("place.map.aria", { place: name.value })}
-            onClick={() => openPlaceMap(place.mapUrl!)}
-            className="inline-flex min-h-touch w-full items-center justify-between gap-2 rounded-sm px-1.5 text-bodysm font-strong text-primary-ink transition-colors duration-fast hover:text-primary"
-          >
-            <span className="inline-flex items-center gap-2">
-              <MapPin aria-hidden className="size-4 shrink-0 text-primary" />
-              <span>{t("place.map.open")}</span>
-            </span>
-            <ExternalLink aria-hidden className="size-4 shrink-0 text-text-muted rtl:-scale-x-100" />
-          </button>
-        </div>
-      ) : null}
     </article>
   );
 }
