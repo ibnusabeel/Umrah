@@ -49,6 +49,7 @@ import {
   type Prohibition,
   type QaCategory,
   type QaQuestion,
+  type QaReference,
   type Step,
   type Term,
 } from "./schemas";
@@ -80,6 +81,7 @@ export type {
   Prohibition,
   QaCategory,
   QaQuestion,
+  QaReference,
   Step,
   Term,
 };
@@ -375,7 +377,23 @@ export const searchIndex = {
   })),
   qa: (rawQa.questions as QaQuestion[]).map((q) => ({
     id: q.id,
-    haystack: [q.questionTH, q.questionEN, q.questionAR, q.answerTH, q.answerEN, q.answerAR]
+    haystack: [
+      q.questionTH,
+      q.questionEN,
+      q.questionAR,
+      q.answerTH,
+      q.answerEN,
+      q.answerAR,
+      ...(q.references ?? []).flatMap((ref) => [
+        ref.citationTH,
+        ref.citationEN,
+        ref.citationAR,
+        ref.arabic,
+        ref.summaryTH,
+        ref.summaryEN,
+        ref.summaryAR,
+      ]),
+    ]
       .filter(Boolean)
       .join(" ")
       .toLowerCase(),

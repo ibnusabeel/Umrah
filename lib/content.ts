@@ -8,7 +8,7 @@
  * The field argument is typed per collection (`FieldOf<K>`): `pick(place, "title", "AR")` does not
  * compile — only `pick(place, "name", "AR")` does (debate-5 C-1).
  */
-import type { AdhkarItem, Condition, Dua, JanazahAnnouncement, JanazahVirtue, JanazahStep, Lesson, Place, Prohibition, QaCategory, QaQuestion, QuizOption, QuizQuestion, Step, Term } from "./schemas";
+import type { AdhkarItem, Condition, Dua, JanazahAnnouncement, JanazahVirtue, JanazahStep, Lesson, Place, Prohibition, QaCategory, QaQuestion, QaReference, QuizOption, QuizQuestion, Step, Term } from "./schemas";
 import type { ContentLang } from "./schema-primitives";
 
 export type { ContentLang };
@@ -25,6 +25,7 @@ type FieldMap = {
   quizOption: "text" | "explanation";
   qaCategory: "label";
   qaQuestion: "question" | "answer";
+  qaReference: "citation" | "summary";
   condition: "title" | "text";
   prohibition: "title" | "teaser" | "general" | "ifBroken";
   term: "term" | "definition";
@@ -47,6 +48,7 @@ export type RecordKindRecord = {
   quizOption: QuizOption;
   qaCategory: QaCategory;
   qaQuestion: QaQuestion;
+  qaReference: QaReference;
   condition: Condition;
   prohibition: Prohibition;
   term: Term;
@@ -104,6 +106,8 @@ export const lessonBody = (l: Lesson, lang: ContentLang) => pickList(l, "body", 
 export const lessonReflection = (l: Lesson, lang: ContentLang): PickedList => pickList(l, "reflection", lang);
 export const questionPrompt = (q: QaQuestion, lang: ContentLang) => pick(q, "question", lang);
 export const questionAnswer = (q: QaQuestion, lang: ContentLang) => pick(q, "answer", lang);
+export const qaReferenceCitation = (r: QaReference, lang: ContentLang) => pick(r, "citation", lang);
+export const qaReferenceSummary = (r: QaReference, lang: ContentLang) => pick(r, "summary", lang);
 export const termText = (t: Term, lang: ContentLang) => pick(t, "term", lang);
 export const termDefinition = (t: Term, lang: ContentLang) => pick(t, "definition", lang);
 

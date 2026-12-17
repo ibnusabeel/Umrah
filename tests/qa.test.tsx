@@ -184,6 +184,21 @@ describe("S-7 Q&A", () => {
     expect(within(item!).getByRole("button")).toHaveAttribute("aria-expanded", "true");
   });
 
+  it("renders evidence and fatwa references when a question is expanded and matches reference search", async () => {
+    renderQa();
+    await screen.findByTestId("qa-accordion");
+    const first = screen.getAllByTestId("qa-item")[0];
+    fireEvent.click(within(first).getByRole("button"));
+
+    const refs = within(first).getByTestId("qa-references");
+    expect(refs).toHaveTextContent("หลักฐานและฟัตวาอ้างอิง");
+    expect(within(refs).getAllByTestId("qa-reference-item").length).toBeGreaterThanOrEqual(1);
+
+    fireEvent.change(screen.getByTestId("qa-search"), { target: { value: "กะอ์บ์ บิน อุจญ์เราะฮ์" } });
+    await waitFor(() => expect(screen.getAllByTestId("qa-item")).toHaveLength(2));
+    expect(screen.getAllByTestId("qa-found-in-answer")).toHaveLength(2);
+  });
+
   it("renders Arabic category labels and the Arabic disclaimer in AR UI", async () => {
     renderQa("ar");
     await screen.findByTestId("qa-accordion");

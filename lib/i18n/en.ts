@@ -267,6 +267,12 @@ export const en: Record<TranslateKey, string> = {
   "qa.empty.clearFilter": "Clear filter and search",
   "qa.error": "Couldn't load questions. Try again.",
   "qa.goCompensation": "See compensation guidance ›",
+  "qa.references.heading": "Evidence & fatwa references",
+  "qa.references.count": "{n} refs",
+  "qa.ref.quran": "Qur'an",
+  "qa.ref.hadith": "Hadith",
+  "qa.ref.fatwa": "Fatwa / Scholars",
+  "qa.ref.fiqh": "Fiqh principle",
 
   "lessons.title": "Mini lessons",
   "lessons.minutes": "{n} min",
@@ -501,7 +507,7 @@ export const en: Record<TranslateKey, string> = {
 
   // §Scene bands (v3 Noor) — one line per secondary screen, never a second title.
   "scene.dua": "Du'as with a Thai reading aid and translation — available offline.",
-  "scene.qa": "Short answers, each with its evidence from the knowledge deck.",
+  "scene.qa": "Short answers with authentic evidence and fatwa references.",
   "scene.learn": "Two- to three-minute lessons you can finish on the way.",
   "scene.places": "Key places in Makkah and Madinah, with what to do there.",
   "scene.settings": "Language, display and what this device keeps stored.",

@@ -272,6 +272,12 @@ export const th = {
   "qa.empty.clearFilter": "ล้างตัวกรองและคำค้นหา",
   "qa.error": "โหลดคำถามไม่ได้ — ลองอีกครั้ง",
   "qa.goCompensation": "ดูหัวข้อการชดเชย ›",
+  "qa.references.heading": "หลักฐานและฟัตวาอ้างอิง",
+  "qa.references.count": "{n} อ้างอิง",
+  "qa.ref.quran": "อัลกุรอาน",
+  "qa.ref.hadith": "หะดีษ",
+  "qa.ref.fatwa": "ฟัตวาอ้างอิง",
+  "qa.ref.fiqh": "หลักการฟิกฮ์",
 
   // §Lessons & quiz (S-8..S-11)
   "lessons.title": "บทเรียนสั้น",
@@ -512,7 +518,7 @@ export const th = {
 
   // §Scene bands (v3 Noor) — one line per secondary screen, never a second title.
   "scene.dua": "ดุอาอ์พร้อมคำอ่านไทยและคำแปล ใช้ได้แม้ไม่มีสัญญาณ",
-  "scene.qa": "คำตอบสั้น ๆ พร้อมหลักฐานอ้างอิงจากคลังความรู้",
+  "scene.qa": "คำตอบสั้น ๆ พร้อมหลักฐานและฟัตวาอ้างอิง",
   "scene.learn": "บทเรียนสั้น 2–3 นาที อ่านจบได้ระหว่างเดินทาง",
   "scene.places": "สถานที่สำคัญในมักกะฮ์และมะดีนะฮ์ พร้อมสิ่งที่ควรทำ",
   "scene.settings": "ภาษา การแสดงผล และข้อมูลที่เก็บไว้ในเครื่องนี้",

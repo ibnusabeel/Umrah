@@ -1,15 +1,19 @@
 "use client";
 
-import { ChevronDown, ChevronRight } from "lucide-react";
+import { BookOpen, ChevronDown, ChevronRight } from "lucide-react";
 import { useI18n } from "@/components/system/I18nProvider";
+import { ArabicText } from "@/components/dua/ArabicText";
 import { highlightSegments } from "@/lib/search";
 import {
   pendingLangNameKey,
+  qaReferenceCitation,
+  qaReferenceSummary,
   questionAnswer,
   questionPrompt,
   toContentLang,
 } from "@/lib/content";
-import type { QaQuestion } from "@/lib/schemas";
+import type { QaQuestion, QaRefKind } from "@/lib/schemas";
+import type { TranslateKey } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 /**
@@ -30,6 +34,20 @@ export type QuestionAccordionProps = {
   answerOnlyIds: ReadonlySet<string>;
   onFollowLink: (targetId: string) => void;
   className?: string;
+};
+
+const REF_KIND_LABEL: Record<QaRefKind, TranslateKey> = {
+  quran: "qa.ref.quran",
+  hadith: "qa.ref.hadith",
+  fatwa: "qa.ref.fatwa",
+  fiqh: "qa.ref.fiqh",
+};
+
+const REF_KIND_TONE: Record<QaRefKind, string> = {
+  quran: "bg-gold-soft text-gold-ink",
+  hadith: "bg-primary-soft text-primary-ink",
+  fatwa: "bg-sky-soft text-sky-ink",
+  fiqh: "bg-blush-soft text-blush-ink",
 };
 
 function Marked({ text, query }: { text: string; query: string }) {
@@ -126,6 +144,58 @@ export function QuestionAccordion({
                         <Marked text={paragraph} query={query} />
                       </p>
                     ))}
+
+                    {question.references.length > 0 ? (
+                      <section
+                        data-testid="qa-references"
+                        aria-label={t("qa.references.heading")}
+                        className="mt-4 border-t border-line pt-3"
+                      >
+                        <div className="flex items-center gap-1.5 text-caption font-strong uppercase tracking-label text-text-muted">
+                          <BookOpen aria-hidden className="size-3.5 shrink-0 text-primary" />
+                          <span>{t("qa.references.heading")}</span>
+                          <span className="ms-auto font-normal normal-case tracking-normal text-text-muted">
+                            {t("qa.references.count", { n: question.references.length })}
+                          </span>
+                        </div>
+                        <ul className="mt-2.5 flex flex-col gap-2.5">
+                          {question.references.map((ref, index) => {
+                            const citation = qaReferenceCitation(ref, contentLang);
+                            const summary = qaReferenceSummary(ref, contentLang);
+                            return (
+                              <li
+                                key={`${question.id}-ref-${index}`}
+                                data-testid="qa-reference-item"
+                                data-ref-kind={ref.kind}
+                                className="rounded-md border border-line bg-surface-tint p-3"
+                              >
+                                <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                                  <span
+                                    className={cn(
+                                      "shrink-0 rounded-full px-2 py-0.5 text-caption font-strong",
+                                      REF_KIND_TONE[ref.kind],
+                                    )}
+                                  >
+                                    {t(REF_KIND_LABEL[ref.kind])}
+                                  </span>
+                                  <span className="text-caption font-strong text-text">
+                                    <Marked text={citation.value} query={query} />
+                                  </span>
+                                </div>
+                                {ref.arabic ? (
+                                  <div className="mt-2 rounded-sm border border-line bg-surface px-3 py-2">
+                                    <ArabicText size="card">{ref.arabic}</ArabicText>
+                                  </div>
+                                ) : null}
+                                <p className="mt-2 border-s-2 border-gold ps-3 text-bodysm leading-relaxed text-text-soft">
+                                  <Marked text={summary.value} query={query} />
+                                </p>
+                              </li>
+                            );
+                          })}
+                        </ul>
+                      </section>
+                    ) : null}
                   </div>
                   {pending && pendingKey ? (
                     <p className="mt-2 text-caption text-text-muted">

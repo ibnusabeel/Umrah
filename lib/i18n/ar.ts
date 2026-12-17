@@ -268,6 +268,12 @@ export const ar: Record<TranslateKey, string> = {
   "qa.empty.clearFilter": "مسح الفلتر والبحث",
   "qa.error": "تعذّر تحميل الأسئلة. حاول مرة أخرى.",
   "qa.goCompensation": "اطّلع على أحكام الفدية",
+  "qa.references.heading": "الأدلة والفتاوى المرجعية",
+  "qa.references.count": "{n} مراجع",
+  "qa.ref.quran": "القرآن الكريم",
+  "qa.ref.hadith": "الحديث النبوي",
+  "qa.ref.fatwa": "فتوى وقول العلماء",
+  "qa.ref.fiqh": "قاعدة فقهية",
 
   "lessons.title": "دروس قصيرة",
   "lessons.minutes": "{n} دقيقة",
@@ -502,7 +508,7 @@ export const ar: Record<TranslateKey, string> = {
 
   // §Scene bands (v3 Noor)
   "scene.dua": "أدعيةٌ مع الترجمة، متاحة دون اتصال.",
-  "scene.qa": "أجوبةٌ موجزة مع دليلها من قاعدة المعرفة.",
+  "scene.qa": "أجوبةٌ موجزة مع الأدلة والفتاوى المرجعية.",
   "scene.learn": "دروسٌ قصيرة تُقرأ في دقيقتين أو ثلاث.",
   "scene.places": "معالمُ في مكة والمدينة مع ما يُفعل فيها.",
   "scene.settings": "اللغة والعرض وما يُحفظ على هذا الجهاز.",

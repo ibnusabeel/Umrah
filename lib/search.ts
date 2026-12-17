@@ -63,8 +63,21 @@ const localizedHaystack = (th: string, en: string | undefined, ar: string | unde
 const qaQuestionHaystack = (q: QaQuestion, lang: ContentLang): string =>
   localizedHaystack(q.questionTH, q.questionEN, q.questionAR, lang);
 
-const qaAnswerHaystack = (q: QaQuestion, lang: ContentLang): string =>
-  localizedHaystack(q.answerTH, q.answerEN, q.answerAR, lang);
+const qaAnswerHaystack = (q: QaQuestion, lang: ContentLang): string => {
+  const answer = localizedHaystack(q.answerTH, q.answerEN, q.answerAR, lang);
+  const refs = (q.references ?? [])
+    .map((ref) =>
+      [
+        localizedHaystack(ref.citationTH, ref.citationEN, ref.citationAR, lang),
+        localizedHaystack(ref.summaryTH, ref.summaryEN, ref.summaryAR, lang),
+        ref.arabic?.toLowerCase(),
+      ]
+        .filter(Boolean)
+        .join(" "),
+    )
+    .join(" ");
+  return refs ? `${answer} ${refs}` : answer;
+};
 
 /**
  * Empty query → every question, none tagged. Otherwise one hit per matching question.

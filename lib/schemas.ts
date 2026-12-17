@@ -219,6 +219,27 @@ export const qaCategorySchema = z
   })
   .strict();
 
+export const QA_REF_KIND = ["quran", "hadith", "fatwa", "fiqh"] as const;
+export type QaRefKind = (typeof QA_REF_KIND)[number];
+
+export const qaReferenceSchema = z
+  .object({
+    kind: z.enum(QA_REF_KIND),
+    citationTH: requiredText,
+    citationEN: optionalText,
+    citationAR: optionalText,
+    arabic: optionalText,
+    summaryTH: requiredText,
+    summaryEN: optionalText,
+    summaryAR: optionalText,
+  })
+  .strict()
+  .superRefine((ref, ctx) => {
+    if (ref.arabic && !arabicScript.test(ref.arabic)) {
+      ctx.addIssue({ code: "custom", path: ["arabic"], message: "arabic must contain Arabic script" });
+    }
+  });
+
 export const qaQuestionSchema = z
   .object({
     id: z.string().regex(/^qa-[a-z0-9-]+$/),
@@ -229,6 +250,7 @@ export const qaQuestionSchema = z
     answerTH: requiredText,
     answerEN: optionalText,
     answerAR: optionalText,
+    references: z.array(qaReferenceSchema).min(1),
     links: z
       .array(
         z.object({ key: z.literal("qa.goCompensation"), target: z.string().regex(/^qa-[a-z0-9-]+$/) }).strict(),
@@ -246,6 +268,7 @@ export const qaFileSchema = z
   .object({ schema: schemaVersion, categories: z.array(qaCategorySchema), questions: z.array(qaQuestionSchema) })
   .strict();
 export type QaCategory = z.infer<typeof qaCategorySchema>;
+export type QaReference = z.infer<typeof qaReferenceSchema>;
 export type QaQuestion = z.infer<typeof qaQuestionSchema>;
 
 // ---------------------------------------------------------------------------------------------
