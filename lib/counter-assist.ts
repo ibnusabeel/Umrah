@@ -27,6 +27,19 @@ export const TAWAF_LAP_SWEEP_DEG = 335;
 export const SAI_RANGE_M = 300;
 /** Default estimated stride length (m) when walking in crowd / ihram. */
 export const DEFAULT_STRIDE_M = 0.65;
+/** Cooldown window (ms) for optional accidental double-tap guard. */
+export const TAP_GUARD_WINDOW_MS = 30_000;
+
+/** Returns true when an increment tap falls within the rapid-tap guard window. */
+export function isRapidTap(
+  lastIncrementAt: number | null,
+  now: number = Date.now(),
+  windowMs: number = TAP_GUARD_WINDOW_MS,
+): boolean {
+  if (lastIncrementAt === null || !Number.isFinite(lastIncrementAt)) return false;
+  const diff = now - lastIncrementAt;
+  return diff >= 0 && diff < windowMs;
+}
 
 const EARTH_RADIUS_M = 6_371_000;
 const toRad = (deg: number) => (deg * Math.PI) / 180;

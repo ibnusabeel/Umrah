@@ -5,11 +5,13 @@ import {
   SAFA_POINT,
   SaiGpsTracker,
   StepDetector,
+  TAP_GUARD_WINDOW_MS,
   TawafGpsTracker,
   averageLapMs,
   computeElapsedMs,
   estimateDistanceMeters,
   formatDuration,
+  isRapidTap,
 } from "@/lib/counter-assist";
 import { salvageCounterSession } from "@/lib/migrations/persist-migrations";
 import { emptyModeSession, useCounterSessionStore } from "@/stores/counter-session";
@@ -167,7 +169,15 @@ describe("useCounterSessionStore & salvage", () => {
       currentLapStartMs: 0,
       steps: 12,
       gpsDistanceM: 0,
+      lastIncrementAt: null,
     });
     expect(salvaged.wakeLockEnabled).toBe(true);
+    expect(salvaged.tapGuardEnabled).toBe(false);
+  });
+
+  it("evaluates rapid-tap guard window accurately", () => {
+    expect(isRapidTap(null, 50_000)).toBe(false);
+    expect(isRapidTap(40_000, 50_000)).toBe(true);
+    expect(isRapidTap(10_000, 10_000 + TAP_GUARD_WINDOW_MS)).toBe(false);
   });
 });

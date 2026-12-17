@@ -201,6 +201,7 @@ export type PersistedModeSession = {
   currentLapStartMs: number;
   steps: number;
   gpsDistanceM: number;
+  lastIncrementAt: number | null;
 };
 
 export type PersistedCounterSession = {
@@ -210,6 +211,7 @@ export type PersistedCounterSession = {
   motionEnabled: boolean;
   gpsEnabled: boolean;
   gpsAutoCount: boolean;
+  tapGuardEnabled: boolean;
 };
 
 const nonNegInt = (value: unknown): number =>
@@ -224,6 +226,7 @@ function salvageModeSession(raw: unknown): PersistedModeSession {
     currentLapStartMs: 0,
     steps: 0,
     gpsDistanceM: 0,
+    lastIncrementAt: null,
   };
   if (!raw || typeof raw !== "object") return empty;
   const s = raw as Record<string, unknown>;
@@ -232,6 +235,10 @@ function salvageModeSession(raw: unknown): PersistedModeSession {
   const lapDurationsMs = Array.isArray(s.lapDurationsMs)
     ? s.lapDurationsMs.filter((n): n is number => typeof n === "number" && Number.isFinite(n) && n >= 0).slice(0, 7)
     : [];
+  const lastIncrementAt =
+    typeof s.lastIncrementAt === "number" && Number.isFinite(s.lastIncrementAt) && s.lastIncrementAt > 0
+      ? s.lastIncrementAt
+      : null;
   return {
     startedAt,
     accumulatedMs: nonNegInt(s.accumulatedMs),
@@ -240,6 +247,7 @@ function salvageModeSession(raw: unknown): PersistedModeSession {
     currentLapStartMs: nonNegInt(s.currentLapStartMs),
     steps: nonNegInt(s.steps),
     gpsDistanceM: nonNegInt(s.gpsDistanceM),
+    lastIncrementAt,
   };
 }
 
@@ -256,6 +264,7 @@ export function salvageCounterSession(persisted: unknown): Partial<PersistedCoun
     motionEnabled: Boolean(raw.motionEnabled),
     gpsEnabled: Boolean(raw.gpsEnabled),
     gpsAutoCount: Boolean(raw.gpsAutoCount),
+    tapGuardEnabled: Boolean(raw.tapGuardEnabled),
   };
 }
 

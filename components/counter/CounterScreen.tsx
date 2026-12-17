@@ -11,18 +11,24 @@ import { BigCounterButton } from "@/components/counter/BigCounterButton";
 import { CounterDisplay, type CounterMode } from "@/components/counter/CounterDisplay";
 import { CounterTabs } from "@/components/counter/CounterTabs";
 import { CounterAssistPanel } from "@/components/counter/CounterAssistPanel";
+import { CounterCueBanner } from "@/components/counter/CounterCueBanner";
+import { CounterDuaDrawer } from "@/components/counter/CounterDuaDrawer";
 import { TermText } from "@/components/terms/TermText";
 import { useProgressStore } from "@/stores/progress";
 import { useCounterSessionStore } from "@/stores/counter-session";
 import { counterConfig } from "@/lib/config";
 import { decrementOfferable, shouldConfirm } from "@/lib/counter";
+import { isRapidTap } from "@/lib/counter-assist";
 import { useGpsAssist, useStepSensor, useWakeLock } from "@/lib/use-counter-sensors";
 import { useStorageFailure } from "@/lib/use-storage-failure";
 import { safeGetItem, safeSetItem } from "@/lib/storage";
 import { routes } from "@/lib/routes";
 
 const HINT_SEEN_KEY = "ub.counter.hint.seen";
-type PendingConfirm = { kind: "minus"; from: number; to: number } | { kind: "reset"; from: number; to: 0 };
+type PendingConfirm =
+  | { kind: "minus"; from: number; to: number }
+  | { kind: "reset"; from: number; to: 0 }
+  | { kind: "rapidTap"; secondsAgo: number };
 
 /**
  * S-4/S-5 Counter (DESIGN §Screens; SPEC US-3 AC 1-14; WC-2).
@@ -49,6 +55,7 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
   const motionEnabled = useCounterSessionStore((s) => s.motionEnabled);
   const gpsEnabled = useCounterSessionStore((s) => s.gpsEnabled);
   const gpsAutoCount = useCounterSessionStore((s) => s.gpsAutoCount);
+  const tapGuardEnabled = useCounterSessionStore((s) => s.tapGuardEnabled);
   const recordLapOnIncrement = useCounterSessionStore((s) => s.recordLapOnIncrement);
   const pauseTimer = useCounterSessionStore((s) => s.pauseTimer);
   const popLastLapOnDecrement = useCounterSessionStore((s) => s.popLastLapOnDecrement);
@@ -149,19 +156,8 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
     }
   };
 
-  const pressIncrement = () => {
-    setCounterError(false);
-    rememberHint();
+  const applyIncrement = (current: number) => {
     vibrate();
-    if (!hydrated) {
-      queue.current[mode] += 1;
-      return;
-    }
-    const current = useProgressStore.getState()[mode];
-    if (current >= cap) {
-      showAtCap();
-      return;
-    }
     try {
       increment(mode);
       recordLapOnIncrement(mode);
@@ -171,6 +167,31 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
     } catch {
       setCounterError(true);
     }
+  };
+
+  const pressIncrement = () => {
+    setCounterError(false);
+    rememberHint();
+    if (!hydrated) {
+      vibrate();
+      queue.current[mode] += 1;
+      return;
+    }
+    const current = useProgressStore.getState()[mode];
+    if (current >= cap) {
+      vibrate();
+      showAtCap();
+      return;
+    }
+    if (tapGuardEnabled && current > 0) {
+      const lastAt = useCounterSessionStore.getState()[mode].lastIncrementAt;
+      const now = Date.now();
+      if (isRapidTap(lastAt, now)) {
+        setConfirm({ kind: "rapidTap", secondsAgo: Math.max(1, Math.round((now - lastAt!) / 1000)) });
+        return;
+      }
+    }
+    applyIncrement(current);
   };
 
   const applyDecrement = () => {
@@ -203,6 +224,10 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
     if (!confirm) return;
     if (confirm.kind === "minus") {
       applyDecrement();
+    } else if (confirm.kind === "rapidTap") {
+      const current = useProgressStore.getState()[mode];
+      if (current < cap) applyIncrement(current);
+      else showAtCap();
     } else {
       try {
         resetCounter(mode);
@@ -243,15 +268,19 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
       ? mode === "tawaf"
         ? t("counter.reset.confirm.title")
         : t("counter.reset.confirm.title.sai")
-      : t("counter.minus.confirm.title");
+      : confirm?.kind === "rapidTap"
+        ? t("counter.tapGuard.confirm.title")
+        : t("counter.minus.confirm.title");
   const confirmBody =
     confirm?.kind === "reset"
       ? mode === "tawaf"
         ? t("counter.reset.confirm.body")
         : t("counter.reset.confirm.body.sai")
-      : confirm
-        ? t("counter.minus.confirm.body", { from: confirm.from, to: confirm.to })
-        : "";
+      : confirm?.kind === "rapidTap"
+        ? t("counter.tapGuard.confirm.body", { sec: confirm.secondsAgo })
+        : confirm
+          ? t("counter.minus.confirm.body", { from: confirm.from, to: confirm.to })
+          : "";
   const completionStep = mode === "tawaf" ? 6 : 8;
 
   return (
@@ -323,6 +352,8 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
       {minusInfo ? <p className="text-center text-caption text-text-muted">{t("counter.minus.info")}</p> : null}
       {mode === "sai" ? <p className="text-center text-caption text-text-muted">{t("counter.sai.note")}</p> : null}
 
+      {hydrated ? <CounterCueBanner mode={mode} value={value} cap={cap} /> : null}
+
       <CounterAssistPanel
         mode={mode}
         hydrated={hydrated}
@@ -339,6 +370,8 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
         }}
         onMotionDenied={() => setMotionDenied(true)}
       />
+
+      <CounterDuaDrawer mode={mode} />
 
       {value === cap && hydrated ? (
         <section className="rounded-lg border border-line-strong bg-primary-soft p-5 text-primary-ink">
@@ -365,7 +398,7 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
         destructive={confirm?.kind === "reset"}
         onConfirm={confirmAction}
         onCancel={() => setConfirm(null)}
-        returnFocusRef={confirm?.kind === "minus" ? minusRef : resetRef}
+        returnFocusRef={confirm?.kind === "minus" ? minusRef : confirm?.kind === "reset" ? resetRef : undefined}
       />
     </div>
   );

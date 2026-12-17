@@ -16,6 +16,7 @@ export const emptyModeSession = (): ModeSession => ({
   currentLapStartMs: 0,
   steps: 0,
   gpsDistanceM: 0,
+  lastIncrementAt: null,
 });
 
 export type CounterSessionState = {
@@ -25,6 +26,7 @@ export type CounterSessionState = {
   motionEnabled: boolean;
   gpsEnabled: boolean;
   gpsAutoCount: boolean;
+  tapGuardEnabled: boolean;
   hydrated: boolean;
 
   startTimer: (mode: CounterMode, now?: number) => void;
@@ -38,6 +40,7 @@ export type CounterSessionState = {
   setMotionEnabled: (enabled: boolean) => void;
   setGpsEnabled: (enabled: boolean) => void;
   setGpsAutoCount: (enabled: boolean) => void;
+  setTapGuardEnabled: (enabled: boolean) => void;
 };
 
 const updateMode = (
@@ -61,6 +64,7 @@ export const useCounterSessionStore = create<CounterSessionState>()(
       motionEnabled: false,
       gpsEnabled: false,
       gpsAutoCount: false,
+      tapGuardEnabled: false,
       hydrated: false,
 
       startTimer: (mode, now = Date.now()) =>
@@ -91,7 +95,7 @@ export const useCounterSessionStore = create<CounterSessionState>()(
           updateMode(state, mode, (cur) => {
             const elapsed = computeElapsedMs(cur, now);
             if (!cur.running && elapsed === 0) {
-              return { ...cur, running: true, startedAt: now, currentLapStartMs: 0 };
+              return { ...cur, running: true, startedAt: now, currentLapStartMs: 0, lastIncrementAt: now };
             }
             const lapMs = Math.max(0, elapsed - cur.currentLapStartMs);
             const nextLaps = [...cur.lapDurationsMs, lapMs].slice(0, 7);
@@ -99,6 +103,7 @@ export const useCounterSessionStore = create<CounterSessionState>()(
               ...cur,
               lapDurationsMs: nextLaps,
               currentLapStartMs: elapsed,
+              lastIncrementAt: now,
             };
           }),
         ),
@@ -106,8 +111,8 @@ export const useCounterSessionStore = create<CounterSessionState>()(
       popLastLapOnDecrement: (mode) =>
         set((state) =>
           updateMode(state, mode, (cur) => {
-            if (cur.lapDurationsMs.length === 0) return cur;
-            return { ...cur, lapDurationsMs: cur.lapDurationsMs.slice(0, -1) };
+            if (cur.lapDurationsMs.length === 0) return { ...cur, lastIncrementAt: null };
+            return { ...cur, lapDurationsMs: cur.lapDurationsMs.slice(0, -1), lastIncrementAt: null };
           }),
         ),
 
@@ -127,6 +132,7 @@ export const useCounterSessionStore = create<CounterSessionState>()(
       setMotionEnabled: (motionEnabled) => set({ motionEnabled }),
       setGpsEnabled: (gpsEnabled) => set({ gpsEnabled }),
       setGpsAutoCount: (gpsAutoCount) => set({ gpsAutoCount }),
+      setTapGuardEnabled: (tapGuardEnabled) => set({ tapGuardEnabled }),
     }),
     {
       name: COUNTER_SESSION_STORAGE_KEY,
@@ -140,6 +146,7 @@ export const useCounterSessionStore = create<CounterSessionState>()(
         motionEnabled: s.motionEnabled,
         gpsEnabled: s.gpsEnabled,
         gpsAutoCount: s.gpsAutoCount,
+        tapGuardEnabled: s.tapGuardEnabled,
       }),
       migrate: (persisted) => salvageCounterSession(persisted) as CounterSessionState,
       merge: (persisted, current) => ({ ...current, ...salvageCounterSession(persisted) }),

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ChevronDown, ChevronUp, Compass, Footprints, MapPin, Pause, Play, Smartphone } from "lucide-react";
+import { ChevronDown, ChevronUp, Compass, Footprints, MapPin, Pause, Play, ShieldCheck, Smartphone } from "lucide-react";
 import { useI18n } from "@/components/system/I18nProvider";
 import { Switch } from "@/components/ui/switch";
 import {
@@ -62,6 +62,7 @@ export function CounterAssistPanel({
   const motionEnabled = useCounterSessionStore((s) => s.motionEnabled);
   const gpsEnabled = useCounterSessionStore((s) => s.gpsEnabled);
   const gpsAutoCount = useCounterSessionStore((s) => s.gpsAutoCount);
+  const tapGuardEnabled = useCounterSessionStore((s) => s.tapGuardEnabled);
 
   const startTimer = useCounterSessionStore((s) => s.startTimer);
   const pauseTimer = useCounterSessionStore((s) => s.pauseTimer);
@@ -69,6 +70,7 @@ export function CounterAssistPanel({
   const setMotionEnabled = useCounterSessionStore((s) => s.setMotionEnabled);
   const setGpsEnabled = useCounterSessionStore((s) => s.setGpsEnabled);
   const setGpsAutoCount = useCounterSessionStore((s) => s.setGpsAutoCount);
+  const setTapGuardEnabled = useCounterSessionStore((s) => s.setTapGuardEnabled);
 
   useEffect(() => {
     setNow(Date.now());
@@ -275,6 +277,23 @@ export function CounterAssistPanel({
               checked={wakeLockEnabled}
               disabled={!hydrated || !wakeLockSupported}
               onCheckedChange={setWakeLockEnabled}
+            />
+          </div>
+
+          {/* Accidental Double-Tap Guard toggle */}
+          <div className="flex items-center justify-between gap-3">
+            <div className="flex items-start gap-2.5">
+              <ShieldCheck className="mt-0.5 size-4 shrink-0 text-text-muted" aria-hidden />
+              <div>
+                <p className="text-bodysm font-strong text-text">{t("counter.tapGuard.label")}</p>
+                <p className="text-caption text-text-muted">{t("counter.tapGuard.desc")}</p>
+              </div>
+            </div>
+            <Switch
+              aria-label={t("counter.tapGuard.label")}
+              checked={tapGuardEnabled}
+              disabled={!hydrated}
+              onCheckedChange={setTapGuardEnabled}
             />
           </div>
 
