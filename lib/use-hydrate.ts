@@ -7,6 +7,7 @@ import { usePrepStore } from "@/stores/prep";
 import { useBookmarksStore } from "@/stores/bookmarks";
 import { useAdhkarStore } from "@/stores/adhkar";
 import { useNotesStore } from "@/stores/notes";
+import { useCounterSessionStore } from "@/stores/counter-session";
 
 /**
  * With `skipHydration: true`, nothing restores until a client component asks for it (ARCH §Data flow 1).
@@ -17,6 +18,7 @@ export function useHydrateStores(): void {
   useEffect(() => {
     if (!usePrefsStore.getState().hydrated) void usePrefsStore.persist.rehydrate();
     if (!useProgressStore.getState().hydrated) void useProgressStore.persist.rehydrate();
+    if (!useCounterSessionStore.getState().hydrated) void useCounterSessionStore.persist.rehydrate();
     if (!useBookmarksStore.getState().hydrated) void useBookmarksStore.persist.rehydrate();
     if (!useAdhkarStore.getState().hydrated) void useAdhkarStore.persist.rehydrate();
     if (!useNotesStore.getState().hydrated) void useNotesStore.persist.rehydrate();

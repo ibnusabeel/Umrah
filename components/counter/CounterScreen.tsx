@@ -10,10 +10,13 @@ import { ConfirmSheet } from "@/components/system/ConfirmSheet";
 import { BigCounterButton } from "@/components/counter/BigCounterButton";
 import { CounterDisplay, type CounterMode } from "@/components/counter/CounterDisplay";
 import { CounterTabs } from "@/components/counter/CounterTabs";
+import { CounterAssistPanel } from "@/components/counter/CounterAssistPanel";
 import { TermText } from "@/components/terms/TermText";
 import { useProgressStore } from "@/stores/progress";
+import { useCounterSessionStore } from "@/stores/counter-session";
 import { counterConfig } from "@/lib/config";
 import { decrementOfferable, shouldConfirm } from "@/lib/counter";
+import { useGpsAssist, useStepSensor, useWakeLock } from "@/lib/use-counter-sensors";
 import { useStorageFailure } from "@/lib/use-storage-failure";
 import { safeGetItem, safeSetItem } from "@/lib/storage";
 import { routes } from "@/lib/routes";
@@ -41,6 +44,18 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
   const decrement = useProgressStore((s) => s.decrement);
   const resetCounter = useProgressStore((s) => s.resetCounter);
 
+  const session = useCounterSessionStore((s) => s[mode]);
+  const wakeLockEnabled = useCounterSessionStore((s) => s.wakeLockEnabled);
+  const motionEnabled = useCounterSessionStore((s) => s.motionEnabled);
+  const gpsEnabled = useCounterSessionStore((s) => s.gpsEnabled);
+  const gpsAutoCount = useCounterSessionStore((s) => s.gpsAutoCount);
+  const recordLapOnIncrement = useCounterSessionStore((s) => s.recordLapOnIncrement);
+  const pauseTimer = useCounterSessionStore((s) => s.pauseTimer);
+  const popLastLapOnDecrement = useCounterSessionStore((s) => s.popLastLapOnDecrement);
+  const resetSession = useCounterSessionStore((s) => s.resetSession);
+  const addSteps = useCounterSessionStore((s) => s.addSteps);
+  const addGpsDistance = useCounterSessionStore((s) => s.addGpsDistance);
+
   const storageFailed = useStorageFailure();
   const minusRef = useRef<HTMLButtonElement>(null);
   const resetRef = useRef<HTMLButtonElement>(null);
@@ -52,9 +67,45 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
   const [minusInfo, setMinusInfo] = useState(false);
   const [counterError, setCounterError] = useState(false);
   const [hintSeen, setHintSeen] = useState(true);
+  const [motionDenied, setMotionDenied] = useState(false);
+  const [gpsSuggestion, setGpsSuggestion] = useState(false);
 
   const value = mode === "tawaf" ? tawaf : sai;
   const cap = counterConfig.cap;
+
+  const { supported: wakeLockSupported, active: wakeLockActive } = useWakeLock(wakeLockEnabled);
+  const motionStatus = useStepSensor({
+    enabled: motionEnabled,
+    mode,
+    permissionDenied: motionDenied,
+    onStep: (activeMode) => addSteps(activeMode, 1),
+  });
+  const { state: gpsState, resetLap: resetGpsLap } = useGpsAssist({
+    enabled: gpsEnabled,
+    mode,
+    onDistance: (activeMode, meters) => addGpsDistance(activeMode, meters),
+    onLapCompleted: (activeMode) => {
+      if (useProgressStore.getState()[activeMode] >= cap) return;
+      try {
+        navigator.vibrate?.([40, 80, 40]);
+      } catch {
+        // Ignore unsupported haptics.
+      }
+      if (gpsAutoCount) {
+        try {
+          const prev = useProgressStore.getState()[activeMode];
+          increment(activeMode);
+          recordLapOnIncrement(activeMode);
+          if (prev + 1 >= cap) pauseTimer(activeMode);
+          setGpsSuggestion(false);
+        } catch {
+          setCounterError(true);
+        }
+      } else {
+        setGpsSuggestion(true);
+      }
+    },
+  });
 
   useEffect(() => {
     setHintSeen(safeGetItem(HINT_SEEN_KEY, "session") === "1");
@@ -113,6 +164,10 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
     }
     try {
       increment(mode);
+      recordLapOnIncrement(mode);
+      if (current + 1 >= cap) pauseTimer(mode);
+      setGpsSuggestion(false);
+      resetGpsLap();
     } catch {
       setCounterError(true);
     }
@@ -121,6 +176,7 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
   const applyDecrement = () => {
     try {
       decrement(mode);
+      popLastLapOnDecrement(mode);
       setMinusInfo(true);
       setCounterError(false);
     } catch {
@@ -150,6 +206,9 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
     } else {
       try {
         resetCounter(mode);
+        resetSession(mode);
+        setGpsSuggestion(false);
+        resetGpsLap();
         setMinusInfo(false);
         setCounterError(false);
       } catch {
@@ -164,6 +223,7 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
     setMode(next);
     setAtCap(false);
     setMinusInfo(false);
+    setGpsSuggestion(false);
     setConfirm(null);
     router.replace(routes.counter(next === "sai" ? "sai" : undefined));
   };
@@ -262,6 +322,23 @@ export function CounterScreen({ initialMode = "tawaf" }: { initialMode?: Counter
 
       {minusInfo ? <p className="text-center text-caption text-text-muted">{t("counter.minus.info")}</p> : null}
       {mode === "sai" ? <p className="text-center text-caption text-text-muted">{t("counter.sai.note")}</p> : null}
+
+      <CounterAssistPanel
+        mode={mode}
+        hydrated={hydrated}
+        session={session}
+        wakeLockSupported={wakeLockSupported}
+        wakeLockActive={wakeLockActive}
+        motionStatus={motionStatus}
+        gpsState={gpsState}
+        gpsSuggestion={gpsSuggestion}
+        onConfirmGpsLap={pressIncrement}
+        onDismissGpsLap={() => {
+          setGpsSuggestion(false);
+          resetGpsLap();
+        }}
+        onMotionDenied={() => setMotionDenied(true)}
+      />
 
       {value === cap && hydrated ? (
         <section className="rounded-lg border border-line-strong bg-primary-soft p-5 text-primary-ink">

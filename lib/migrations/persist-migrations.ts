@@ -193,3 +193,70 @@ export function salvageAdhkar(persisted: unknown): Partial<PersistedAdhkar> {
   return out;
 }
 
+export type PersistedModeSession = {
+  startedAt: number | null;
+  accumulatedMs: number;
+  running: boolean;
+  lapDurationsMs: number[];
+  currentLapStartMs: number;
+  steps: number;
+  gpsDistanceM: number;
+};
+
+export type PersistedCounterSession = {
+  tawaf: PersistedModeSession;
+  sai: PersistedModeSession;
+  wakeLockEnabled: boolean;
+  motionEnabled: boolean;
+  gpsEnabled: boolean;
+  gpsAutoCount: boolean;
+};
+
+const nonNegInt = (value: unknown): number =>
+  typeof value === "number" && Number.isFinite(value) && value >= 0 ? Math.trunc(value) : 0;
+
+function salvageModeSession(raw: unknown): PersistedModeSession {
+  const empty: PersistedModeSession = {
+    startedAt: null,
+    accumulatedMs: 0,
+    running: false,
+    lapDurationsMs: [],
+    currentLapStartMs: 0,
+    steps: 0,
+    gpsDistanceM: 0,
+  };
+  if (!raw || typeof raw !== "object") return empty;
+  const s = raw as Record<string, unknown>;
+  const startedAt = typeof s.startedAt === "number" && Number.isFinite(s.startedAt) && s.startedAt > 0 ? s.startedAt : null;
+  const running = Boolean(s.running) && startedAt !== null;
+  const lapDurationsMs = Array.isArray(s.lapDurationsMs)
+    ? s.lapDurationsMs.filter((n): n is number => typeof n === "number" && Number.isFinite(n) && n >= 0).slice(0, 7)
+    : [];
+  return {
+    startedAt,
+    accumulatedMs: nonNegInt(s.accumulatedMs),
+    running,
+    lapDurationsMs,
+    currentLapStartMs: nonNegInt(s.currentLapStartMs),
+    steps: nonNegInt(s.steps),
+    gpsDistanceM: nonNegInt(s.gpsDistanceM),
+  };
+}
+
+/** Counter-session salvage — preserves timers, laps, steps, and assist toggles safely. */
+export function salvageCounterSession(persisted: unknown): Partial<PersistedCounterSession> {
+  if (!persisted || typeof persisted !== "object") return {};
+  const raw = persisted as Record<string, unknown>;
+  return {
+    tawaf: salvageModeSession(raw.tawaf),
+    sai: salvageModeSession(raw.sai),
+    wakeLockEnabled: Boolean(raw.wakeLockEnabled),
+    // Sensor listeners cannot survive a hard page reload without re-attaching; keep user preference
+    // for Wake Lock, while requiring explicit sensor toggles if permissions were not granted yet.
+    motionEnabled: Boolean(raw.motionEnabled),
+    gpsEnabled: Boolean(raw.gpsEnabled),
+    gpsAutoCount: Boolean(raw.gpsAutoCount),
+  };
+}
+
+
