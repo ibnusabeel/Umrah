@@ -1,5 +1,5 @@
 {
-  "revision": "d702519",
+  "revision": "d721d80",
   "routes": [
     "/",
     "/guide/",
@@ -266,6 +266,7 @@
     "/learn/lesson-phone-presence/",
     "/learn/lesson-phone-presence/quiz/",
     "/learn/lesson-phone-presence/result/",
+    "/learn/article/article-taste-of-umrah/",
     "/more/",
     "/settings/",
     "/notes/",
@@ -288,7 +289,8 @@
     "/data/terms.json",
     "/data/audio-manifest.json",
     "/data/janazah.json",
-    "/data/adhkar.json"
+    "/data/adhkar.json",
+    "/data/articles.json"
   ],
   "extra": [
     "/manifest.webmanifest"
@@ -301,6 +303,10 @@
     {
       "url": "/data/adhkar.json",
       "revision": "cb2f3e196e3d33432c3f8ff557106ad7"
+    },
+    {
+      "url": "/data/articles.json",
+      "revision": "2e1ea9ae72b3f747e3837204b3d86abf"
     },
     {
       "url": "/data/audio-manifest.json",
@@ -324,11 +330,11 @@
     },
     {
       "url": "/data/places.json",
-      "revision": "ec89d95008b7c4bac14ba04cfa47beb3"
+      "revision": "6303d6eb8af251f4cdb5ad29098a6f38"
     },
     {
       "url": "/data/qa.json",
-      "revision": "82388b1d4b84160ec7cc8554b24728c2"
+      "revision": "1c13aad2d2bfc3ac67078e83ad6e3ea7"
     },
     {
       "url": "/data/steps.json",
@@ -417,6 +423,34 @@
     {
       "url": "/icons/icon-maskable-512.png",
       "revision": "7f0622db1299db29f4881d63bef10c58"
+    },
+    {
+      "url": "/illustrations/articles/s1-longing.svg",
+      "revision": "5d317987f8854a8c548c6243a0e4c302"
+    },
+    {
+      "url": "/illustrations/articles/s2-provision.svg",
+      "revision": "a5dd780ee628680b022c9821d218a096"
+    },
+    {
+      "url": "/illustrations/articles/s3-intention.svg",
+      "revision": "a6af63b0969e5cb90e8e385f3dfd7cf3"
+    },
+    {
+      "url": "/illustrations/articles/s4-path.svg",
+      "revision": "01d17203a74b436b5c204e09d5b95ec9"
+    },
+    {
+      "url": "/illustrations/articles/s5-ihram.svg",
+      "revision": "ce4f6a727fc4da6431c4d5cd3601ed43"
+    },
+    {
+      "url": "/illustrations/articles/s6-tawaf.svg",
+      "revision": "551799f81b04c1b41497fecb589fcbe2"
+    },
+    {
+      "url": "/illustrations/articles/taste-of-umrah.svg",
+      "revision": "75ac4dc775f653f272643b6f6d5aadfa"
     },
     {
       "url": "/illustrations/lessons/lesson-after-the-deeds.svg",
@@ -508,43 +542,43 @@
     },
     {
       "url": "/illustrations/places/place-baqi.svg",
-      "revision": "eee76810f79b14e0a0636eabe41a07f4"
+      "revision": "786c50a396da774ca39a25ecb52db1f9"
     },
     {
       "url": "/illustrations/places/place-black-stone.svg",
-      "revision": "3900b863a10810304aeb457d57e626a3"
+      "revision": "ba81dd6b88b9403ce7dc40744375f23d"
     },
     {
       "url": "/illustrations/places/place-kaaba.svg",
-      "revision": "0890fa4904791e29343e33d5be036d50"
+      "revision": "32892022215595f1e505535bf20a7b2f"
     },
     {
       "url": "/illustrations/places/place-maqam.svg",
-      "revision": "9a8e3c19d7f0d4feb97d8b8c3daba16d"
+      "revision": "540dfdf9c045652da76ae576dfe3d3e6"
     },
     {
       "url": "/illustrations/places/place-marwa.svg",
-      "revision": "a906fffddf8e4fcc27e9a6ade02a3f78"
+      "revision": "ed6e487f46a537ccb5e32277e383233d"
     },
     {
       "url": "/illustrations/places/place-masjid-haram.svg",
-      "revision": "03ddf4da0ae8b47557323177c20faddb"
+      "revision": "340063159cabd1a9f27dc053dc1dcd4c"
     },
     {
       "url": "/illustrations/places/place-rawdah.svg",
-      "revision": "6706044b9cd9166895db86027d072961"
+      "revision": "7fa6015aa0b0594c8b18a44df1796383"
     },
     {
       "url": "/illustrations/places/place-rukn-yamani.svg",
-      "revision": "2e87cbf42977e0896e511e53665270a0"
+      "revision": "f165cd203de982b305e89ba599c068a6"
     },
     {
       "url": "/illustrations/places/place-safa.svg",
-      "revision": "86decc79d99c1061061d8ca517e432f5"
+      "revision": "0001f4ff65de08ad72939e764d51b272"
     },
     {
       "url": "/illustrations/places/place-zamzam.svg",
-      "revision": "39e9452f828aba89e18de9730c49452a"
+      "revision": "cb3fcd1a7c1582329db2afb61c7dc058"
     },
     {
       "url": "/theme-boot.js",

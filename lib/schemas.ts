@@ -126,6 +126,7 @@ export const placeSchema = z
     guidanceAR: optionalText,
     noDuaQaRef: z.enum(QA_CATEGORY).nullable(),
     illustration: assetPath.optional(),
+    mapUrl: z.string().url().startsWith("https://www.google.com/maps/").optional(),
   })
   .strict()
   .superRefine((p, ctx) => {

@@ -355,6 +355,8 @@ export const en: Record<TranslateKey, string> = {
   "place.noDua": "There's no specific du'a here — follow the guidance above",
   "place.noDua.link": "Common questions about this place ›",
   "place.image.fallback": "Place illustration",
+  "place.map.open": "Open in Google Maps",
+  "place.map.aria": "Open {place} in Google Maps",
   "place.error": "Couldn't open this place. Try again.",
 
   "conditions.title": "Conditions & prohibitions",

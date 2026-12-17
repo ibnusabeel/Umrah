@@ -13,7 +13,9 @@
       ],
       "duaRef": "dua-black-stone",
       "noDuaQaRef": null,
-      "guidanceTH": "โดยทั่วไปแล้ว การสัมผัสหินดำไม่ใช่เงื่อนไขของการฏอวาฟ หากฝูงชนหนาแน่น ให้กล่าวตักบีรแต่ไกลและเริ่มเดินโดยไม่ต้องฝ่าฝูงชน"
+      "guidanceTH": "โดยทั่วไปแล้ว การสัมผัสหินดำไม่ใช่เงื่อนไขของการฏอวาฟ หากฝูงชนหนาแน่น ให้กล่าวตักบีรแต่ไกลและเริ่มเดินโดยไม่ต้องฝ่าฝูงชน",
+      "illustration": "/illustrations/places/place-black-stone.svg",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=21.422478,39.826256"
     },
     {
       "id": "place-maqam",
@@ -27,7 +29,9 @@
       ],
       "duaRef": "dua-maqam",
       "noDuaQaRef": null,
-      "guidanceTH": "มะกอมอิบรอฮีมเป็นสถานที่ที่ควรให้ความเคารพ ไม่ใช่จุดสำหรับสัมผัสหรือถ่ายรูปโดยรบกวนผู้อื่น"
+      "guidanceTH": "มะกอมอิบรอฮีมเป็นสถานที่ที่ควรให้ความเคารพ ไม่ใช่จุดสำหรับสัมผัสหรือถ่ายรูปโดยรบกวนผู้อื่น",
+      "illustration": "/illustrations/places/place-maqam.svg",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=21.422585,39.826341"
     },
     {
       "id": "place-safa",
@@ -41,7 +45,9 @@
       ],
       "duaRef": "dua-safa",
       "noDuaQaRef": null,
-      "guidanceTH": "โดยทั่วไปการสะแอเริ่มที่เศาะฟาและสิ้นสุดที่มัรวะฮ์ ผู้แสวงบุญเป็นผู้นับเที่ยวด้วยตนเอง แอปนี้ไม่ได้ตรวจจับตำแหน่งอัตโนมัติ"
+      "guidanceTH": "โดยทั่วไปการสะแอเริ่มที่เศาะฟาและสิ้นสุดที่มัรวะฮ์ ผู้แสวงบุญเป็นผู้นับเที่ยวด้วยตนเอง แอปนี้ไม่ได้ตรวจจับตำแหน่งอัตโนมัติ",
+      "illustration": "/illustrations/places/place-safa.svg",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=21.421944,39.827306"
     },
     {
       "id": "place-marwa",
@@ -56,7 +62,9 @@
       "duaRef": "dua-sai",
       "duaLabelKey": "dua.fromPlace.marwa",
       "noDuaQaRef": null,
-      "guidanceTH": "หนึ่งเที่ยวหมายถึงจากเศาะฟาไปมัรวะฮ์ หรือจากมัรวะฮ์กลับเศาะฟา ผู้แสวงบุญเป็นผู้นับเอง"
+      "guidanceTH": "หนึ่งเที่ยวหมายถึงจากเศาะฟาไปมัรวะฮ์ หรือจากมัรวะฮ์กลับเศาะฟา ผู้แสวงบุญเป็นผู้นับเอง",
+      "illustration": "/illustrations/places/place-marwa.svg",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=21.425250,39.828694"
     },
     {
       "id": "place-kaaba",
@@ -85,7 +93,9 @@
       "noDuaQaRef": null,
       "guidanceTH": "กะอ์บะฮ์เป็นสถานที่ศักดิ์สิทธิ์และมีผู้คนหนาแน่นมาก การเข้าใกล้ไม่ใช่เป้าหมายของการฏอวาฟ ให้ความสำคัญกับความปลอดภัยและมารยาทเหนือสิ่งอื่นใด",
       "guidanceEN": "The Kaaba is sacred and often crowded. Getting close is not the aim of tawaf; put safety and courtesy first.",
-      "guidanceAR": "الكعبة موضع مقدس وغالبًا ما يكون مزدحمًا. الاقتراب منها ليس غاية الطواف؛ قدّم السلامة وحسن الخلق."
+      "guidanceAR": "الكعبة موضع مقدس وغالبًا ما يكون مزدحمًا. الاقتراب منها ليس غاية الطواف؛ قدّم السلامة وحسن الخلق.",
+      "illustration": "/illustrations/places/place-kaaba.svg",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=21.422510,39.826168"
     },
     {
       "id": "place-rukn-yamani",
@@ -114,7 +124,9 @@
       "noDuaQaRef": null,
       "guidanceTH": "การสัมผัสมุมยะมานีเป็นเรื่องที่ทำได้เมื่อปลอดภัยเท่านั้น อย่าทำให้ผู้อื่นเดือดร้อนเพื่อเข้าถึงจุดนี้",
       "guidanceEN": "Touching Rukn Yamani is only for when it is safe; never inconvenience others to reach it.",
-      "guidanceAR": "استلام الركن اليماني عند التيسّر والأمان فقط؛ فلا تؤذِ أحدًا للوصول إليه."
+      "guidanceAR": "استلام الركن اليماني عند التيسّر والأمان فقط؛ فلا تؤذِ أحدًا للوصول إليه.",
+      "illustration": "/illustrations/places/place-rukn-yamani.svg",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=21.422432,39.826138"
     },
     {
       "id": "place-zamzam",
@@ -143,7 +155,9 @@
       "noDuaQaRef": null,
       "guidanceTH": "ไม่มีท่าทางตายตัวที่ต้องทำขณะดื่มน้ำซัมซัม ให้ดื่มอย่างสุภาพและปฏิบัติตามระเบียบของมัสยิด",
       "guidanceEN": "There is no need for a fixed ritual while drinking Zamzam. Drink respectfully and follow mosque guidance.",
-      "guidanceAR": "لا يلزم فعل هيئة محددة عند شرب زمزم؛ اشرب بأدب واتبع تعليمات المسجد."
+      "guidanceAR": "لا يلزم فعل هيئة محددة عند شرب زمزم؛ اشرب بأدب واتبع تعليمات المسجد.",
+      "illustration": "/illustrations/places/place-zamzam.svg",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=21.422439,39.826417"
     },
     {
       "id": "place-masjid-haram",
@@ -172,7 +186,9 @@
       "noDuaQaRef": null,
       "guidanceTH": "พื้นที่และเวลาการเข้าใช้งานอาจเปลี่ยนตามการจัดการของมัสยิด จงให้คำแนะนำของเจ้าหน้าที่เป็นหลัก",
       "guidanceEN": "Access and routes can change with mosque operations. Treat staff instructions as the primary guidance.",
-      "guidanceAR": "قد تتغير المداخل والمسارات بحسب إدارة المسجد؛ فتعليمات العاملين هي المرجع الأول."
+      "guidanceAR": "قد تتغير المداخل والمسارات بحسب إدارة المسجد؛ فتعليمات العاملين هي المرجع الأول.",
+      "illustration": "/illustrations/places/place-masjid-haram.svg",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=21.422871,39.825735"
     },
     {
       "id": "place-rawdah",
@@ -186,7 +202,9 @@
       ],
       "duaRef": null,
       "noDuaQaRef": "cat-crowd",
-      "guidanceTH": "ไม่มีดุอาประจำสถานที่นี้ในคลังดุอา โดยทั่วไปแล้วควรละหมาด กล่าวดุอา และรักษามารยาทในมัสยิด โปรดดูคำถาม-ตอบเรื่องการปฏิบัติในฝูงชน"
+      "guidanceTH": "ไม่มีดุอาประจำสถานที่นี้ในคลังดุอา โดยทั่วไปแล้วควรละหมาด กล่าวดุอา และรักษามารยาทในมัสยิด โปรดดูคำถาม-ตอบเรื่องการปฏิบัติในฝูงชน",
+      "illustration": "/illustrations/places/place-rawdah.svg",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=24.467210,39.611131"
     },
     {
       "id": "place-baqi",
@@ -215,7 +233,9 @@
       "noDuaQaRef": null,
       "guidanceTH": "การเข้าชมอาจมีข้อกำหนดตามเวลาและกลุ่มผู้เข้าเยี่ยม โปรดเคารพกติกาของสถานที่และคำแนะนำเจ้าหน้าที่",
       "guidanceEN": "Visits can have time and access rules. Respect the place's guidance and its staff.",
-      "guidanceAR": "قد تكون للزيارة أوقات وضوابط دخول؛ فاحترم تعليمات المكان والعاملين فيه."
+      "guidanceAR": "قد تكون للزيارة أوقات وضوابط دخول؛ فاحترم تعليمات المكان والعاملين فيه.",
+      "illustration": "/illustrations/places/place-baqi.svg",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=24.467167,39.615278"
     }
   ]
 }

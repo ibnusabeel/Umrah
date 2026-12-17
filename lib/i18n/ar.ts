@@ -356,6 +356,8 @@ export const ar: Record<TranslateKey, string> = {
   "place.noDua": "لا يوجد دعاء مخصص هنا — اتبع الإرشاد أعلاه",
   "place.noDua.link": "أسئلة شائعة عن هذا المكان",
   "place.image.fallback": "صورة المكان",
+  "place.map.open": "افتح في خرائط جوجل",
+  "place.map.aria": "افتح موقع {place} في خرائط جوجل",
   "place.error": "تعذّر فتح هذا المكان. حاول مرة أخرى.",
 
   "conditions.title": "الشروط والمحظورات",
